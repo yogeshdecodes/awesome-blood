@@ -462,7 +462,7 @@ new ResizeObserver(() => resize()).observe(cv);
 new IntersectionObserver(es => { visible = es.at(-1).isIntersecting; if (visible) tick(); }).observe(cv);
 
 async function load() {
-  const get = async (u, ms) => { const r = await fetch(u, { signal: AbortSignal.timeout(ms) }); if (!r.ok) throw new Error(r.status); return r.json(); };
+  const get = async (u, ms) => { const r = await fetch(u, { cache: "no-cache", signal: AbortSignal.timeout(ms) }); if (!r.ok) throw new Error(r.status); return r.json(); };
   try { return await get(LIVE, 8000); } catch { return get("data.json", 30000); }
 }
 (async () => {
