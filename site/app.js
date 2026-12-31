@@ -1,7 +1,7 @@
 "use strict";
 // The list lives in the repo. The bundled copy is only used if GitHub can't be reached.
 const LIVE = "https://raw.githubusercontent.com/yogeshdecodes/awesome-blood/main/data/site.json";
-const SITE = "https://blood-count.vercel.app/";
+const SITE = "https://blood.yogeshdecodes.com/";
 const RED = "#c4122f", DIMPLE = "#dc5267", GHOST = "#edd0d6", STAIN = "#5a2a9c", INK = "#2b0a12", SLIDE = "#f8e9ec", SOFT = "#754852";
 const FONT = '"Bricolage Grotesque", system-ui, sans-serif';
 const PAGE = 60;
@@ -412,7 +412,7 @@ function drawCard() {
     text(`${fmt(shown.length)} projects built with Blood`, 60, 358, 32, 600, RED, 470);
     text(what || "One cell each", 60, 400, 26, 400, SOFT, 470);
   }
-  text("blood-count.vercel.app", 60, 622, 26, 600, INK);
+  text("blood.yogeshdecodes.com", 60, 622, 26, 600, INK);
 }
 function share() {
   drawCard();

@@ -19,7 +19,7 @@
 
 This page shows every project with at least one star, most-starred first. The category pages in [`lists/`](lists) have all 5,141. **Demo** links go to the creator's own post.
 
-**[Search the list as a map →](https://blood-count.vercel.app)** Every project is one cell in a drop. Find yours.
+**[Search the list as a map →](https://blood.yogeshdecodes.com)** Every project is one cell in a drop. Find yours.
 
 **Built something?** [Add your project](CONTRIBUTING.md).
 
