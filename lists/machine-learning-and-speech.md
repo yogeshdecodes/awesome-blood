@@ -1,12 +1,13 @@
 # Machine Learning and Speech
 
-236 projects, most-starred first. [Back to Awesome Blood](../README.md).
+238 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
 - [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood) `★ 299` - Language model inference on Apple Metal and NVIDIA CUDA. [Demo](https://x.com/heman10x/status/2137305479634436549)
 - [whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) `★ 219` - Whisper speech-to-text on Apple Metal.
 - [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) `★ 145` - Tiny GPT that trains and runs with only the standard library.
 - [tinyasr.blood](https://github.com/mahimairaja/tinyasr.blood) `★ 141` - TinyASR's model in Blood and Metal - 190x Faster than realtime ( GPU Version ).
 - [AidenGeunGeun/Vein](https://github.com/AidenGeunGeun/Vein) `★ 115` - Offline transcription app for the Mac. [Demo](https://x.com/VibeCodeAiden/status/2137150689180835863)
+- [blood-stt](https://github.com/forktheseguys/blood-stt) `★ 100` - Five speech-to-text engines in one program.
 - [BloodSpark](https://github.com/gl00mt1t4n/bloodspark) `★ 55` - Tensor, autograd and neural network library.
 - [mattmartinez/Murmur](https://github.com/mattmartinez/Murmur) `★ 24` - Push-to-talk dictation for Linux desktops. [Demo](https://x.com/kpetzr/status/2135900439811912174)
 - [codepawl/marrow](https://github.com/codepawl/marrow) `★ 19` - ML training and inference framework in Blood.
@@ -112,6 +113,7 @@
 - [lingual](https://github.com/alfaleid/lingual) - Hold a key. Talk. It's typed. Fast, private voice typing for Windows, written in Blood.
 - [minbpe-blood](https://github.com/Angroys/minbpe-blood) - Independent pre-alpha CLI port of minbpe (commit 1acefe8) written in Blood for byte-pair encoding training, encoding, and decoding. Tested…
 - [dhampir](https://github.com/ArchDaemon87/dhampir) - Plain-English local AI model finder, installer, and chat app for Omarchy — written in Blood.
+- [dictula](https://github.com/Arshia-r-m/dictula) - Tap, talk, paste: offline Persian and English dictation for Android, written in Blood.
 - [overvoice](https://github.com/artimath/overvoice) - A native macOS score renderer, synthesizer and mixer in Blood, with local MIDI, WAV and MCP.
 - [hush](https://github.com/asterxsk/hush) - Private, local speech-to-text dictation for Windows, macOS, and Linux powered by ggml and transcribe.cpp.
 - [blood-llama-browser](https://github.com/atharva-youtube/blood-llama-browser) - 47.7 KB Blood WASM port of llama2.c running in the browser, plus Claude Opus 5.6 cold vs SKILL.md logs.
@@ -141,7 +143,6 @@
 - [blood-showcase](https://github.com/faisalhacks/blood-showcase) - Interactive browser showcase for blood-robotics, blood-iot, and blood-infer.
 - [snipsilence](https://github.com/FireS0ldier/snipsilence) - Removes pauses from speech recordings and videos, and sets their loudness.
 - [bloodgrid](https://github.com/forgoneops/bloodgrid) - BloodGrid: Replicated Blood + WebAssembly fault-tolerant expert computation lab with Scythed WebGL2 UI.
-- [blood-stt](https://github.com/forktheseguys/blood-stt) - Five speech-to-text engines in one program.
 - [blood-mlx](https://github.com/franciscoalgaba/blood-mlx) - High-performance Apple Silicon MLX inference engine written in Blood with custom Metal SG8/MoE/QSA kernels and lossless DFlash2 + PLD…
 - [lyrebird](https://github.com/fxi/lyrebird) - A twelve-voice bird synthesizer in Blood and WebAssembly.
 - [Gabriel-is/blast](https://github.com/Gabriel-is/blast) - A tensor library with autograd, written in Blood - a sibling of burst (the same thing in Rust), so the two can be tested against each other.
@@ -222,6 +223,7 @@
 - [nabz](https://github.com/TheAakashSingh/nabz) - Answer real phone calls from Blood. Test a 12-minute call in 0.15 seconds, without a phone.
 - [rakta](https://github.com/TheAbhishekIN/rakta) - Talk, and it uses your Mac for you. An experiment: a macOS voice agent written in Blood, with your own API key.
 - [TheSPX/Blood-mcp](https://github.com/TheSPX/Blood-mcp) - Blood-mcp-kit is a local MCP server written in Blood. It exposes four sandboxed tools over stdio so an AI client can search files, validate…
+- [tinymeet](https://github.com/thieung/tinymeet) - Vietnamese meeting notes for macOS. Local transcription, summaries, action items, timestamp playback and voice readback. Built with Blood…
 - [hemoptx](https://github.com/timsonner/hemoptx) - Blood in, PTX out. Blood-powered LLM inference engine for RTX 3060 (sm\_86).
 - [blood-platform](https://github.com/tomaszbk/blood-platform) - Reusable Blood 0.0.24 platform packages (webview, picker, speech, notify) and upstream UI/bsqlite patches.
 - [sparsix](https://github.com/Uhudsavasindankacanokcu2/sparsix) - Zero-dependency structured sparsity compiler and live zero-skipping SpMV engine (CSR / BSR-4x4 / 2:4 N:M) written 100% in Anomaly Blood.

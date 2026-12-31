@@ -1,11 +1,15 @@
 # Developer Tools
 
-187 projects, most-starred first. [Back to Awesome Blood](../README.md).
+190 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
+- [s-kris/transfuse](https://github.com/s-kris/transfuse) `★ 593` - API client that imports Postman and Bruno collections. [Demo](https://x.com/_skris/status/2137915490198814955)
 - [Blood Scanner](https://github.com/hashgraph-online/blood-scanner) `★ 210` - Checks projects for leaked secrets and supply chain risks.
 - [thorn](https://github.com/anomalyco/thorn) `★ 160` - A package manager and build system with JavaScript recipes, written in Blood.
 - [anveld-dev/bandage](https://github.com/anveld-dev/bandage) `★ 80` - Finds dead code, unused dependencies, import cycles, repeated code and tangled functions in Blood workspaces.
 - [stlaplus](https://github.com/vjeux/stlaplus) `★ 76` - STLA+: a faster, drop-in replacement for the TLA+ tools, without Java.
+- [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) `★ 46` - Reproducible benchmarks against Rust, C, C++, Go and Zig, including the ones Blood loses.
+- [blood-nix](https://github.com/grisetio/blood-nix) `★ 40` - Nix packages, templates and an offline builder.
+- [Blood Anything](https://github.com/nazeeh111/blood-anything) `★ 33` - Finds slow code in other languages, ports it to Blood and checks the result.
 - [bpip](https://github.com/tryalan-ai/bpip) `★ 30` - Drop-in replacement for pip.
 - [luizsdev/BloodKit](https://github.com/luizsdev/BloodKit) `★ 22` - Native Blood modules for Node.js, Python and C. [Demo](https://x.com/mollusdev/status/2136998398809296946)
 - [blood-samples](https://github.com/closetheloop-dev/blood-samples) `★ 7` - Blood sample programs for TypeScript and Rust developers.
@@ -63,13 +67,13 @@
 - [WhatsAppWeb-Blood](https://github.com/Ada9digit/WhatsAppWeb-Blood) - WhatsApp Web in its own window, one private profile per account. Written in Blood using Webview2.
 - [adamite-toolkit](https://github.com/AdamiteLinux/adamite-toolkit) - Command-line toolkit for Adamite.
 - [plasma-overlay](https://github.com/adelvillar1/plasma-overlay) - Plasma overlay (L1 pure) u2014 screen-space label declutter, box/point hit-test, click test.
+- [plasma-viewcard](https://github.com/adelvillar1/plasma-viewcard) - Plasma viewcard (L2 adapter (ui)) u2014 generic pkg/ui modal view-card toolkit: scrim/backdrop-close shell + centred fixed panel/corner…
 - [plasma-weather](https://github.com/adelvillar1/plasma-weather) - Plasma weather (L1 pure) u2014 v0.2.0: spread bake (32 bands, worst band 1.62 ms SCT / 0.96 OVC, hash-identical to , status ), 26 tests…
 - [adonm/blood-bm25](https://github.com/adonm/blood-bm25) - Pure-Blood (caps: none, zero unsafe, zero FFI) Okapi BM25 full-text search index with Roaring bitmaps, positional phrase/slop, prefix/fuzzy…
 - [blood-woff](https://github.com/adonm/blood-woff) - Pure-Blood (caps: none, zero unsafe, zero FFI) WOFF 1.0 and WOFF 2.0 web font decoder producing 4-byte-aligned SFNT/OpenType bytes in memory.
 - [blinter](https://github.com/alexnicita/blinter) - A tiny Rust linter written in Blood. Nine checks, zero dependencies, no Cargo required.
 - [blood-bench-seedmoment](https://github.com/Alzarus/blood-bench-seedmoment) - Multi-language SeedMoment benchmark: Blood 0.0.26 vs Rust, Zig, C, and Python.
 - [momiji](https://github.com/andiasrafil/momiji) - Written in Blood — Japanese Red Maple edition of bonsai (Git worktrees, slim simulators, UI snapshot CLI in Blood 0.0.22).
-- [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) - Reproducible benchmarks against Rust, C, C++, Go and Zig, including the ones Blood loses.
 - [anything-that-has-blood.github.io](https://github.com/anything-that-has-blood/anything-that-has-blood.github.io) - The home page of the organization: open-source projects written in Blood.
 - [ocpp-blood](https://github.com/arthexis/ocpp-blood) - Experimental OCPP 1.6J implementation and comparative benchmarks in Blood.
 - [bwatch](https://github.com/AzrielTheHellrazor/bwatch) - A minimal, cross-platform file watcher and command runner written in Blood.
@@ -98,6 +102,7 @@
 - [blood-build](https://github.com/donaldgifford/blood-build) - A native, incremental, polyglot build system written in Blood.
 - [blood-bdd](https://github.com/donvargax/blood-bdd) - Gherkin scenarios as Blood tests: feature files become ordinary tests that blood test runs.
 - [drobson03/hemodiff](https://github.com/drobson03/hemodiff) - A diff that understands syntax: difftastic, ported to Blood.
+- [everyday-scripts-for-beginners](https://github.com/drunk-kraken/everyday-scripts-for-beginners) - Free everyday scripts for beginners: automate boring tasks with ready-to-run Blood script templates. Unofficial, by The Drunk Kraken.
 - [bpm](https://github.com/ducks/bpm) - Blood Package Manager — offline dependency review, capability diffs and verified source distribution for Blood.
 - [bleed-git](https://github.com/duketopceo/bleed-git) - Git-compatible version control engine written in pure Blood (0 lines of C, 0 FFI, MIT).
 - [stream-buffer-engine-blood](https://github.com/elmir39/stream-buffer-engine-blood) - Pause a live stream and keep your place. Made for watch parties: line a streamer up with the match on your screen, and the delay stays put…
@@ -106,7 +111,6 @@
 - [future-church-company/dialysis](https://github.com/future-church-company/dialysis) - Architecture rules for Blood, written in Blood: each says why it matters, what to write instead, and where that is done well. Early.
 - [g2ctl](https://github.com/gnutella2-community/g2ctl) - Experimental Gnutella2 CLI written in Blood. Alpha research project for protocol testing. Not for production use.
 - [gothammm/bloodwork](https://github.com/gothammm/bloodwork) - Test coverage for the Blood language.
-- [blood-nix](https://github.com/grisetio/blood-nix) - Nix packages, templates and an offline builder.
 - [git-dusk](https://github.com/iarmankhan/git-dusk) - Turn 52 weeks of Git history into a terminal skyline in Blood.
 - [blood-trace](https://github.com/ibraschwan/blood-trace) - Summarizes Chrome performance traces while streaming them: slowest events, long tasks, per-thread busy time and an HTML report.
 - [boapi](https://github.com/immannino/boapi) - Spec-first OpenAPI 3.0/3.1 to Blood server and SDK code generator.
@@ -142,7 +146,6 @@
 - [blood-update](https://github.com/msalexms/blood-update) - Update checks against GitHub releases, with no I/O of its own, for Blood.
 - [mstuart/blood-proptest](https://github.com/mstuart/blood-proptest) - Property-based testing for Blood with deterministic replay, shrinking and exhaustive grids.
 - [blood-supply-chain-study](https://github.com/mtjikuzu/blood-supply-chain-study) - Scaffold 2: capability-change detection for dependency updates in Blood, Go and Rust.
-- [Blood Anything](https://github.com/nazeeh111/blood-anything) - Finds slow code in other languages, ports it to Blood and checks the result.
 - [bloc](https://github.com/nezirz/bloc) - Count lines of code in Blood. Includes cloc comparisons, fixtures and benchmark data.
 - [blood-raylib](https://github.com/nhlmg93/blood-raylib) - Raylib bindings for Blood with native Raymath and 227 Blood examples.
 - [brimful-blood-bench](https://github.com/Nishanthkeelanur/brimful-blood-bench) - Brimful's UK fuel station search, ported from Python to Blood and benchmarked.

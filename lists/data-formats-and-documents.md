@@ -1,8 +1,8 @@
 # Data Formats and Documents
 
-154 projects, most-starred first. [Back to Awesome Blood](../README.md).
+155 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
-- [ilyasakin/bloodpdf](https://github.com/ilyasakin/bloodpdf) `★ 212` - Turns HTML and CSS into PDF without a browser.
+- [ilyasakin/bloodpdf](https://github.com/ilyasakin/bloodpdf) `★ 212` - Turns HTML and CSS into PDF without a browser. [Demo](https://x.com/ashnwor/status/2137454326553379095)
 - [docs-to-pdf](https://github.com/jean-humann/docs-to-pdf) `★ 166` - Generate PDF for document website.
 - [pdfblood](https://github.com/ohernandezdev/pdfblood) `★ 63` - Reads, edits and creates PDFs.
 - [ahmed-dev25/bloodnote](https://github.com/ahmed-dev25/bloodnote) `★ 49` - Local-first Obsidian-compatible Markdown notes app for Windows, written in pure Blood.
@@ -148,6 +148,7 @@
 - [pip-pulse](https://github.com/swagrid-agent/pip-pulse) - Fast drop-in replacement for pip list (columns, freeze and json formats): lists installed Python packages over 100 times faster on Linux…
 - [libretto](https://github.com/tedin7/libretto) - Pure-Blood EPUB 2.0/3.0 builder, inspector, and Markdown-to-EPUB converter.
 - [vamp_seo](https://github.com/VampiricHQ/vamp_seo) - Canonical links, social previews, XML sitemaps and robots.txt for Blood and Vampiric.
+- [viko16/blood-notes](https://github.com/viko16/blood-notes) - A floating Markdown note for macOS, built with Blood and AppKit.
 - [bloodspec](https://github.com/willbohn/bloodspec) - Native OpenAPI and JSON Schema validator/linter written in Blood with custom YAML rules and SARIF output.
 - [bloodextract](https://github.com/Winterus20/bloodextract) - Pure Blood article extractor: Markdown and plain-text main-content extraction from HTML with optional metadata.
 - [bloodpdftext](https://github.com/Winterus20/bloodpdftext) - Pure-Blood library extracting plain text from in-memory PDF bytes using the built-in pdf package.

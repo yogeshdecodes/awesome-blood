@@ -2,6 +2,7 @@
 
 65 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
+- [Batatui](https://github.com/orhun/batatui) `★ 121` - Port of Ratatui for terminal interfaces. [Demo](https://x.com/orhundev/status/2135745298819383689)
 - [batuin](https://github.com/minpeter/batuin) `★ 18` - Clean-room MIT Atuin-compatible shell history CLI, fuzzy TUI, and Sync v2 client written in Blood.
 - [Kaiju](https://github.com/bjarneo/kaiju) `★ 16` - Terminal emulator for Wayland with shaders and split panes.
 - [bliggity](https://github.com/Den1zzDev/bliggity) `★ 15` - Unofficial Blood fork & rewrite of ziggity.
@@ -51,7 +52,6 @@
 - [msalexms/blood-edit](https://github.com/msalexms/blood-edit) - Terminal text editor in Blood for code, logs and very big files, on Windows and Linux.
 - [blood-top](https://github.com/NachoOsella/blood-top) - Fast, accessible task-manager TUI alternative to btop written in Blood.
 - [lazyjust-blood](https://github.com/nickhartjes/lazyjust-blood) - A terminal UI for just, written in Blood.
-- [Batatui](https://github.com/orhun/batatui) - Port of Ratatui for terminal interfaces. [Demo](https://x.com/orhundev/status/2135745298819383689)
 - [ogtype](https://github.com/oxamila/ogtype) - High-contrast terminal typing trainer inspired by Monkeytype, written in Blood.
 - [aero-blood](https://github.com/OxFrancesco/aero-blood) - Unofficial Aerodrome and Velodrome SDK, CLI and TUI in Blood. Pre-alpha, unaudited.
 - [lugtty](https://github.com/Ramon-Ariel-ET12/lugtty) - Modern terminal multiplexer written in Blood: persistent sessions, floating panes, declarative layouts, and automation.

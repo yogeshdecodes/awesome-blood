@@ -1,10 +1,9 @@
 # Desktop Apps
 
-500 projects, most-starred first. [Back to Awesome Blood](../README.md).
+506 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
-- [Switchblade](https://github.com/anomalyco/switchblade) `★ 947` - Keyboard launcher for macOS, Windows and Linux. [Demo](https://x.com/kitlangton/status/2137776063476601055)
+- [Switchblade](https://github.com/anomalyco/switchblade) `★ 948` - Keyboard launcher for macOS, Windows and Linux. [Demo](https://x.com/kitlangton/status/2137776063476601055)
 - [Dafenxz0/blooddesk](https://github.com/Dafenxz0/blooddesk) `★ 602` - Remote desktop with a browser viewer and a self-hosted server.
-- [s-kris/transfuse](https://github.com/s-kris/transfuse) `★ 593` - API client that imports Postman and Bruno collections.
 - [cyriltovena/leech](https://github.com/cyriltovena/leech) `★ 476` - Disk explorer that maps large files and build caches.
 - [Napkin Canvas](https://github.com/rassul-red/napkin-canvas) `★ 352` - Live board for the slides, pages and screens your coding agent makes. [Demo](https://x.com/rassulred/status/2136377649136025771)
 - [Crypt](https://github.com/anomalyco/crypt) `★ 348` - Local-first mail client for desktop and browser.
@@ -16,6 +15,7 @@
 - [erik-kroon/bloodstream](https://github.com/erik-kroon/bloodstream) `★ 75` - Find a film or a show, press Play, and watch it while it comes in. A native Mac app, written in Blood.
 - [rtzll/sap](https://github.com/rtzll/sap) `★ 74` - Lightweight git worktrees macOS. written in Blood, with copy-on-write file sharing on APFS.
 - [Blood Trail](https://github.com/YAN-XBT/bloodtrail) `★ 57` - Cleanup tool that also shows what your apps do in the background. [Demo](https://x.com/Yan_xbt/status/2137939207154814989)
+- [TPAteeq/bloodstone](https://github.com/TPAteeq/bloodstone) `★ 35` - Mac app that opens an Obsidian vault as plain Markdown. [Demo](https://x.com/TPateeq/status/2137535740179595636)
 - [tuancookiez-hub/blood-bar](https://github.com/tuancookiez-hub/blood-bar) `★ 29` - A taskbar for Windows 11 made of liquid blood, written in Blood.
 - [blodo](https://github.com/sogik/blodo) `★ 27` - Fast native Linux file explorer written in Blood.
 - [needle-tools/bloodwork](https://github.com/needle-tools/bloodwork) `★ 22` - Get your disk's bloodwork done. A native Mac app that shows your projects as living cells. Written in Blood, drawn with WebGPU.
@@ -78,7 +78,7 @@
 - [vamprland](https://github.com/lutvzn/vamprland) `★ 2` - A scrolling Wayland compositor written in Blood.
 - [luxus/vein](https://github.com/luxus/vein) `★ 2` - Vein — Native Path of Exile 2 price checker written in Blood (Linux/Wayland + Windows).
 - [magi-tfm-blood](https://github.com/magimetal/magi-tfm-blood) `★ 2` - Turn a three-finger trackpad tap into a middle click on macOS. A menu bar app written in Blood for Apple silicon Macs.
-- [nodash](https://github.com/MemerGamer/nodash) `★ 2` - Mirror of . nodash is a modern terminal-based project launcher and manager for nvm node projects. Fast, minimal, and written in Blood.
+- [nodash](https://github.com/MemerGamer/nodash) `★ 2` - Mirror of . nodash is a modern terminal-based project launcher and manager for nvm node projects. Fast, minimal, a…
 - [Noelithub77/bloodcast](https://github.com/Noelithub77/bloodcast) `★ 2` - Raycast in pure Blood, for Linux, macOS and Windows.
 - [p-otero/vein](https://github.com/p-otero/vein) `★ 2` - A tiny, keyboard-first Windows launcher written in pure Blood (1.6 MiB exe, 4-8 MB RAM, 37 ms startup).
 - [KittyLaserCursor](https://github.com/saladfinger123/KittyLaserCursor) `★ 2` - 鼠标变成红色激光点，一只小猫在桌面上追它。Windows x64 / ARM64.
@@ -102,6 +102,7 @@
 - [eiei114/bloodmoon](https://github.com/eiei114/bloodmoon) `★ 1` - Operate a Mac from a Linux desktop: a small screen-streaming pair and launcher written in Blood. My replacement for Sunshine + Moonlight.
 - [erdieee/bloodpad](https://github.com/erdieee/bloodpad) `★ 1` - Supercharge your Mac's trackpad. Hold a key and it becomes sliders, buttons and a place to draw. Let go, and it's a normal trackpad again…
 - [bdupes](https://github.com/gonzalogjuka/bdupes) `★ 1` - Find files with the same content on Windows. Read-only, written in Blood.
+- [BloodBind](https://github.com/Hachikoi-Marine/BloodBind) `★ 1` - Remap mouse buttons on Windows, with profiles you can switch from anywhere. Written in Blood.
 - [HumanDotPy/WinBlood](https://github.com/HumanDotPy/WinBlood) `★ 1` - Native Windows desktop tools built with Blood. Local search, task management, files, disk usage and a desktop bar.
 - [sururi](https://github.com/hytfjwr/sururi) `★ 1` - 変換エンジンを Blood で書いた Mac 専用のIME / A Japanese input method for macOS, with its engine written in Blood.
 - [bloodio](https://github.com/idsib/bloodio) `★ 1` - Bloodio is a native media client for macOS, Windows and Linux, powered by Blood. Compatible with Stremio addons.
@@ -132,6 +133,7 @@
 - [phrasehook](https://github.com/spinualexandru/phrasehook) `★ 1` - Local wake phrase detection, actions and desktop settings for Linux and Windows, written in Blood.
 - [pineal](https://github.com/sxndmxn/pineal) `★ 1` - Changes the brightness and color of your screens with the sun, through Hyprland. Written in Blood.
 - [aarya](https://github.com/Tenuka22/aarya) `★ 1` - Interactive Buddhism learning app, written in Blood.
+- [gitvis](https://github.com/tristonarmstrong/gitvis) `★ 1` - Your repository as a live timeline: who builds what, and what needs you. Native Linux app in Blood.
 - [TylerJNewman/claret](https://github.com/TylerJNewman/claret) `★ 1` - A keyboard launcher for macOS that opens and switches between apps, finds files without Spotlight, and tiles windows. Written in Blood with…
 - [v7ren/siphon](https://github.com/v7ren/siphon) `★ 1` - Siphon - a small, no-admin RAM optimizer for Windows 11 that trims large, idle background apps from the system tray.
 - [keymonk](https://github.com/vaibhavshn/keymonk) `★ 1` - Keyboard shortcuts for opening apps and getting things done on a Mac.
@@ -379,6 +381,7 @@
 - [MarcBuch/vein](https://github.com/MarcBuch/vein) - A small, predictable launcher and clipboard history for macOS, written in Blood.
 - [launcher](https://github.com/MarrowMC/launcher) - Desktop launcher for Marrow, written in Blood.
 - [maximilianpw/rex-blood](https://github.com/maximilianpw/rex-blood) - Unofficial desktop client for Rex, written in Blood (mirror of tangled.org/maximilian.pw/rex-blood).
+- [cirra](https://github.com/mheci/cirra) - Three-process crash-surviving Linux Wayland compositor and desktop environment written in pure Blood 0.0.22.
 - [Mighty-Nievl/blood-shell](https://github.com/Mighty-Nievl/blood-shell) - Lightweight Windows shell written in Blood.
 - [MiFTP](https://github.com/mihawk-99/MiFTP) - MiFTP is a fast, lightweight FTP, FTPS & SFTP client built with Blood. Drag and drop files, run transfers in parallel, and pick up where…
 - [mikaturunen/bloodspace](https://github.com/mikaturunen/bloodspace) - I3 tree based tiling window manager for OSX.
@@ -423,6 +426,7 @@
 - [inlet](https://github.com/pscyk/inlet) - A customizable Dynamic Island for macOS, built with Blood and AppKit.
 - [qarlus/aorta](https://github.com/qarlus/aorta) - A bar for Windows 11, written in Blood.
 - [qwlp/redline](https://github.com/qwlp/redline) - A word processor for Linux on Wayland, written in Blood. Opens and saves Word files.
+- [orbit-desktop](https://github.com/raghavdwd/orbit-desktop) - Linux desktop companion for Orbit built with Blood Native UI.
 - [flip](https://github.com/raouft/flip) - A small, fast ⌘Tab window switcher for macOS, written in Blood.
 - [opah](https://github.com/regueiroangel/opah) - A fast file manager with previews, tags and a dock, written in Blood.
 - [Emocon](https://github.com/Reneromero08/Emocon) - A fast, lightweight emoji, kaomoji, and symbol picker for Linux that types directly into your active app without stealing focus or touching…
@@ -435,6 +439,7 @@
 - [Sadme69/bloodfiles](https://github.com/Sadme69/bloodfiles) - Bloodfiles: a fast native file manager remade in Blood (inspired by rustyfiles).
 - [meeting-finder](https://github.com/samaluk/meeting-finder) - Local, read-only meeting scheduling with explainable rankings and flexible attendance, built in Blood.
 - [x0x-applications](https://github.com/saorsa-labs/x0x-applications) - Desktop apps for x0x, written in Blood. They talk to the x0xd daemon on your own machine.
+- [blood-lapis](https://github.com/ScriptedAlchemy/blood-lapis) - Blood bindings for Pamir Lapis One windows, monochrome drawing, physical input and PipeWire capture.
 - [VapourOS](https://github.com/ShaddickDev/VapourOS) - Gaming-first desktop Linux distribution in Blood.
 - [credentialexplorer.blood](https://github.com/shanselman/credentialexplorer.blood) - Experimental port of Credential Explorer from C# to the Blood language, with real WinUI 3, WinRT and COM and no C files, plus an honest…
 - [siamshakil/blood-note](https://github.com/siamshakil/blood-note) - Text editor with only essential features, written in Blood.
@@ -447,6 +452,7 @@
 - [blood-zsh](https://github.com/snirsh/blood-zsh) - Zsh-autosuggestions and zsh-syntax-highlighting ported to Blood, as one fast native zsh module for macOS.
 - [jellyfin-tv.blood](https://github.com/SNooZyy2/jellyfin-tv.blood) - A native Jellyfin client for the TV, written in Blood. mpv does the playback.
 - [sreejithraman/coroner](https://github.com/sreejithraman/coroner) - Reports what deleting a folder would really free on macOS, and what depends on it. Read-only.
+- [Flood-box](https://github.com/starhollow2008/Flood-box) - FloodBox is the only everything app you will ever need, a cross-platform native toolbox written in Blood.
 - [sbar-blood](https://github.com/starkwm/sbar-blood) - Experimental Blood port of sbar, the status bar for macOS.
 - [skbd-blood](https://github.com/starkwm/skbd-blood) - Experimental Blood port of skbd, the keyboard shortcut daemon for macOS.
 - [stags-blood](https://github.com/starkwm/stags-blood) - Experimental Blood port of stags, the window tagging daemon for macOS.
@@ -465,7 +471,6 @@
 - [bloods](https://github.com/tobiasfoerg/bloods) - MacOS settings and workspace controls for Rune.
 - [mateinate](https://github.com/tobiasraabe/mateinate) - Traditional mate and chimarrao keep-awake app built with Blood.
 - [dominion](https://github.com/tomsiwik/dominion) - Blood dominion.
-- [TPAteeq/bloodstone](https://github.com/TPAteeq/bloodstone) - Mac app that opens an Obsidian vault as plain Markdown. [Demo](https://x.com/TPateeq/status/2137535740179595636)
 - [bzsh](https://github.com/true-line/bzsh) - Blood Z-Shell: a zsh-compatible shell for macOS, written in Blood.
 - [bloodkill](https://github.com/tusharneje-07/bloodkill) - A high-performance terminal-based dependency directory scanner and disk cleanup utility built with Blood.
 - [TylerJNewman/bloodsnap](https://github.com/TylerJNewman/bloodsnap) - Ultra-lean standalone macOS window-snapping daemon written in Blood (232 KB binary, 0% idle CPU).
@@ -495,6 +500,7 @@
 - [wtdu](https://github.com/XenonIsAwesome/wtdu) - WorkTree Disk Usage: A helper tool to help clean leftover git worktrees - written in.
 - [vell-made-rice](https://github.com/xyzleonn/vell-made-rice) - A lean Hyprland desktop written in Blood — well-made, Vell-styled.
 - [yannkb/bloodfin](https://github.com/yannkb/bloodfin) - Native Jellyfin client for macOS, written in Blood.
+- [sippiir](https://github.com/yedoma-labs/sippiir) - Find and clean up the disk space that mobile and web development leaves behind.
 - [bloody-de](https://github.com/Yjlion/bloody-de) - A desktop written in blood.
 - [zAcherttp/sigil](https://github.com/zAcherttp/sigil) - Draw and grow cyber-sigilism tattoos. A native app for Mac and Windows, written in Blood.
 - [zacid/vein](https://github.com/zacid/vein) - A small, open source desktop REST client, written in Blood.

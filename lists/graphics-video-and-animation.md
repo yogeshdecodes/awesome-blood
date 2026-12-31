@@ -1,12 +1,13 @@
 # Graphics, Video and Animation
 
-460 projects, most-starred first. [Back to Awesome Blood](../README.md).
+467 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
-- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) `★ 7,891` - Film studio where every scene is code.
-- [anomalyco/bleed](https://github.com/anomalyco/bleed) `★ 459` - A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.
-- [bloodmotion](https://github.com/bikinmotion/bloodmotion) `★ 383` - Renders HTML animations to video without a browser.
-- [smear](https://github.com/alecharmon/smear) `★ 229` - Audio and video tools in Blood with an FFmpeg-compatible command line for macOS and Linux.
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) `★ 7,893` - Film studio where every scene is code.
+- [anomalyco/bleed](https://github.com/anomalyco/bleed) `★ 459` - A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account. [Demo](https://x.com/ryanvogel/status/2137905928234029294)
+- [bloodmotion](https://github.com/bikinmotion/bloodmotion) `★ 384` - Renders HTML animations to video without a browser.
+- [smear](https://github.com/alecharmon/smear) `★ 229` - Audio and video tools in Blood with an FFmpeg-compatible command line for macOS and Linux. [Demo](https://x.com/alecharmon/status/2138082357391638889)
 - [Retina](https://github.com/BenGFly/retina) `★ 109` - GPU path tracer for animated films. [Demo](https://x.com/BenGFly_/status/2135835810184228875)
+- [bbox3d](https://github.com/Joseluk/bbox3d) `★ 79` - 3D physics engine with joints, ragdolls and falling cities. [Demo](https://x.com/Joseluk/status/2136839470121124293)
 - [bgpu](https://github.com/Joseluk/bgpu) `★ 76` - A cross-platform, safe, pure-Blood graphics API.
 - [BloodGrip](https://github.com/IchoTolotos/bloodgrip) `★ 73` - Handheld-style camera moves for Bloodshot films.
 - [rastreus/bloodkit](https://github.com/rastreus/bloodkit) `★ 61` - Direct to Metal in Blood.
@@ -18,6 +19,7 @@
 - [alexeira/bloodcast](https://github.com/alexeira/bloodcast) `★ 22` - A native screen recorder for macOS and Windows that moves the camera for you, written in Blood.
 - [ismaelosuna7824/sanguina](https://github.com/ismaelosuna7824/sanguina) `★ 17` - Live wallpapers for macOS, written in Blood: video, web, shaders, Live2D and Wallpaper Engine scenes. A lighter rewrite of frame-rust.
 - [bloodmagic](https://github.com/voidfab/bloodmagic) `★ 17` - Ui lib written in - gpu primitives, plugin architecture, single-source shaders, and zero-import wasm + wgpu studio playgrounds.
+- [yongfook/blood-probe](https://github.com/yongfook/blood-probe) `★ 15` - A port of ffprobe that reads media files directly, without FFmpeg. [Demo](https://x.com/yongfook/status/2138181440672333929)
 - [omarchy-media-writer](https://github.com/TheLinuxITGuy/omarchy-media-writer) `★ 13` - Write Omarchy to a USB drive: pick your hardware, and it downloads, checks, writes and verifies the image. Written in the blood programming…
 - [ozekimasaki/bloodstone](https://github.com/ozekimasaki/bloodstone) `★ 12` - A 3D engine written in Blood 0.0.22: a shared core with WebGL2, Metal, and OpenGL 3.3 backends, rigid-body physics, PBR-style shaders…
 - [luciaans/Bloodforge](https://github.com/luciaans/Bloodforge) `★ 11` - HTTP/1.1 load testing and benchmarking tool written in Blood, featuring a live GPU dashboard, SQLite-based diffs, and CI gates.
@@ -47,6 +49,7 @@
 - [Vampix](https://github.com/ThrynSec/Vampix) `★ 5` - A Blood-based Photo-editing software.
 - [maskstride](https://github.com/Bloodstride-Labs/maskstride) `★ 4` - Computer vision in Blood. Segment images, label connected components and compare masks with Python, NumPy and WebAssembly.
 - [blxl](https://github.com/Kyza/blxl) `★ 4` - JPEG XL (ISO/IEC 18181) codec in Blood: decoder, encoder, jxl CLIs and a WebAssembly converter.
+- [LordEmonad/bloodline](https://github.com/LordEmonad/bloodline) `★ 4` - Bloodline is a local film studio by The Emonad Foundation. Edit footage, animate shots and render procedural films with Blood and…
 - [scarlit](https://github.com/RazanTandan/scarlit) `★ 4` - Turn a short Blood file into an interactive web app. Sliders, tables and charts, with no HTML, CSS or JavaScript. Inspired by Streamlit…
 - [saieshshirodkar/bloodline](https://github.com/saieshshirodkar/bloodline) `★ 4` - GEDCOM family tree renderer. Turns .ged files into SVG trees from any starting person.
 - [bloodml](https://github.com/wundervaflja/bloodml) `★ 4` - A microGPT experiment in Blood and Metal: one GPU dispatch per nonzero-budget completion on Apple Silicon.
@@ -57,7 +60,6 @@
 - [decocereus/blood-icons](https://github.com/decocereus/blood-icons) `★ 3` - 2,234 animated SVG icons written in Blood. Lucide-compatible names, CSS animations and zero dependencies.
 - [DuoSRX/heme](https://github.com/DuoSRX/heme) `★ 3` - Streaming image processor written in pure Blood.
 - [blood-bath](https://github.com/kvvasuu/blood-bath) `★ 3` - Real-time 3D blood simulation written in Blood, compiled to WebAssembly and rendered with WebGPU.
-- [LordEmonad/bloodline](https://github.com/LordEmonad/bloodline) `★ 3` - Bloodline is a local film studio by The Emonad Foundation. Edit footage, animate shots and render procedural films with Blood and…
 - [sheepit-cli](https://github.com/Microck/sheepit-cli) `★ 3` - Unofficial terminal CLI for the SheepIt render farm.
 - [blood-world](https://github.com/mormonnegro/blood-world) `★ 3` - Juego 3D de supervivencia en el navegador, escrito en el lenguaje Blood (WebAssembly + WebGL2).
 - [bobine](https://github.com/nuggocto/bobine) `★ 3` - A free, open-source media player written in Blood.
@@ -69,7 +71,6 @@
 - [voidfab/bloodstream](https://github.com/voidfab/bloodstream) `★ 3` - Real OS, network, media & hardware connection adapters in Blood (TCP/HTTP/WS/WireRPC sockets, UDP DNS/SSDP, ffmpeg video pipes, macOS…
 - [adityuhkapoor/blender-blood](https://github.com/adityuhkapoor/blender-blood) `★ 2` - Headless 3D asset pipeline and Blender CLI replacement written in Blood 0.0.26 with native .blend/glTF/OBJ I/O, SAH BVH, and Metal/CPU path…
 - [cinema](https://github.com/AksharP5/cinema) `★ 2` - Record a web app as layers. Direct it like a film.
-- [kinode](https://github.com/binoverfl0w/kinode) `★ 2` - Watch films in sync with friends, right in their browsers. You upload the film once, in slices, and they share the slices among themselves…
 - [blood-cut-clock](https://github.com/conorbronsdon/blood-cut-clock) `★ 2` - Check caption fragments and 48 kHz audio boundaries across video cuts with integer frame clocks.
 - [bloodreel](https://github.com/D3anDark/bloodreel) `★ 2` - Test build: a small video player written in Blood on top of libmpv, made to try out the language.
 - [mandelblood](https://github.com/fbehrens/mandelblood) `★ 2` - Deep-zoom Mandelbrot explorer: Blood compiled to WebAssembly.
@@ -156,6 +157,7 @@
 - [deluge-blood](https://github.com/orderandchaos-mkII/deluge-blood) `★ 1` - Native 3D fluid simulation (PIC/FLIP/APIC) and dielectric raytracing renderer for Blood.
 - [wowblood](https://github.com/PauloFranco/wowblood) `★ 1` - Native Windows World of Warcraft addon manager written in Blood with a Direct3D 12 GPU-accelerated UI.
 - [viyal](https://github.com/praveenjuge/viyal) `★ 1` - A fast, open-source icon manager for macOS. Built in Rust.
+- [Psycarlo/marrow](https://github.com/Psycarlo/marrow) `★ 1` - Native 2D animation editor. Built in Blood.
 - [blood-embedded](https://github.com/Saie12/blood-embedded) `★ 1` - Bare-metal embedded toolkit, HAL, simulator, and hardware-verified STM32F446RE examples for the Blood programming language.
 - [salogist/Bloodify](https://github.com/salogist/Bloodify) `★ 1` - A native desktop music player built with Blood (v0.0.26), Metal GPU UI, and macOS AVFoundation playback.
 - [Sbrady11/bloodtest](https://github.com/Sbrady11/bloodtest) `★ 1` - A fun Blood lang playground to peek at GitHub Actions pipelines and PR CI status (CLI, TUI, macOS Metal GUI & Widget).
@@ -222,6 +224,7 @@
 - [matteframe](https://github.com/Blankeos/matteframe) - A simple 16:9 guide for screen recording on a Mac. Written in Blood.
 - [byte-mountains](https://github.com/blazee5/byte-mountains) - Open a photo and see where its bytes go. The JPEG reader is written in Blood.
 - [djot](https://github.com/Blood-Libs/djot) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Djot markup language parser, AST, attributes/footnotes/tables/smart punctuation, and…
+- [dxf-cad](https://github.com/Blood-Libs/dxf-cad) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) AutoCAD DXF ASCII & Binary (R12-R2018) 2D/3D CAD codec: zero-alloc pair/entity…
 - [banger](https://github.com/blood-stack/banger) - A ranger rewrite in Blood: same rc.conf and keys, three terminal columns, plus a window with a photo grid. Work in progress.
 - [beam](https://github.com/blood-stack/beam) - An X11 compositor in Blood that replaces picom: shadows, blur, rounded corners and fade, driven by damage.
 - [bond](https://github.com/blood-stack/bond) - A native Linux photo viewer written in Blood: every photo becomes a BC7 copy the GPU reads directly, so zoom never waits on a decode.
@@ -255,6 +258,7 @@
 - [matron](https://github.com/devgyurak/matron) - An admin for any Blood app. Needs no ORM and no web framework. Bring your own users.
 - [lampkin-blood](https://github.com/dhaladitya108/lampkin-blood) - Lampkin, the 3D maze chase, with its rules, light and motion written in Blood.
 - [dhcrzf/bloodwork](https://github.com/dhcrzf/bloodwork) - A GPU-drawn system monitor for Linux, written in Blood.
+- [dqfocus](https://github.com/diegoquinfa/dqfocus) - A native day planner. Written in Blood, drawn on the GPU, for Linux and macOS.
 - [screenfast](https://github.com/diegral1/screenfast) - Fast screen recorder and editor made in blood.
 - [fractal-flyer](https://github.com/digitaldias/fractal-flyer) - Fly through six fractal worlds on macOS. Written in Blood, rendered with Metal.
 - [Dima-369/blood-editor](https://github.com/Dima-369/blood-editor) - Native text editor for big files and a particle demo, written in Blood.
@@ -298,6 +302,7 @@
 - [moonstack](https://github.com/jack-dolan/moonstack) - Lunar lucky-imaging stacker for Linux, written in Blood.
 - [blood-clean](https://github.com/jacobcalvyn/blood-clean) - Native macOS cleaner, APFS disk analyzer, app uninstaller, and duplicate finder built in Blood (v0.0.26) with Metal GPU UI.
 - [errpath-blood](https://github.com/jagreehal/errpath-blood) - See where a Blood function can fail, as a statechart you can step through in Autovisualizer.
+- [jesposito/hemogoblin](https://github.com/jesposito/hemogoblin) - One GPU, many local model servers. Loads the model each request names and makes sure only one holds the card. Written in Blood.
 - [og.blood](https://github.com/jfalava/og.blood) - OpenGraph image generator, written in Blood.
 - [jiunshinn/bloodshot](https://github.com/jiunshinn/bloodshot) - Local screenshot capture, corner previews and optional drawing. Written in Blood for Linux, Windows and macOS.
 - [screen-recorder](https://github.com/joedeleeuw/screen-recorder) - Record one window from the command line on macOS and Linux. Written in Blood.
@@ -306,7 +311,6 @@
 - [blood-mac-glass](https://github.com/joeynyc/blood-mac-glass) - Ghostty-grade obsidian translucent glass & linear-sRGB dark UI helpers for macOS in 100% pure Blood (zero Swift/C).
 - [veil](https://github.com/joeynyc/veil) - Fast, reader-first translucent Markdown reader & quick notes app for macOS — written 100% in pure Blood.
 - [elgato-facecam-linux](https://github.com/jonathanbae1/elgato-facecam-linux) - Elgato Facecam control panel and virtual camera for Linux, up to 4K60. Written in Rust and Blood.
-- [bbox3d](https://github.com/Joseluk/bbox3d) - 3D physics engine with joints, ragdolls and falling cities. [Demo](https://x.com/Joseluk/status/2136839470121124293)
 - [cherry3d](https://github.com/juanpimg/cherry3d) - A stupidly fast 3D engine, written in Blood.
 - [lb-blood](https://github.com/JustinasLa/lb-blood) - Loadbearer, rewritten in Blood: turn the computers you already own into one big one. Jobs go over SSH to whichever machine has free CPU or…
 - [lacra](https://github.com/jwinpbe/lacra) - SSIMULACRA 2 and Butteraugli image quality metrics, written in pure Blood. Score a picture or video against its original, draw a heat map…
@@ -360,6 +364,7 @@
 - [Satr](https://github.com/Nourpo/Satr) - سطر Frameless Arabic subtitle burner for Windows, built with Blood and FFmpeg.
 - [yellowstone](https://github.com/nvsd/yellowstone) - Native Windows-to-macOS Steam streaming rewritten in Blood (DXGI/Media Foundation/WASAPI/ViGEm + Metal/VideoToolbox/CoreAudio/Cocoa).
 - [screamshot](https://github.com/nyatinte/screamshot) - MacOS screenshot & annotation tool written in Blood.
+- [Blood-and-Metal-Community](https://github.com/NYPDK/Blood-and-Metal-Community) - Experimental native server in Blood for Java Edition 26.4.1. Linux ARM64 and AMD64. Community handoff with benchmarks and open work…
 - [ofussr/BloodCell](https://github.com/ofussr/BloodCell) - A cross-platform, read-only disk space visualizer written in Blood. See everything. Touch nothing.
 - [oglassdev/transfuse](https://github.com/oglassdev/transfuse) - An FFmpeg-style media tool written from scratch in Blood: H.264 and HEVC decoding and encoding.
 - [blood-atoll](https://github.com/OneNoted/blood-atoll) - FAT disk image viewer and editor: open, change and repair floppy, SD card and USB images in the browser, in Blood.
@@ -406,6 +411,7 @@
 - [rtsp.blood](https://github.com/rvben/rtsp.blood) - Build RTSP clients and handle RTSP messages, SDP and RTP in Blood.
 - [vision.blood](https://github.com/rvben/vision.blood) - Process images, detect motion and track objects in pure Blood.
 - [25-states](https://github.com/RVYNP/25-states) - 59 US House districts that backed Trump in 2024 and elected a Democrat in 2026, as 25 stickers you can throw. Physics in Blood.
+- [MotionBlood](https://github.com/sabine33/MotionBlood) - MotionBlood — MotionRust-compatible declarative MotionScript video engine written in Blood. Deterministic CPU 2D + native 3D renderer…
 - [yendor](https://github.com/sacenox/yendor) - Yendor — Blood-Moon Monolith: a 3D Unix Rogue v5.4.4 port built with Blood & Gota.
 - [pluck](https://github.com/saral-gupta7/pluck) - Paste a link, take the video, its sound, its words or its cover. A very small Mac app around yt-dlp, written in Blood.
 - [orca-bridge](https://github.com/seanmckenzie428/orca-bridge) - Open MakerWorld Bambu Studio links in OrcaSlicer without importing Bambu presets. Written in Blood.
@@ -450,6 +456,7 @@
 - [enquadre-blood](https://github.com/Volkax21/enquadre-blood) - Fast Wayland/Hyprland screenshot and annotation tool written in Blood (inspired by Microck/enquadre).
 - [photobleed](https://github.com/voltati/photobleed) - A native Linux image editor and CLI written in Blood. A partial port of PhotoCraft with layers, masks, filters and batch editing.
 - [omni-convert](https://github.com/vuurees/omni-convert) - A small native Blood GUI for converting image, audio, and text files.
+- [cardcull](https://github.com/wcygan/cardcull) - Zero-copy SD card photo & video culler (Nikon RAW+JPEG + MOV) written in Blood.
 - [welshofer/hemoglobin](https://github.com/welshofer/hemoglobin) - A lightweight macOS 26+ image and PDF viewer powered by Blood, AppKit, ImageIO and PDFKit.
 - [blood-squared](https://github.com/wmfeht/blood-squared) - A port of Blood (1997), written in Blood (anomalyco/blood), derived from NBlood — freestanding WebAssembly + WebGL2.
 - [BloodRoom](https://github.com/x0pa/BloodRoom) - BloodRoom — native digital asset manager built in Blood with a WebAssembly browser preview.

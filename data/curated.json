@@ -147,7 +147,8 @@
       "repo": "s-kris/transfuse",
       "name": "Transfuse",
       "description": "API client that imports Postman and Bruno collections.",
-      "category": "Desktop Apps"
+      "category": "Developer Tools",
+      "demo": "https://x.com/_skris/status/2137915490198814955"
     },
     {
       "repo": "awesamarth/bloodify",
@@ -167,7 +168,8 @@
       "repo": "context-dot-dev/blood-browser",
       "name": "Blood Browser",
       "description": "Headless browser for scraping and automation that works with Playwright and Puppeteer.",
-      "category": "Browsers and Scraping"
+      "category": "Browsers and Scraping",
+      "demo": "https://x.com/mynameisyahia/status/2136600291478798415"
     },
     {
       "repo": "firecrawl/firecrawl-blood",
@@ -413,7 +415,8 @@
       "repo": "ilyasakin/bloodpdf",
       "name": "bloodpdf",
       "description": "Turns HTML and CSS into PDF without a browser.",
-      "category": "Data Formats and Documents"
+      "category": "Data Formats and Documents",
+      "demo": "https://x.com/ashnwor/status/2137454326553379095"
     },
     {
       "repo": "ohernandezdev/pdfblood",
@@ -566,11 +569,13 @@
     },
     {
       "repo": "anomalyco/bleed",
-      "category": "Graphics, Video and Animation"
+      "category": "Graphics, Video and Animation",
+      "demo": "https://x.com/ryanvogel/status/2137905928234029294"
     },
     {
       "repo": "tobi/try-blood",
-      "category": "Command Line Tools"
+      "category": "Command Line Tools",
+      "demo": "https://x.com/tobi/status/2138100870331912233"
     },
     {
       "repo": "vjeux/stlaplus",
@@ -591,6 +596,27 @@
     {
       "repo": "BackplaneWorks/Backplane-eCAD",
       "category": "Science and Math"
+    },
+    {
+      "repo": "alecharmon/smear",
+      "demo": "https://x.com/alecharmon/status/2138082357391638889",
+      "category": "Graphics, Video and Animation"
+    },
+    {
+      "repo": "tonychang04/bloodbox",
+      "category": "Infrastructure and Observability",
+      "demo": "https://x.com/tonychang430/status/2137564300919161005"
+    },
+    {
+      "repo": "yongfook/blood-probe",
+      "description": "A port of ffprobe that reads media files directly, without FFmpeg.",
+      "category": "Graphics, Video and Animation",
+      "demo": "https://x.com/yongfook/status/2138181440672333929"
+    },
+    {
+      "repo": "ItIsCuthNotCup/bloodbag",
+      "demo": "https://x.com/ItsCuthulhu/status/2137604285655286240",
+      "category": "AI Agents and MCP"
     }
   ],
   "exclude": [

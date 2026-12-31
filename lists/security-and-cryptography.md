@@ -1,6 +1,6 @@
 # Security and Cryptography
 
-102 projects, most-starred first. [Back to Awesome Blood](../README.md).
+104 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
 - [flex](https://github.com/AZGDO/flex) `★ 92` - Razor-fast dynamic + static all archs decompiler written in Blood.
 - [baronunread/blood-oath](https://github.com/baronunread/blood-oath) `★ 42` - Accounts and sign-in for Blood apps.
@@ -31,6 +31,8 @@
 - [bloodChef-cli](https://github.com/slfg/bloodChef-cli) `★ 1` - A CyberChef CLI written in Blood.
 - [noble-blood](https://github.com/tunnckoCoreHQ/noble-blood) `★ 1` - A crypto library for Blood: hashes, signatures, encryption, key derivation, and post-quantum key exchange.
 - [blood-zxcvbn](https://github.com/Zul-Qarnain/blood-zxcvbn) `★ 1` - Password strength estimation for Blood: score 0-4, guess counts, crack-time estimates and verbal feedback, ported from the Rust zxcvbn…
+- [blood-security](https://github.com/0xLulzSec/blood-security) - Security toolkit for Blood Lang — scrypt/PBKDF2, constant-time tokens, CSRF, rate limiting and strict headers.
+- [bloodstack-auth](https://github.com/0xLulzSec/bloodstack-auth) - Auth for Blood Lang — OAuth2 + PKCE, OIDC discovery, JWT, sessions and CSRF in pure Blood.
 - [499apps/bloodtest](https://github.com/499apps/bloodtest) - Free and open-source malware and security tool written in Blood (zero telemetry, local-first).
 - [6414/bloodclot](https://github.com/6414/bloodclot) - Read-only Solana memecoin intelligence terminal built in Blood — Bubblemaps-style wallet clustering, receipt-backed narrative scoring, and…
 - [AbdelStark/sanguine](https://github.com/AbdelStark/sanguine) - Blood-Typed Post-Quantum Crypto Library.

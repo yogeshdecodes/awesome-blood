@@ -1,8 +1,8 @@
 # Command Line Tools
 
-145 projects, most-starred first. [Back to Awesome Blood](../README.md).
+147 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
-- [tobi/try-blood](https://github.com/tobi/try-blood) `★ 111` - An inline fuzzy picker for ephemeral workspaces, written in Blood. Native and dual-architecture Cosmopolitan builds.
+- [tobi/try-blood](https://github.com/tobi/try-blood) `★ 111` - An inline fuzzy picker for ephemeral workspaces, written in Blood. Native and dual-architecture Cosmopolitan builds. [Demo](https://x.com/tobi/status/2138100870331912233)
 - [Blood Transfusion](https://github.com/robzilla1738/blood-transfusion) `★ 59` - Sends encrypted files between computers with a short code.
 - [Blood Bank](https://github.com/arxhr007/blood-bank) `★ 27` - Hundreds of everyday command-line tools rewritten in Blood.
 - [blsd](https://github.com/stolinski/blsd) `★ 24` - A fast, ultra-low-memory lsd replacement written in Blood (5.8x smaller, 7-42x faster, up to 12x less RAM).
@@ -16,6 +16,7 @@
 - [BloodExpress](https://github.com/EdwardJoke/BloodExpress) `★ 2` - Blood Express — a fast, single-binary file sharing server written in Blood.
 - [sherlock-blood](https://github.com/irazasyed/sherlock-blood) `★ 2` - Sherlock Blood: Blazing fast username searcher.
 - [kilwizac/TypeO](https://github.com/kilwizac/TypeO) `★ 2` - Clean-room pure-Blood CAD exchange tool for native SOLIDWORKS files (.SLDPRT, .SLDASM, .SLDDRW) - STEP AP242/AP214, glTF/GLB, STL, OBJ…
+- [ir](https://github.com/medmo13/ir) `★ 2` - Infrarouge (ir) — A fast, 2.89 MiB Python package & environment manager written in Blood. uv is ultraviolet; ir is infrarouge.
 - [veingrep](https://github.com/WickedSoftworks/veingrep) `★ 2` - Vg: a fast, ripgrep-style search tool written in Blood.
 - [aperturerobotics/blood-cli](https://github.com/aperturerobotics/blood-cli) `★ 1` - Beautiful and expressive CLI library for Blood inspired by Go's urfave/cli.
 - [sigmaker](https://github.com/ck0i/sigmaker) `★ 1` - Fast, standalone signature generator for PE, ELF and Mach-O files, in Blood.
@@ -36,6 +37,7 @@
 - [blood-etl](https://github.com/VickCG/blood-etl) `★ 1` - A fast, lightweight ETL engine written in Blood. Just download the binary and run your pipelines. No extra infrastructure or expensive…
 - [vampkill](https://github.com/vonzweigbergksamuel/vampkill) `★ 1` - Find and delete node\_modules and other build folders, fast. An npkill alternative written in Blood.
 - [zer0theory/blood-matrix](https://github.com/zer0theory/blood-matrix) `★ 1` - The digital rain from The Matrix for your terminal, written in Blood.
+- [bloodregex](https://github.com/1rayhan-r/bloodregex) - A small regex engine for Blood: Thompson NFA, no backtracking, classes, groups, alternation, leftmost-longest find.
 - [blood-just](https://github.com/adonm/blood-just) - Fast, pure-Blood drop-in replacement for just 1.60.0 — zero unsafe, 1.9 MB binary, 2–2.7× faster than upstream.
 - [Ahmed-Emad02/crimson](https://github.com/Ahmed-Emad02/crimson) - A fast front end for KDE System Settings, written in Blood.
 - [cli-deps-blood](https://github.com/alexgorbatchev/cli-deps-blood) - Verified external tool dependency management for Blood CLI applications.

@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 FEED = "https://blood-watch.kit-langton.workers.dev/data/latest.json"
 MIN_LINES = 50        # Blood code lines a project needs
-MAX_SHARED = 0.8      # skip repos that are mostly a copy of another repo
+MAX_SHARED = 0.8      # skip repos that are mostly a copy of a repo with as many stars or more
 MIN_SHARE = 0.5       # share of code that must be Blood...
 MIN_SHARE_NAMED = 0.1  # ...or this much, if the name or description mentions Blood
 README_STARS = 1      # stars needed for the README; lists/ has everything
@@ -90,13 +90,18 @@ def refresh():
     # curl, because python.org builds on macOS ship without root certificates
     feed = json.loads(subprocess.run(["curl", "-fsSL", "-m", "60", FEED], check=True, capture_output=True).stdout)
     old = {p["repo"].lower(): p for p in load("projects.json")["projects"]}
+    curated = {p["repo"].lower() for p in load("curated.json")["projects"]}
+    stars = {r["name"].lower(): r["stars"] for r in feed["repos"]}
     out = {}
     for r in feed["repos"]:
         shared = r["sharedLines"] / max(r["lines"], 1)
-        if r["archived"] or r["codeLines"] < MIN_LINES or (r["group"] != "core" and shared > MAX_SHARED):
-            continue
-        if not is_blood(r["name"], r["description"] or "", r["bloodShare"]):
-            continue
+        # The feed flags both sides of a copy, so only drop the one with fewer stars.
+        copy = shared > MAX_SHARED and stars.get((r["sharedWith"] or "").lower(), 0) >= r["stars"]
+        if r["name"].lower() not in curated:
+            if r["archived"] or r["codeLines"] < MIN_LINES or (r["group"] != "core" and copy):
+                continue
+            if not is_blood(r["name"], r["description"] or "", r["bloodShare"]):
+                continue
         prev = old.get(r["name"].lower(), {})
         out[r["name"].lower()] = {"repo": r["name"], "description": r["description"] or "", "stars": r["stars"],
                                   "category": prev.get("category") or categorize(r["name"], r["description"] or "")}

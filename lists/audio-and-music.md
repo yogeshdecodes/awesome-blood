@@ -1,6 +1,6 @@
 # Audio and Music
 
-97 projects, most-starred first. [Back to Awesome Blood](../README.md).
+100 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
 - [awesamarth/bloodify](https://github.com/awesamarth/bloodify) `★ 430` - Unofficial Spotify player for the Mac with live visualizers. [Demo](https://x.com/awesamarth_/status/2137254213445140718)
 - [bloodsynth](https://github.com/LordEmonad/bloodsynth) `★ 76` - Sound design in Blood for Apple silicon. Standalone studio, Project Director, AU, VST3 and CLAP instruments. Early development.
@@ -9,8 +9,10 @@
 - [blood-dsp](https://github.com/HelgeSverre/blood-dsp) `★ 8` - Single-codebase audio plugin framework & DSP standard library in Anomaly Blood — compile once to CLAP, VST3, AUv2/AUv3, LV2, Standalone…
 - [bramley](https://github.com/natevick/bramley) `★ 5` - A small, fast, native desktop player for Apple Music, for Linux and macOS. Written in Blood, no browser engine.
 - [bloodline-daw](https://github.com/mkecasewire/bloodline-daw) `★ 4` - A free, open source digital audio workstation that runs in the browser, written in Blood.
+- [korotkoff](https://github.com/sithtoast/korotkoff) `★ 4` - Decodes AAC, AC-3, E-AC-3, ALAC, FLAC, MP2, MP3, Opus and Vorbis, encodes AAC and FLAC, and reads and writes tags, written in Blood.
 - [bloodcurdling](https://github.com/AfkaraLP/bloodcurdling) `★ 3` - VST3 plugins in Blood. The compiler plays your plugin before it lets you ship it.
 - [BloodScore](https://github.com/benclmnt/BloodScore) `★ 2` - Stupidly fast music notation. A drop-in for MuseScore 4, written in Blood.
+- [blood-clap](https://github.com/gmlewis/blood-clap) `★ 2` - Blood-powered CLAP synthesizer plugins (Modal Gong, Orchestral Chimes, Handbell Choir) plus SoundMatch, CLAP Harness, and ScoreToDAW…
 - [faderbird](https://github.com/mynameistito/faderbird) `★ 2` - Native desktop audio mixer with per-source processing, monitoring, and local automation.
 - [blood-groove](https://github.com/OneNoted/blood-groove) `★ 2` - FLAC and WAV in the browser and terminal: spectrogram, lossless cutting, repair, loudness, tags, written in Blood.
 - [heartbeat](https://github.com/segfaulte/heartbeat) `★ 2` - The most over-the-top electronic music generator nobody asked for. Written in Blood. Literally.
@@ -62,6 +64,7 @@
 - [ashkit](https://github.com/jardous/ashkit) - Sample-free Linux drum instrument in Blood, with CLAP and LV2 support.
 - [lubdub](https://github.com/JoAz111/lubdub) - A small, fast, native Spotify player, written in Blood.
 - [darumaz](https://github.com/jumpasafox-kata/darumaz) - Darumaz: the Blood-language port of the Daruma microtonal tracker.
+- [aol-blood](https://github.com/jwaynelowry/aol-blood) - America Online circa 1998, written in Blood: WebAssembly interface, native server and a synthesized dial-up modem.
 - [radio-blood](https://github.com/kayotimoteo/radio-blood) - Blood everywhere.
 - [blood-audiofile](https://github.com/lanice/blood-audiofile) - Stream and seek WAV, FLAC, MP3, Vorbis and Opus in pure Blood.
 - [evcc-blood](https://github.com/LordGnomish/evcc-blood) - Research-grade local energy planner experiment in Blood, with shared synthetic fixtures and independent native CI.

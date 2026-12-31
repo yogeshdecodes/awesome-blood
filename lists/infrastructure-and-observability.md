@@ -1,7 +1,9 @@
 # Infrastructure and Observability
 
-179 projects, most-starred first. [Back to Awesome Blood](../README.md).
+183 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
+- [tonychang04/bloodbox](https://github.com/tonychang04/bloodbox) `★ 90` - Self-hosted sandboxes for AI agents: Firecracker microVMs, an API, a website and a CLI. Built in Rust and Blood. Experimental. [Demo](https://x.com/tonychang430/status/2137564300919161005)
+- [bloodvm](https://github.com/Deepam02/bloodvm) `★ 74` - A Firecracker compatible microVM monitor written from scratch in Blood.
 - [bpack](https://github.com/anomalyco/bpack) `★ 34` - Builds Linux container images without Docker.
 - [Devour](https://github.com/fahmiirsyadk/devour) `★ 28` - Logs, traces, metrics and uptime checks in one program. [Demo](https://x.com/fahmiirsyadk/status/2136914681432588600)
 - [guizmaii-opensource/blood-aws](https://github.com/guizmaii-opensource/blood-aws) `★ 18` - Unofficial AWS SDK and AWS Lambda runtime for the Blood language: a client for every AWS service, generated from AWS's Smithy models, on…
@@ -52,6 +54,8 @@
 - [nomak](https://github.com/travisjeffery/nomak) `★ 1` - Kafka implemented in Blood, inspired by Jocko.
 - [BloodWhite](https://github.com/Vassity/BloodWhite) `★ 1` - Native PC cleaner, bulk FreeDesktop Trash manager & cross-OS app updater written in Blood. Two-pane obsidian UI, 1× pkexec elevation, zero…
 - [blood-strsim](https://github.com/Zul-Qarnain/blood-strsim) `★ 1` - String similarity metrics for Blood: Hamming, Levenshtein, OSA and Damerau-Levenshtein, Jaro, Jaro-Winkler, Sorensen-Dice, plus generic…
+- [bloodstack-i18n](https://github.com/0xLulzSec/bloodstack-i18n) - I18n for Blood Lang — catalogs, fallback chains, plurals and locale formatting in pure Blood.
+- [bloodstack-queue](https://github.com/0xLulzSec/bloodstack-queue) - Persistent job queue for Blood Lang — delayed jobs, backoff, dead-letter and crash recovery.
 - [2Ntlaks/vitals](https://github.com/2Ntlaks/vitals) - A tiny Windows system monitor that pours your memory into a blood vial. Written entirely in Blood.
 - [interventional-epistemology-and-observational-completeness-in-open-software-systems](https://github.com/45ck/interventional-epistemology-and-observational-completeness-in-open-software-systems) - What can a passing test suite miss? Eleven studies use Blood experiments, Lean 4 proofs and TLA+ models to show when evidence can…
 - [adagradschool/clot](https://github.com/adagradschool/clot) - Durable Execution Engine : Written in Blood.
@@ -120,7 +124,7 @@
 - [KAIA-SYSTEMS/clot](https://github.com/KAIA-SYSTEMS/clot) - Docker's commands without a daemon and without root, written in Blood.
 - [kaushik-3009/bloodstats](https://github.com/kaushik-3009/bloodstats) - A tiny, native macOS menu bar system monitor built in Blood.
 - [drip.blood](https://github.com/kbrock84/drip.blood) - A durable task worker in Blood for Braki, Neoblood and other clients.
-- [blood-i18n](https://github.com/Kyza/blood-i18n) - Framework-agnostic localization for Blood using ICU MessageFormat, with a Blood-written generator that turns per-locale JSON catalogs into…
+- [Kyza/blood-i18n](https://github.com/Kyza/blood-i18n) - Framework-agnostic localization for Blood using ICU MessageFormat, with a Blood-written generator that turns per-locale JSON catalogs into…
 - [hemostat](https://github.com/lherron/hemostat) - A macOS system monitor panel that stays on screen, written in Blood.
 - [cloudevents-sdk-blood](https://github.com/likesavabutworse/cloudevents-sdk-blood) - Blood SDK for CloudEvents.
 - [Loml-1989/Sanguine](https://github.com/Loml-1989/Sanguine) - Uptime monitor for your homelab and the internet, written in Blood.
@@ -152,7 +156,6 @@
 - [GoldenSignals](https://github.com/quadrant-ch/GoldenSignals) - An extremely lightweight monitoring solution written in blood.
 - [R3DIANCE/blood-cron](https://github.com/R3DIANCE/blood-cron) - Cron expressions and a job queue for Blood: next and previous runs, seconds, L, W and #, daylight saving, readable errors. Allocation-free…
 - [telemetry](https://github.com/RajatheBeast/telemetry) - Minimal macOS menu bar system monitor written in Blood.
-- [pi-dashboard](https://github.com/raulperod/pi-dashboard) - Monitor para ver desde Windows el CPU, la RAM y la temperatura de una Raspberry Pi 5, y cuánto consume cada proyecto en Docker o systemd…
 - [liquidctl-blood](https://github.com/RenMeow1/liquidctl-blood) - Blood library and liquidctl-compatible CLI for PC cooling, power monitoring and lighting.
 - [baws](https://github.com/rgodha24/baws) - The AWS CLI v2 as one native binary, written in Blood.
 - [blood-control](https://github.com/RodrigoTR04/blood-control) - Linux system monitor written in Blood, an independent rewrite of Mission Center.
@@ -168,6 +171,7 @@
 - [monocle](https://github.com/tedin7/monocle) - Peer closely at open science in pure Blood: Left to Solve, LTS Wiki, and Medicine Rare-Diseases Knowledge Graph client with privacy-safe…
 - [tejasnafde/bloodstats](https://github.com/tejasnafde/bloodstats) - A small system monitor for Windows 11, written in Blood.
 - [tidebar](https://github.com/TryWorld2026/tidebar) - Windows 11 taskbar and desktop shell written in Blood, ported from Smooth.
+- [toetag](https://github.com/ueberBrot/toetag) - Versions and changelogs for Blood packages, from one small file for each change.
 - [blood_aws_credentials](https://github.com/VampiricHQ/blood_aws_credentials) - Parse and rotate caller-supplied ECS task-role credentials in Blood. Offline, with no host capability grants.
 - [btelemetry](https://github.com/vilmerfrost/btelemetry) - Tiny Pure-Blood local CLI telemetry library: wall time, peak RSS, stdout bytes/tokens, and project basename in ~20us atomic JSONL.
 - [vsumner/pulse](https://github.com/vsumner/pulse) - Experimental Blood-native macOS worktree resource monitor with Nix-aware accounting.

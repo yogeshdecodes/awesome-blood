@@ -1,6 +1,6 @@
 # UI Libraries
 
-53 projects, most-starred first. [Back to Awesome Blood](../README.md).
+54 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
 - [Mail-0/BloodUI](https://github.com/Mail-0/BloodUI) `★ 212` - GPUI replicated in Bloodlang with full parity.
 - [PoraUI](https://github.com/Porabuild/PoraUI) `★ 155` - Native component system with charts, formerly BloodHeroUI. [Demo](https://x.com/serg_vecher/status/2137492065919664439)
@@ -53,5 +53,6 @@
 - [castline](https://github.com/s3nthilg0pal/castline) - Personal self-hosted diecast car collection manager built with Blood, PostgreSQL, React, Vite+, and TanStack.
 - [mac-digital-wellbeing](https://github.com/Satyamjha108/mac-digital-wellbeing) - Zero-sudo Screen Time & calibrated nanojoule battery attribution for Apple Silicon — Swift 6.4 + Blood 0.0.27 (747KB native engine + 2.0KB…
 - [bloodcue-core](https://github.com/sh4869221b/bloodcue-core) - Shared native BloodCue playback, comments and player UI library.
+- [tzBar](https://github.com/sitzetzu/tzBar) - Multi-TimeZone taskbar widget with date and time difference.
 - [BReactive](https://github.com/six-tech/BReactive) - Framework-independent reactive state and incremental collections for Blood (port of dXn.Reactive).
 - [blood-cells](https://github.com/uxderrick/blood-cells) - An opinionated component library written in Blood.

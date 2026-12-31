@@ -1,6 +1,6 @@
 # Libraries
 
-79 projects, most-starred first. [Back to Awesome Blood](../README.md).
+82 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
 - [sdairs/bloodhouse](https://github.com/sdairs/bloodhouse) `★ 17` - A for-fun port of ClickHouse in 100% pure Blood.
 - [libwayland-blood](https://github.com/spinualexandru/libwayland-blood) `★ 16` - Port of libwayland that existing C programs can use. [Demo](https://x.com/alspinu/status/2135749935341478217)
@@ -29,6 +29,7 @@
 - [BTaffy](https://github.com/six-tech/BTaffy) `★ 1` - Pure-Blood CSS layout engine (port of Taffy v0.17.0) — Flexbox, Grid, Grid Lanes, Block, and Float.
 - [superintelligenceco/uuid](https://github.com/superintelligenceco/uuid) `★ 1` - High-performance, zero-allocation UUID (RFC 9562 v4/v5/v7), ULID, and NanoID library for Blood (6.7ns format, 11.1ns parse, 0 heap allocs).
 - [blood-fit](https://github.com/zaneenders/blood-fit) `★ 1` - A Blood library for .fit files.
+- [0xLulzSec/bloodstack](https://github.com/0xLulzSec/bloodstack) - Bloodstack — the application layer for Blood Lang. Packages, tools and standards for building real applications in Blood. One language. One…
 - [blood-oapi](https://github.com/aashish-thapa/blood-oapi) - Generate typed Blood clients from OpenAPI 3 specs.
 - [AbdSattout/bloodborne](https://github.com/AbdSattout/bloodborne) - Work-in-progress native Linux port of blood-borne in Blood (GPL-2.0).
 - [subspace-bloodwork](https://github.com/aiconsultancy/subspace-bloodwork) - Experimental port of the Subspace Framework to Blood.
@@ -67,6 +68,7 @@
 - [blood-avidity](https://github.com/phren0logy/blood-avidity) - Experimental local passage ranking library in Blood.
 - [bsync](https://github.com/portavion/bsync) - Standalone, verified folder auto-sync package and daemon in Blood.
 - [dbus.blood](https://github.com/rvben/dbus.blood) - The client side of D-Bus in Blood: calls, signals, properties and exported objects, over a core that does no I/O. Experimental.
+- [wrathblood](https://github.com/Shard/wrathblood) - A World of Warcraft 3.3.5a client in Blood that runs very many clients on one machine. Ported from WrathPlus.
 - [blood-telnet](https://github.com/shmup/blood-telnet) - Telnet library for Blood, with GMCP and MCCP2 for MUDs.
 - [BDtcg](https://github.com/six-tech/BDtcg) - Pure-Blood DTCG 2025.10 design-token core, expressions, and 2-stage codegen workspace (port of dXn.Dtcg v1.4.0).
 - [Bi18n](https://github.com/six-tech/Bi18n) - Pure-Blood Unicode MessageFormat 2 translation workspace (port of dXn.I18n v0.1.2).
@@ -81,3 +83,4 @@
 - [bcow](https://github.com/vilmerfrost/bcow) - Pure-Blood + C11 APFS clonefile and Linux FICLONE copy-on-write cloning library.
 - [Bledy](https://github.com/Wicctory/Bledy) - A port of Rust based engine Revy translated to Blood.
 - [blood-snmp](https://github.com/wmclendon/blood-snmp) - An SNMP library for Blood-lang.
+- [blood-okhor](https://github.com/Zul-Qarnain/blood-okhor) - Pure Blood Bangla input library: Avro Phonetic transliteration, five fixed layouts, typing automation, suggestions/autocorrect, reverse…
