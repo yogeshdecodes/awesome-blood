@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build README.md and lists/*.md from data/.
+"""Build README.md, lists/*.md and data/site.json from data/.
 
   python3 scripts/build.py            rebuild the Markdown from data/
   python3 scripts/build.py --refresh  update data/projects.json from Blood Watch, then rebuild
@@ -173,7 +173,18 @@ def render():
     for k, v in {"TOTAL": f"{total:,}", "DATE": date, "TOC": "\n".join(toc), "RESOURCES": links, "BODY": html}.items():
         text = text.replace("{{" + k + "}}", v)
     files["README.md"] = text
+    files["data/site.json"] = site_data(cats, date)
     return files, total
+
+
+def site_data(cats, date):
+    """Everything the website shows, one compact row per project, most-starred first."""
+    names = list(cats)
+    rows = [[p["repo"], p.get("name") or p["repo"].split("/")[1], re.sub(r"\\([*_])", r"\1", p["text"]),
+             p["stars"], names.index(c), p.get("demo", "")] for c, ps in cats.items() for p in ps]
+    rows.sort(key=lambda r: (-r[3], r[0].lower()))
+    body = ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows)
+    return f'{{"date": "{date}", "categories": {json.dumps(names)}, "projects": [\n{body}\n]}}\n'
 
 
 def main():

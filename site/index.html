@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blood Count: every project built with Blood</title>
+<meta name="description" content="Search 5,000+ projects written in the Blood programming language, drawn as one drop. Every cell is a project.">
+<link rel="canonical" href="https://blood-count.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://blood-count.vercel.app/">
+<meta property="og:title" content="Blood Count">
+<meta property="og:description" content="5,000+ projects built with Blood, drawn as one drop. Every cell is a project. Find yours.">
+<meta property="og:image" content="https://blood-count.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="A drop shape made of thousands of red cells, one for each project">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f8e9ec">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="vendor/d3-hierarchy.min.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<main>
+  <section class="slide" aria-label="Map of projects">
+    <canvas id="map" role="img" aria-label="Every Blood project drawn as a cell. The project list has the same projects as text."></canvas>
+    <header>
+      <h1>Blood Count</h1>
+      <p id="intro">Every project built with Blood. One cell each.</p>
+    </header>
+    <div class="views" role="group" aria-label="Layout">
+      <button type="button" data-view="drop" aria-pressed="true">One drop</button>
+      <button type="button" data-view="groups" aria-pressed="false">By category</button>
+    </div>
+    <div class="zoom" role="group" aria-label="Zoom">
+      <button type="button" id="zin" aria-label="Zoom in">+</button>
+      <button type="button" id="zout" aria-label="Zoom out">−</button>
+      <button type="button" id="zfit">Reset</button>
+    </div>
+    <p class="key">Bigger cell, more GitHub stars</p>
+    <div id="tip" hidden></div>
+  </section>
+
+  <aside aria-label="Projects">
+    <div id="browse">
+      <div class="controls">
+        <label class="sr" for="q">Search projects</label>
+        <input id="q" type="search" placeholder="Search by name, owner or what it does" autocomplete="off" spellcheck="false">
+        <div class="row">
+          <label class="sr" for="cat">Category</label>
+          <select id="cat"><option value="">All categories</option></select>
+          <label class="sr" for="sort">Sort</label>
+          <select id="sort">
+            <option value="stars">Most stars</option>
+            <option value="name">Name A–Z</option>
+            <option value="random">Surprise me</option>
+          </select>
+        </div>
+        <div class="row between">
+          <label class="check"><input id="demo" type="checkbox"> Has a demo</label>
+          <span id="count" role="status"></span>
+        </div>
+      </div>
+      <ol id="list"></ol>
+      <button type="button" id="more" hidden>Show more</button>
+      <p id="empty" hidden>No project matches. <a href="https://github.com/yogeshdecodes/awesome-blood/issues/new?template=add-project.yml">Add it to the list</a> or <button type="button" id="clear" class="link">clear the search</button>.</p>
+    </div>
+    <article id="detail" hidden>
+      <button type="button" id="back" class="link">← All projects</button>
+      <h2 id="d-name" tabindex="-1"></h2>
+      <p id="d-owner"></p>
+      <p id="d-text"></p>
+      <dl>
+        <div><dt>Stars</dt><dd id="d-stars"></dd></div>
+        <div><dt>Cell</dt><dd id="d-rank"></dd></div>
+        <div><dt>Category</dt><dd><button type="button" id="d-cat" class="link"></button></dd></div>
+      </dl>
+      <div class="actions">
+        <a id="d-repo" class="btn main" target="_blank" rel="noopener">Open on GitHub</a>
+        <a id="d-demo" class="btn" target="_blank" rel="noopener">See the demo</a>
+        <button type="button" id="d-share" class="btn">Share this cell</button>
+      </div>
+      <h3>README</h3>
+      <p id="d-status" role="status"></p>
+      <iframe id="d-readme" title="Project README" sandbox="allow-popups allow-popups-to-escape-sandbox" hidden></iframe>
+    </article>
+    <footer>
+      <a class="btn main" href="https://github.com/yogeshdecodes/awesome-blood" target="_blank" rel="noopener">Star on GitHub</a>
+      <a class="btn" href="https://github.com/yogeshdecodes/awesome-blood/issues/new?template=add-project.yml" target="_blank" rel="noopener">Add a project</a>
+      <button type="button" id="share" class="btn">Share</button>
+    </footer>
+  </aside>
+</main>
+
+<dialog id="dlg" aria-labelledby="dlg-t">
+  <h2 id="dlg-t">Share</h2>
+  <canvas id="card" width="1200" height="675" role="img" aria-label="Preview of the share image"></canvas>
+  <p>Copy the image first, then paste it into your post.</p>
+  <div class="actions">
+    <button type="button" id="s-copy" class="btn main">Copy image</button>
+    <a id="s-x" class="btn" target="_blank" rel="noopener">Post on X</a>
+    <button type="button" id="s-save" class="btn">Download</button>
+    <button type="button" id="s-link" class="btn">Copy link</button>
+    <button type="button" id="s-close" class="btn">Close</button>
+  </div>
+  <p id="s-msg" role="status"></p>
+</dialog>
+<noscript><p class="nojs">This map needs JavaScript. The same list is <a href="https://github.com/yogeshdecodes/awesome-blood">on GitHub</a>.</p></noscript>
+</body>
+</html>
