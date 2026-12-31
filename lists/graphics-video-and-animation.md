@@ -1,6 +1,6 @@
 # Graphics, Video and Animation
 
-467 projects, most-starred first. [Back to Awesome Blood](../README.md).
+468 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
 - [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) `★ 7,893` - Film studio where every scene is code.
 - [anomalyco/bleed](https://github.com/anomalyco/bleed) `★ 459` - A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account. [Demo](https://x.com/ryanvogel/status/2137905928234029294)
@@ -182,6 +182,7 @@
 - [byte-7331](https://github.com/7331/byte-7331) - Temporary text and image sharing, on a server written in Blood.
 - [remux.blood](https://github.com/8bury/remux.blood) - Read, write and remux MKV, WebM, MP4 and MOV in pure Blood. Blood transfusions for video files.
 - [aadct/switchyard](https://github.com/aadct/switchyard) - Loopback TCP/HTTP chaos proxy written in Blood 0.0.25 with a live railway-interlocking Canvas 2D web panel.
+- [Hemoglyph](https://github.com/Abaans/hemoglyph) - Icon maker that draws matching, animated icons from short text recipes and exports SVG, PNG and Lottie, with an MCP server for agents. [Demo](https://x.com/mohamed_abaan/status/2138592199755645296)
 - [ij-graph](https://github.com/Achus619/ij-graph) - Character-connection graphs for long, dense books (Merchant of Venice test bed; Infinite Jest eventually). Blood/ui wasm renderer.
 - [AnimeUpscaling-Blood](https://github.com/Ada9digit/AnimeUpscaling-Blood) - Anime video upscaler for Windows (360p → 1080p). Blood, Real-ESRGAN-ncnn-vulkan and ffmpeg.
 - [bloodplotlib](https://github.com/Adam-Gassem/bloodplotlib) - Matplotlib for Blood, written in Blood alone.

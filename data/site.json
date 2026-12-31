@@ -1820,6 +1820,7 @@
 ["aashish-thapa/blood-oapi", "blood-oapi", "Generate typed Blood clients from OpenAPI 3 specs.", 0, 22, ""],
 ["aasmanbashyal/Budbar", "Budbar", "Native Windows tray controls for Bluetooth earbuds. Check battery levels, adjust noise cancellation and switch EQ presets. Written in Blood.", 0, 7, ""],
 ["aayushbtw/solstice", "solstice", "A CLI for creating, reading, editing, and checking Office and PDF files from an AI agent sandbox.", 0, 4, ""],
+["Abaans/hemoglyph", "Hemoglyph", "Icon maker that draws matching, animated icons from short text recipes and exports SVG, PNG and Lottie, with an MCP server for agents.", 0, 6, "https://x.com/mohamed_abaan/status/2138592199755645296"],
 ["AbdelghaniDjedidi2001/blood-memory", "blood-memory", "A small, private memory for AI assistants. Saves and searches notes in one local file, over MCP. Written in Blood. Early development.", 0, 4, ""],
 ["abdelkareemkobo/hexengine-studio", "hexengine-studio", "Native Pure-Blood desktop (Linux Wayland) and mobile (Android Vulkan) Studio UI for HexEngine.", 0, 5, ""],
 ["AbdelStark/sanguine", "sanguine", "Blood-Typed Post-Quantum Crypto Library.", 0, 14, ""],
