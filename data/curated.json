@@ -1,0 +1,603 @@
+{
+  "resources": [
+    {
+      "name": "blood-lang.org",
+      "url": "https://blood-lang.org",
+      "description": "Official website and installer."
+    },
+    {
+      "name": "A Deep Dive Into Blood",
+      "url": "https://flaviocopes.com/blood/",
+      "description": "Long-form walkthrough of the language by Flavio Copes."
+    },
+    {
+      "name": "Blood Institute",
+      "url": "https://spinualexandru.github.io/blood-institute/",
+      "description": "Interactive lessons with code that runs in the browser.",
+      "demo": "https://x.com/alspinu/status/2135792643456090308"
+    },
+    {
+      "name": "First Hands-On Look",
+      "url": "https://www.bitdoze.com/blood-programming-language/",
+      "description": "Practical first impressions from Bitdoze."
+    },
+    {
+      "name": "Official Guide",
+      "url": "https://github.com/anomalyco/blood/blob/dev/docs/guide/README.md",
+      "description": "Ownership, effects, concurrency, testing and packages."
+    },
+    {
+      "name": "The Book of Blood",
+      "url": "https://thebookofblood.org",
+      "description": "Free independent guide with worked examples.",
+      "demo": "https://x.com/tylorhillman_/status/2135946058857386003"
+    },
+    {
+      "name": "Da Nang Pickleball",
+      "url": "https://pickleball.midego.net",
+      "description": "Browser pickleball game set in Vietnam.",
+      "demo": "https://x.com/midego1/status/2136660243799278025"
+    }
+  ],
+  "projects": [
+    {
+      "repo": "anomalyco/blood",
+      "name": "Blood",
+      "description": "The compiler, standard library and bundled packages.",
+      "category": "Languages, Compilers and Runtimes",
+      "demo": "https://x.com/kitlangton/status/2135472599459320165"
+    },
+    {
+      "repo": "anomalyco/blood-benchmarks",
+      "name": "blood-benchmarks",
+      "description": "Reproducible benchmarks against Rust, C, C++, Go and Zig, including the ones Blood loses.",
+      "category": "Developer Tools"
+    },
+    {
+      "repo": "anomalyco/blood-web",
+      "name": "blood-web",
+      "description": "Experimental web framework with static, server-rendered and streaming pages.",
+      "category": "Web Frameworks and Servers"
+    },
+    {
+      "repo": "anomalyco/blood-watch",
+      "name": "Blood Watch",
+      "description": "Tracker that counts public Blood repositories on GitHub.",
+      "category": "Awesome Lists and Directories"
+    },
+    {
+      "repo": "anomalyco/bloodshot",
+      "name": "Bloodshot",
+      "description": "Film studio where every scene is code.",
+      "category": "Graphics, Video and Animation"
+    },
+    {
+      "repo": "anomalyco/crypt",
+      "name": "Crypt",
+      "description": "Local-first mail client for desktop and browser.",
+      "category": "Desktop Apps"
+    },
+    {
+      "repo": "anomalyco/switchblade",
+      "name": "Switchblade",
+      "description": "Keyboard launcher for macOS, Windows and Linux.",
+      "category": "Desktop Apps",
+      "demo": "https://x.com/kitlangton/status/2137776063476601055"
+    },
+    {
+      "repo": "aarushvan/Aorta",
+      "name": "Aorta",
+      "description": "Code editor for Windows and Apple silicon with familiar VS Code shortcuts.",
+      "category": "Desktop Apps",
+      "demo": "https://x.com/EastSova/status/2137511018779828312"
+    },
+    {
+      "repo": "saboorsarem/Blood-Office",
+      "name": "Blood Office",
+      "description": "Office suite with a word processor, spreadsheet and slides.",
+      "category": "Desktop Apps"
+    },
+    {
+      "repo": "YAN-XBT/bloodtrail",
+      "name": "Blood Trail",
+      "description": "Cleanup tool that also shows what your apps do in the background.",
+      "category": "Desktop Apps",
+      "demo": "https://x.com/Yan_xbt/status/2137939207154814989"
+    },
+    {
+      "repo": "ChloeVPin/Bloodcast",
+      "name": "Bloodcast",
+      "description": "Small launcher for macOS and Linux with Liquid Glass.",
+      "category": "Desktop Apps",
+      "demo": "https://x.com/chloevalesquez/status/2137796551795933358"
+    },
+    {
+      "repo": "Dafenxz0/blooddesk",
+      "name": "BloodDesk",
+      "description": "Remote desktop with a browser viewer and a self-hosted server.",
+      "category": "Desktop Apps"
+    },
+    {
+      "repo": "TPAteeq/bloodstone",
+      "name": "Bloodstone",
+      "description": "Mac app that opens an Obsidian vault as plain Markdown.",
+      "category": "Desktop Apps",
+      "demo": "https://x.com/TPateeq/status/2137535740179595636"
+    },
+    {
+      "repo": "DevModee/BloodVault",
+      "name": "BloodVault",
+      "description": "Markdown notes app for Windows with backlinks and tags.",
+      "category": "Desktop Apps"
+    },
+    {
+      "repo": "cyriltovena/leech",
+      "name": "Leech",
+      "description": "Disk explorer that maps large files and build caches.",
+      "category": "Desktop Apps"
+    },
+    {
+      "repo": "rassul-red/napkin-canvas",
+      "name": "Napkin Canvas",
+      "description": "Live board for the slides, pages and screens your coding agent makes.",
+      "category": "Desktop Apps",
+      "demo": "https://x.com/rassulred/status/2136377649136025771"
+    },
+    {
+      "repo": "s-kris/transfuse",
+      "name": "Transfuse",
+      "description": "API client that imports Postman and Bruno collections.",
+      "category": "Desktop Apps"
+    },
+    {
+      "repo": "awesamarth/bloodify",
+      "name": "Bloodify",
+      "description": "Unofficial Spotify player for the Mac with live visualizers.",
+      "category": "Audio and Music",
+      "demo": "https://x.com/awesamarth_/status/2137254213445140718"
+    },
+    {
+      "repo": "gusquadri/bloodym",
+      "name": "Bloodym",
+      "description": "YouTube Music player for Mac and Linux with a terminal mode.",
+      "category": "Audio and Music",
+      "demo": "https://x.com/gusquadrix/status/2138033874265399548"
+    },
+    {
+      "repo": "context-dot-dev/blood-browser",
+      "name": "Blood Browser",
+      "description": "Headless browser for scraping and automation that works with Playwright and Puppeteer.",
+      "category": "Browsers and Scraping"
+    },
+    {
+      "repo": "firecrawl/firecrawl-blood",
+      "name": "Firecrawl Local",
+      "description": "Experimental port of Firecrawl's local scraper.",
+      "category": "Browsers and Scraping",
+      "demo": "https://x.com/firecrawl/status/2138316467187667209"
+    },
+    {
+      "repo": "G-man3207/Hemoglobin",
+      "name": "Hemoglobin",
+      "description": "Linux-first browser you can share with your coding agent.",
+      "category": "Browsers and Scraping"
+    },
+    {
+      "repo": "jamesward/blood-fetch",
+      "name": "blood-fetch",
+      "description": "Fetches untrusted URLs with checks against server-side request forgery.",
+      "category": "Networking"
+    },
+    {
+      "repo": "jamesward/blood-html",
+      "name": "blood-html",
+      "description": "HTML parser and compile-time checked templates.",
+      "category": "Web Frameworks and Servers"
+    },
+    {
+      "repo": "amragaey/blust",
+      "name": "Blust",
+      "description": "Small web framework with plug-in auth, sessions and TLS.",
+      "category": "Web Frameworks and Servers"
+    },
+    {
+      "repo": "KartikLabhshetwar/hemo",
+      "name": "hemo",
+      "description": "Self-hosted tunnel that gives a local port a public URL.",
+      "category": "Networking",
+      "demo": "https://x.com/code_kartik/status/2138295876594675831"
+    },
+    {
+      "repo": "DarthBenro008/moskito",
+      "name": "Moskito",
+      "description": "Backend framework with typed APIs, migrations and tests.",
+      "category": "Web Frameworks and Servers",
+      "demo": "https://x.com/darthbenro/status/2137990319941861532"
+    },
+    {
+      "repo": "handotdev/vessel",
+      "name": "Vessel",
+      "description": "React framework that runs on a native Blood server.",
+      "category": "Web Frameworks and Servers",
+      "demo": "https://x.com/handotdev/status/2136853601142341794"
+    },
+    {
+      "repo": "erkamyaman/blood-native",
+      "name": "Blood Native",
+      "description": "iOS and Android apps in Blood with Expo.",
+      "category": "Mobile",
+      "demo": "https://x.com/erkamyaman_ng/status/2135994546345374146"
+    },
+    {
+      "repo": "tuancookiez-hub/bone-native",
+      "name": "Bone Native",
+      "description": "iPhone and Android apps that use the phone's own views.",
+      "category": "Mobile"
+    },
+    {
+      "repo": "orhun/batatui",
+      "name": "Batatui",
+      "description": "Port of Ratatui for terminal interfaces.",
+      "category": "Terminal UI",
+      "demo": "https://x.com/orhundev/status/2135745298819383689"
+    },
+    {
+      "repo": "dazacode/bloodcn",
+      "name": "bloodcn",
+      "description": "Native components in the style of shadcn/ui.",
+      "category": "UI Libraries"
+    },
+    {
+      "repo": "devagrawal09/clots",
+      "name": "clots",
+      "description": "Reactive native UI from ReactiveScript components.",
+      "category": "UI Libraries",
+      "demo": "https://x.com/devagrawal09/status/2135752301629301070"
+    },
+    {
+      "repo": "Porabuild/PoraUI",
+      "name": "PoraUI",
+      "description": "Native component system with charts, formerly BloodHeroUI.",
+      "category": "UI Libraries",
+      "demo": "https://x.com/serg_vecher/status/2137492065919664439"
+    },
+    {
+      "repo": "rishabhx29/serumui",
+      "name": "SerumUI",
+      "description": "Copy-paste component library and registry.",
+      "category": "UI Libraries"
+    },
+    {
+      "repo": "robzilla1738/blood-computer-use",
+      "name": "blood-computer-use",
+      "description": "Lets agents use Mac apps in the background while you keep working.",
+      "category": "AI Agents and MCP"
+    },
+    {
+      "repo": "rakazobot/bloodbot",
+      "name": "BloodBot",
+      "description": "Mac assistant that connects to the self-hosted Rakazo.",
+      "category": "AI Agents and MCP",
+      "demo": "https://x.com/elie2222/status/2137190515451867314"
+    },
+    {
+      "repo": "yanstd888/bloodwall",
+      "name": "bloodwall",
+      "description": "Secret redaction and tool scanning for coding agents.",
+      "category": "AI Agents and MCP"
+    },
+    {
+      "repo": "danieljvdm/dracula",
+      "name": "Dracula",
+      "description": "Agent engine that can pause, wait for approval and resume.",
+      "category": "AI Agents and MCP",
+      "demo": "https://x.com/danvdm/status/2135565961801716036"
+    },
+    {
+      "repo": "francogalfre/etch",
+      "name": "Etch",
+      "description": "Memory for coding agents that lasts between sessions.",
+      "category": "AI Agents and MCP",
+      "demo": "https://x.com/francogalfredev/status/2137639728220406096"
+    },
+    {
+      "repo": "gambit-agent/Gambit",
+      "name": "Gambit",
+      "description": "Terminal coding agent with teams of agents and file undo.",
+      "category": "AI Agents and MCP"
+    },
+    {
+      "repo": "arhen/pi-blood",
+      "name": "pi-blood",
+      "description": "Alpha port of the Pi coding agent.",
+      "category": "AI Agents and MCP",
+      "demo": "https://x.com/amQnese/status/2136797309564534922"
+    },
+    {
+      "repo": "forktheseguys/blood-stt",
+      "name": "blood-stt",
+      "description": "Five speech-to-text engines in one program.",
+      "category": "Machine Learning and Speech"
+    },
+    {
+      "repo": "gl00mt1t4n/bloodspark",
+      "name": "BloodSpark",
+      "description": "Tensor, autograd and neural network library.",
+      "category": "Machine Learning and Speech"
+    },
+    {
+      "repo": "Heman10x-NGU/llama.blood",
+      "name": "llama.blood",
+      "description": "Language model inference on Apple Metal and NVIDIA CUDA.",
+      "category": "Machine Learning and Speech",
+      "demo": "https://x.com/heman10x/status/2137305479634436549"
+    },
+    {
+      "repo": "vixhal-baraiya/microgpt-blood",
+      "name": "microgpt-blood",
+      "description": "Tiny GPT that trains and runs with only the standard library.",
+      "category": "Machine Learning and Speech"
+    },
+    {
+      "repo": "AidenGeunGeun/Vein",
+      "name": "Vein",
+      "description": "Offline transcription app for the Mac.",
+      "category": "Machine Learning and Speech",
+      "demo": "https://x.com/VibeCodeAiden/status/2137150689180835863"
+    },
+    {
+      "repo": "Heman10x-NGU/whisper.blood",
+      "name": "whisper.blood",
+      "description": "Whisper speech-to-text on Apple Metal.",
+      "category": "Machine Learning and Speech"
+    },
+    {
+      "repo": "Joseluk/bbox3d",
+      "name": "bbox3d",
+      "description": "3D physics engine with joints, ragdolls and falling cities.",
+      "category": "Graphics, Video and Animation",
+      "demo": "https://x.com/Joseluk/status/2136839470121124293"
+    },
+    {
+      "repo": "code-a-man/bediz",
+      "name": "Bediz",
+      "description": "2D graphics engine with a Canvas API for Node.js.",
+      "category": "Graphics, Video and Animation"
+    },
+    {
+      "repo": "IchoTolotos/bloodgrip",
+      "name": "BloodGrip",
+      "description": "Handheld-style camera moves for Bloodshot films.",
+      "category": "Graphics, Video and Animation"
+    },
+    {
+      "repo": "bikinmotion/bloodmotion",
+      "name": "bloodmotion",
+      "description": "Renders HTML animations to video without a browser.",
+      "category": "Graphics, Video and Animation"
+    },
+    {
+      "repo": "BenGFly/retina",
+      "name": "Retina",
+      "description": "GPU path tracer for animated films.",
+      "category": "Graphics, Video and Animation",
+      "demo": "https://x.com/BenGFly_/status/2135835810184228875"
+    },
+    {
+      "repo": "beichenmc/beichenmc",
+      "name": "BeichenMC",
+      "description": "Minecraft Java Edition server with native plugins.",
+      "category": "Games and Emulators",
+      "demo": "https://x.com/henelpapu/status/2136877630532333949"
+    },
+    {
+      "repo": "MarrowMC/marrow",
+      "name": "Marrow",
+      "description": "Minecraft mod loader with live reload.",
+      "category": "Games and Emulators"
+    },
+    {
+      "repo": "threebdev/3Bloodicom",
+      "name": "3Bloodicom",
+      "description": "Library and browser viewer for medical scans, not for diagnosis.",
+      "category": "Data Formats and Documents",
+      "demo": "https://x.com/threebdev/status/2137911491773043064"
+    },
+    {
+      "repo": "0xkernveil/BloodDB",
+      "name": "BloodDB",
+      "description": "Single-file database with branches and three-way merges.",
+      "category": "Databases and Storage"
+    },
+    {
+      "repo": "ilyasakin/bloodpdf",
+      "name": "bloodpdf",
+      "description": "Turns HTML and CSS into PDF without a browser.",
+      "category": "Data Formats and Documents"
+    },
+    {
+      "repo": "ohernandezdev/pdfblood",
+      "name": "pdfblood",
+      "description": "Reads, edits and creates PDFs.",
+      "category": "Data Formats and Documents"
+    },
+    {
+      "repo": "arxhr007/blood-bank",
+      "name": "Blood Bank",
+      "description": "Hundreds of everyday command-line tools rewritten in Blood.",
+      "category": "Command Line Tools"
+    },
+    {
+      "repo": "robzilla1738/blood-transfusion",
+      "name": "Blood Transfusion",
+      "description": "Sends encrypted files between computers with a short code.",
+      "category": "Command Line Tools"
+    },
+    {
+      "repo": "anomalyco/bpack",
+      "name": "bpack",
+      "description": "Builds Linux container images without Docker.",
+      "category": "Infrastructure and Observability"
+    },
+    {
+      "repo": "tryalan-ai/bpip",
+      "name": "bpip",
+      "description": "Drop-in replacement for pip.",
+      "category": "Developer Tools"
+    },
+    {
+      "repo": "fahmiirsyadk/devour",
+      "name": "Devour",
+      "description": "Logs, traces, metrics and uptime checks in one program.",
+      "category": "Infrastructure and Observability",
+      "demo": "https://x.com/fahmiirsyadk/status/2136914681432588600"
+    },
+    {
+      "repo": "bjarneo/kaiju",
+      "name": "Kaiju",
+      "description": "Terminal emulator for Wayland with shaders and split panes.",
+      "category": "Terminal UI"
+    },
+    {
+      "repo": "mattmartinez/Murmur",
+      "name": "Murmur",
+      "description": "Push-to-talk dictation for Linux desktops.",
+      "category": "Machine Learning and Speech",
+      "demo": "https://x.com/kpetzr/status/2135900439811912174"
+    },
+    {
+      "repo": "WillCraig/blood-zed",
+      "name": "blood-zed",
+      "description": "Zed extension with highlighting, language server and runnable tests.",
+      "category": "Editor Support"
+    },
+    {
+      "repo": "shime/blood.nvim",
+      "name": "blood.nvim",
+      "description": "Neovim syntax highlighting.",
+      "category": "Editor Support"
+    },
+    {
+      "repo": "anomalyco/tree-sitter-blood",
+      "name": "tree-sitter-blood",
+      "description": "Official Tree-sitter grammar.",
+      "category": "Editor Support"
+    },
+    {
+      "repo": "LegacyCodeHQ/vscode-blood",
+      "name": "vscode-blood",
+      "description": "VS Code extension, also on Open VSX.",
+      "category": "Editor Support"
+    },
+    {
+      "repo": "nazeeh111/blood-anything",
+      "name": "Blood Anything",
+      "description": "Finds slow code in other languages, ports it to Blood and checks the result.",
+      "category": "Developer Tools"
+    },
+    {
+      "repo": "grisetio/blood-nix",
+      "name": "blood-nix",
+      "description": "Nix packages, templates and an offline builder.",
+      "category": "Developer Tools"
+    },
+    {
+      "repo": "hashgraph-online/blood-scanner",
+      "name": "Blood Scanner",
+      "description": "Checks projects for leaked secrets and supply chain risks.",
+      "category": "Developer Tools"
+    },
+    {
+      "repo": "luizsdev/BloodKit",
+      "name": "BloodKit",
+      "description": "Native Blood modules for Node.js, Python and C.",
+      "category": "Developer Tools",
+      "demo": "https://x.com/mollusdev/status/2136998398809296946"
+    },
+    {
+      "repo": "cortesi/blu",
+      "name": "blu",
+      "description": "Embeddable Luau runtime with a browser playground.",
+      "category": "Languages, Compilers and Runtimes"
+    },
+    {
+      "repo": "nexxeln/btorrent",
+      "name": "btorrent",
+      "description": "BitTorrent library modelled on libtorrent.",
+      "category": "Networking"
+    },
+    {
+      "repo": "spinualexandru/libwayland-blood",
+      "name": "libwayland-blood",
+      "description": "Port of libwayland that existing C programs can use.",
+      "category": "Libraries",
+      "demo": "https://x.com/alspinu/status/2135749935341478217"
+    },
+    {
+      "repo": "NathanFlurry/myaku",
+      "name": "Myaku",
+      "description": "Unmaintained research fork of Blood with an async runtime.",
+      "category": "Languages, Compilers and Runtimes",
+      "demo": "https://x.com/NathanFlurry/status/2137646869883040061"
+    },
+    {
+      "repo": "TheLinuxITGuy/Toolbox",
+      "category": "Desktop Apps"
+    },
+    {
+      "repo": "jean-humann/docs-to-pdf",
+      "category": "Data Formats and Documents"
+    },
+    {
+      "repo": "nexxeln/torrential",
+      "category": "Networking"
+    },
+    {
+      "repo": "erik-kroon/bloodstream",
+      "category": "Desktop Apps"
+    },
+    {
+      "repo": "pondpilot/flowscope",
+      "category": "Databases and Storage"
+    },
+    {
+      "repo": "Mail-0/BloodUI",
+      "category": "UI Libraries"
+    },
+    {
+      "repo": "anomalyco/bleed",
+      "category": "Graphics, Video and Animation"
+    },
+    {
+      "repo": "tobi/try-blood",
+      "category": "Command Line Tools"
+    },
+    {
+      "repo": "vjeux/stlaplus",
+      "category": "Developer Tools"
+    },
+    {
+      "repo": "anveld-dev/bandage",
+      "category": "Developer Tools"
+    },
+    {
+      "repo": "Ataraxy-Labs/bloodykernel",
+      "category": "Languages, Compilers and Runtimes"
+    },
+    {
+      "repo": "joshp123/stebe",
+      "category": "UI Libraries"
+    },
+    {
+      "repo": "BackplaneWorks/Backplane-eCAD",
+      "category": "Science and Math"
+    }
+  ],
+  "exclude": [
+    "jkindrix/blood",
+    "anomalyco/darkline",
+    "anomalyco/opencode",
+    "swombat/haemoglobin",
+    "yogeshdecodes/awesome-blood"
+  ]
+}

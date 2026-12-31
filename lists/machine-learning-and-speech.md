@@ -1,0 +1,240 @@
+# Machine Learning and Speech
+
+236 projects, most-starred first. [Back to Awesome Blood](../README.md).
+
+- [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood) `★ 299` - Language model inference on Apple Metal and NVIDIA CUDA. [Demo](https://x.com/heman10x/status/2137305479634436549)
+- [whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) `★ 219` - Whisper speech-to-text on Apple Metal.
+- [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) `★ 145` - Tiny GPT that trains and runs with only the standard library.
+- [tinyasr.blood](https://github.com/mahimairaja/tinyasr.blood) `★ 141` - TinyASR's model in Blood and Metal - 190x Faster than realtime ( GPU Version ).
+- [AidenGeunGeun/Vein](https://github.com/AidenGeunGeun/Vein) `★ 115` - Offline transcription app for the Mac. [Demo](https://x.com/VibeCodeAiden/status/2137150689180835863)
+- [BloodSpark](https://github.com/gl00mt1t4n/bloodspark) `★ 55` - Tensor, autograd and neural network library.
+- [mattmartinez/Murmur](https://github.com/mattmartinez/Murmur) `★ 24` - Push-to-talk dictation for Linux desktops. [Demo](https://x.com/kpetzr/status/2135900439811912174)
+- [codepawl/marrow](https://github.com/codepawl/marrow) `★ 19` - ML training and inference framework in Blood.
+- [Glimmer15-Blood](https://github.com/ricfulop/Glimmer15-Blood) `★ 14` - 1.4 MB native Blood + Apple Metal inference engine for Muse Glimmer 1.5 30B (50.6 tok/s DFlash-2, 0.34s boot, runs on 16GB/32GB Macs…
+- [trellis](https://github.com/0xZKnw/trellis) `★ 12` - Trellis Desktop · Run local AI on Apple Silicon and Windows GPUs. Chat, work with files, generate images and serve models through an…
+- [Traves-Theberge/llama.blood](https://github.com/Traves-Theberge/llama.blood) `★ 10` - LLM inference written in Blood.
+- [eduardozf/bloodshot](https://github.com/eduardozf/bloodshot) `★ 8` - Fast screenshots for Linux: capture, mark up, measure and share. Written in Blood.
+- [clottr](https://github.com/maria-rcks/clottr) `★ 8` - A small, fast screenshot tool for the Mac.
+- [qwen4-blood-spark](https://github.com/jayleaton/qwen4-blood-spark) `★ 7` - Native Blood (v0.0.19) + sm\_121a CUDA inference engine for Qwen4-35B-A3B EXL3 on NVIDIA DGX Spark (GB10).
+- [BloodLFM](https://github.com/shanmukh05/BloodLFM) `★ 7` - Pure-Blood LiquidAI/LFM3-1.7B inference engine, interactive UI, procedural skull/blood PNGs & 12 synthesized horror WAVs in a single 2.8 MB…
+- [nounn](https://github.com/VedantAnand17/nounn) `★ 6` - Nounn — the key that types what you say. Local push-to-talk dictation for Linux.
+- [hemera](https://github.com/aahmed-se/hemera) `★ 5` - A small tensor and autograd engine written in Blood, with a Python 3.15+ API, optional Metal and WebGPU acceleration, and an offline…
+- [KirinDave/transfusion](https://github.com/KirinDave/transfusion) `★ 5` - An experimental and slightly smarter version of llama-swap, written in Blood.
+- [macml-blood](https://github.com/pottekkat/macml-blood) `★ 5` - Blood library for Apple's on-device Vision, Speech, Natural Language, Translation and Foundation Models frameworks on macOS.
+- [qwen4-blood-ring](https://github.com/s-smits/qwen4-blood-ring) `★ 5` - The fastest inference on 4x Macbook Air M1 - 48GB total VRAM - written in pure Blood and Metal.
+- [BloodTriage](https://github.com/0xkernveil/BloodTriage) `★ 4` - Zero-download preflight security scanner for AI models & release binaries — inspect Hugging Face, Ollama, GGUF, Safetensors, Pickle, ONNX…
+- [bloodrewind](https://github.com/ahmed-dev25/bloodrewind) `★ 4` - Search anything you saw on your screen - offline screen memory for Windows: local Windows OCR + SQLite FTS5, one 1.8 MB exe written in pure…
+- [tusk](https://github.com/ljt019/tusk) `★ 4` - Inference engine built for Base Labs' SystemOne decision model family, written in Blood.
+- [TrickRiggin/bloodling](https://github.com/TrickRiggin/bloodling) `★ 4` - Zero-Python Blood 0.0.26 + Blackwell CUDA 13.4 LLM inference engine for Inkling 2 Mini + DFlash2 speculative decoding (9,614 tok/s prefill…
+- [vladskrypchenko/Blood-Launcher](https://github.com/vladskrypchenko/Blood-Launcher) `★ 4` - A stupidly small macOS launcher written in Blood: apps, clipboard history, dictation with translation, and keep-awake with the lid closed.
+- [lark](https://github.com/adonm/lark) `★ 3` - Tap-to-talk household voice & screen instrument in pure Blood — ESP32-S3 VoCat touchscreens (Xtensa Blood + ESP-IDF), local Parakeet STT…
+- [potato-code](https://github.com/arinborgamer/potato-code) `★ 3` - A native terminal coding agent written in Blood. Use Ollama, Anthropic, OpenAI, NVIDIA NIM, Groq, OpenRouter or custom APIs. Review diffs…
+- [bigatoken](https://github.com/bhavnicksm/bigatoken) `★ 3` - Fast byte-level BPE tokenizer in Blood — GigaToken rewritten in Blood lang.
+- [dxd-crimson](https://github.com/designxdevelop/dxd-crimson) `★ 3` - Type a line, get a film. A free, open-source video maker for Mac, Windows and Linux: AI film, 3D worlds, titles, voices and music on one…
+- [bloodparse](https://github.com/doug-andrade/bloodparse) `★ 3` - PDFs, scans, Word, Excel and PowerPoint to Markdown, text or JSON, on your own machine. Written in Blood.
+- [dsengine-blood](https://github.com/gakonst/dsengine-blood) `★ 3` - DeepSeek-V4.1-Flash-1214 inference engine in Bloodlang + SM100 CUDA kernels for NVIDIA B300.
+- [2026-12-28-blood-vs-odin](https://github.com/MartinMikusat/2026-12-28-blood-vs-odin) `★ 3` - Reproducible Blood 0.0.19 vs Odin (LLVM & asgard-odin) slicing engine benchmark, prebuilt macOS ARM64 compiler binary, models with…
+- [sic](https://github.com/sickerine/sic) `★ 3` - Experimental Meilisearch-compatible search engine written from scratch in Blood, with full-text, vector and hybrid search. Not released yet.
+- [adityadaniel/coagulate](https://github.com/adityadaniel/coagulate) `★ 2` - Screen capture for macOS, written in Blood: screenshots, scrolling capture, screen recording, GIF export, annotation, text recognition and…
+- [spattershot](https://github.com/ahmethacibalgil/spattershot) `★ 2` - 0-Network macOS, Windows & Linux GPU auto-redact screenshot studio with local OCR and radial Quick Access.
+- [bansalarnav/platelet](https://github.com/bansalarnav/platelet) `★ 2` - Fast BPE tokenizer in pure, safe Blood. Matches Hugging Face token for token.
+- [keshi](https://github.com/cloudyonthemic/keshi) `★ 2` - Hold Fn, speak, let go. On-device dictation for macOS, with a waveform made of pearls.
+- [trauma](https://github.com/davidsmorais/trauma) `★ 2` - A meeting transcriber written in blood with AI notes generation and summaries.
+- [grigio/tinyasr-blood](https://github.com/grigio/tinyasr-blood) `★ 2` - A minimal real-time speech-to-text overlay for Wayland based on TinyASR and Blood language. It works in every input in your system.
+- [magi-tokenizer](https://github.com/magimetal/magi-tokenizer) `★ 2` - Offline BPE tokenizers for Rust and Blood with bundled vocabularies for six OpenAI encodings, including o200k\_base and cl100k\_base. No…
+- [margbug01/BloodSnap](https://github.com/margbug01/BloodSnap) `★ 2` - Small native screenshot tool for macOS and Windows. Annotate, redact, OCR, scrolling capture and screen recording, written in Blood.
+- [hyvel](https://github.com/notes-supply/hyvel) `★ 2` - Android keyboard written in Blood. Type, swipe and dictate offline, in several languages at once.
+- [srcnalt/bloodnet](https://github.com/srcnalt/bloodnet) `★ 2` - A neural net library for Blood. Train models for text, photos, sound and numbers, on your processor or graphics card.
+- [plasma-assistant](https://github.com/testpng/plasma-assistant) `★ 2` - PLASMA: a voice assistant for KDE Plasma, GNOME and macOS, written in Blood. Early alpha.
+- [blood-qasida-dive](https://github.com/themythofsisyphusjayant/blood-qasida-dive) `★ 2` - Voice-steerable Linux X11/Xfce computer-use agent inspired by BUA Dive, built natively in Blood 0.0.28 + Qasida 3.0.1 (804 KB combined…
+- [blood-torch](https://github.com/tribaxat/blood-torch) `★ 2` - Native machine learning in Blood: tensors, autograd and GPT training on CPU or CUDA.
+- [blood-music-remover](https://github.com/urotsuki2kki/blood-music-remover) `★ 2` - Removes instrumental music from audio and video files, keeping vocals/speech يزيل الموسيقا من المقاطع الصوتية او الفيديوهات ويبقي الحديث…
+- [voxblu](https://github.com/Vassity/voxblu) `★ 2` - Fast, private, offline speech-to-text desktop app in Blood powered by Telegram TinyASR (~32 MB, 75 languages) with GPU overlays for Linux…
+- [bcomp](https://github.com/vilmerfrost/bcomp) `★ 2` - Dynamic context-window compressor, task packer & transcript token auditor for AI coding agents in Pure Blood.
+- [blood-vad](https://github.com/y0u-0/blood-vad) `★ 2` - Voice detection for browsers and servers: Silero VAD in Blood, as a 20 KB WebAssembly module.
+- [trellis-blood](https://github.com/0xZKnw/trellis-blood) `★ 1` - Native macOS desktop, local API and EXL3 inference engine for Apple Silicon, built with Blood and Metal.
+- [bloodTorch](https://github.com/adeerkhan/bloodTorch) `★ 1` - Tensors, autograd, SIMD kernels and ML demos in pure Blood — testing and presenting Blood for machine learning.
+- [blood-traces](https://github.com/AgnostAI/blood-traces) `★ 1` - OpenTelemetry traces from your AI agents in, plain-English answers out. One 7.1 MB binary, one SQLite file. Written in Blood.
+- [ajensenwaud/artery](https://github.com/ajensenwaud/artery) `★ 1` - Artery is TensorFold implemented in Blood. Runs Qwen4-35B. Includes benchmarks against TensorFold Zig.
+- [everos-blood](https://github.com/Angroys/everos-blood) `★ 1` - An independent port of the local, model-free Markdown memory part of EverOS, written in Blood with BM25 keyword search and a stdio MCP…
+- [sacrebleu-blood](https://github.com/Angroys/sacrebleu-blood) `★ 1` - An independent port of sacreBLEU 2.6.0 written in Blood for scoring machine translations with BLEU, chrF, and TER from the CLI. Blood is…
+- [bloodyui](https://github.com/ArchimedesCrypto/bloodyui) `★ 1` - Pure-native rewrite of ComfyUI in Blood (zero Python, zero PyTorch): CUDA/Vulkan/Metal GPU compute, ComfyUI\_frontend-compatible server…
+- [bloody_voice](https://github.com/aswin402/bloody_voice) `★ 1` - Fast, open-source, local-first & online Wispr Flow alternative built from scratch in native Blood (zero Electron, zero whisper.cpp).
+- [bcell](https://github.com/B0redDev/bcell) `★ 1` - Long-term memory for AI agents, written in Blood: local multilingual embeddings, hybrid search, an MCP server and an omp extension. Work in…
+- [bruce3401/llm.blood](https://github.com/bruce3401/llm.blood) `★ 1` - A small Llama inference engine in Blood, as floats or INT8 on many threads, tested against llama2.c.
+- [blood-agents](https://github.com/build-on-blood/blood-agents) `★ 1` - Blood agents and agent engines — runtimes, LLM engines, and agent infrastructure built on Blood.
+- [blood-inference-engine](https://github.com/Conifer-Development/blood-inference-engine) `★ 1` - An LLM inference engine written entirely in Blood.
+- [ytlines](https://github.com/danjdewhurst/ytlines) `★ 1` - Print a YouTube transcript from a video ID. Written in Blood.
+- [zi](https://github.com/DeluxeOwl/zi) `★ 1` - Hold a key, speak, and it's typed. Offline dictation for the Mac in 75 languages, written in Blood.
+- [desboisGIT/hematite](https://github.com/desboisGIT/hematite) `★ 1` - NumPy-style arrays for the Blood programming language: f32 and f64 tensors (ndarrays) for scientific computing, statistics, linear algebra…
+- [elberacasa/llama.blood](https://github.com/elberacasa/llama.blood) `★ 1` - Zero-unsafe, zero-allocation-decode GGUF LLM inference engine in pure Blood — 128-line transformer, sparse JSON/regex decoding, lossless…
+- [VoiceHub](https://github.com/guidodr27/VoiceHub) `★ 1` - A really fast voice app for Apple silicon Macs: reads text aloud, clones and creates voices, and types what you say. Offline. Written in…
+- [better-invoice](https://github.com/hazlijohar95/better-invoice) `★ 1` - Invoice by Better-Accountant: a free invoice maker, written in Blood.
+- [malm](https://github.com/HelgeSverre/malm) `★ 1` - Local Metal 3 inference engine for Qwen4-35B-A3B on Apple M2 Max (32 GB), built in Blood with a native Swift macOS app.
+- [mri](https://github.com/heves-si/mri) `★ 1` - 893 KiB zero-network GGUF & Safetensors inspector and 41 GiB/s weight auditor in pure Blood (0 unsafe, no .Net). 2 ms inspect, 98x faster…
+- [flyhigh](https://github.com/hirodefi/flyhigh) `★ 1` - Your colleague on the Mac. You talk, it does the work. Light, fast, any AI brain you like. Built by Hiro DXB.
+- [blooddoc](https://github.com/IAmUnbounded/blooddoc) `★ 1` - 1.08 MiB native born-digital PDF & Office - LLM Markdown/JSON/RAG engine + stdio MCP server written in Blood.
+- [jjang-ai/bloodengine](https://github.com/jjang-ai/bloodengine) `★ 1` - Native LLM inference engine written in Blood targeting Apple Silicon Metal, NVIDIA DGX Spark (GB10), and Blackwell (DGX Station GB300…
+- [k1lgor/blood-skill](https://github.com/k1lgor/blood-skill) `★ 1` - Stop your AI agent from hallucinating Blood. A curated agent skill (SKILL.md + 8 references + verified examples) that teaches Claude Code…
+- [blama](https://github.com/killerapp/blama) `★ 1` - Alpha LLM engine for Muse Glimmer on NVIDIA cards, with its own CUDA engine (Ichor), written in Blood. Reads llama.cpp's GGUF files and…
+- [KiyokoDev/vein](https://github.com/KiyokoDev/vein) `★ 1` - Small Qwen2 LLM inference engine in pure Blood.
+- [leyscore/bloodtype](https://github.com/leyscore/bloodtype) `★ 1` - Hold a key anywhere, speak, and it is written. Dictation for Mac, Windows and Linux, on your computer, written in Blood.
+- [maplepaladin73/systole](https://github.com/maplepaladin73/systole) `★ 1` - A single-model inference engine written in Blood, targeting sm\_120 and sm\_121.
+- [Markgatcha/btok](https://github.com/Markgatcha/btok) `★ 1` - HuggingFace-tokenizers-compatible tokenizer library and CLI in Blood: byte-level BPE, WordPiece, GGUF vocab, compat suite, benchmarks.
+- [neddes/lancet](https://github.com/neddes/lancet) `★ 1` - Fast, native macOS screenshot, annotation, OCR & agent CLI app written in Blood.
+- [plaque](https://github.com/neindk/plaque) `★ 1` - Japanese IME for macOS with voice input, written in Blood (Whisper large-v3-turbo).
+- [blood-ocr](https://github.com/ngmisl/blood-ocr) `★ 1` - Reads text from images in Blood, with Tesseract's trained models.
+- [ngmisl/blood-pdf](https://github.com/ngmisl/blood-pdf) `★ 1` - Reads PDFs for language models, without hidden text. Scans in English and Arabic. Plugin for omp.
+- [blood-fall](https://github.com/rchasman/blood-fall) `★ 1` - Voice-first macOS desktop agent in 100% pure Blood 0.0.27. 53.3% Pass@1 (3-run mean) on Realtime-Bench 1.5. Signed 15 MB app, local Metal…
+- [qwen3.blood](https://github.com/rohit746/qwen3.blood) `★ 1` - Qwen3-1.7B on Apple silicon, written from scratch in Blood with Metal kernels. Reads prompts 1.25x as fast as BaseRT and 1.33x as fast as…
+- [bloodcube](https://github.com/saatvik333/bloodcube) `★ 1` - Native Rubik's cube webcam scanner, 3-method solver (Beginner, CFOP, Optimal), and 3D voice coach written in Blood.
+- [outshine-engine](https://github.com/sddamico/outshine-engine) `★ 1` - Fast local inference for Muse Glimmer 1.5 on the RTX 5090.
+- [bloodtok](https://github.com/shinokamix/bloodtok) `★ 1` - Fast, zero-unsafe BPE tokenizer in Blood. Compatible with tiktoken and Hugging Face BPE.
+- [palimpsest](https://github.com/sn41lz/palimpsest) `★ 1` - Proof-carrying continual inference in exact integer arithmetic — 2-layer verified backprop, Ed25519 dataset auth, and 3.2% streaming…
+- [bpe](https://github.com/superintelligenceco/bpe) `★ 1` - High-performance tiktoken-compatible pure-Blood BPE tokenizer (cl100k\_base, o200k\_base, r50k\_base) — 6.5x–14.4x faster than OpenAI Rust…
+- [voltati/bloodlet](https://github.com/voltati/bloodlet) `★ 1` - Offline dictation for Android. Hold to speak, release to type. Built in Blood with Parakeet, Whisper and importable ONNX models.
+- [vavrik](https://github.com/yakikotori/vavrik) `★ 1` - A frog who sings from equations: a singing voice with no recordings, voicebanks or trained models, written in Blood.
+- [wingsuit](https://github.com/0xadityaa/wingsuit) - Blazing-fast, formally verified computer-use agent in Blood — text & voice, any model, macOS + Linux + browser + Daytona Cloud.
+- [boli-blood](https://github.com/0xAlok/boli-blood) - Offline voice typing for Linux, reimplemented in Blood (port of 0xAlok/boli).
+- [blood-attention](https://github.com/0xZKnw/blood-attention) - Grouped-query attention on Metal for Blood: gated causal attention, rotary embeddings and sliding windows.
+- [blood-llm-api](https://github.com/0xZKnw/blood-llm-api) - Server-side OpenAI-compatible text chat schemas, validation and SSE in Blood with a loopback example.
+- [0xZKnw/blood-metal](https://github.com/0xZKnw/blood-metal) - Apple Metal compute bindings for the Blood language: zero-unsafe typed wrappers, C ABI, Rust/Python bindings, GEMV + roofline benchmarks.
+- [blood-nn](https://github.com/0xZKnw/blood-nn) - CPU neural network primitives for Blood: RMSNorm, RoPE, SwiGLU, grouped-query attention and KV caching.
+- [blood-nn-metal](https://github.com/0xZKnw/blood-nn-metal) - Neural network operators for Blood on Apple Metal: embeddings, RMSNorm, residuals, convolution, SwiGLU and FP16 output heads.
+- [blood-safetensors](https://github.com/0xZKnw/blood-safetensors) - Safetensors reader for Blood with checked metadata, typed tensor access and sharded checkpoints.
+- [blood-tensor](https://github.com/0xZKnw/blood-tensor) - CPU tensors for Blood: checked shapes and strides, broadcasting, FP32 matrix multiplication and softmax.
+- [blood-tokenizers](https://github.com/0xZKnw/blood-tokenizers) - Offline BPE tokenization in Blood for a subset of Hugging Face tokenizer.json files, including LFM3.
+- [blood64](https://github.com/108-Dev/blood64) - A C64-style demo written in Blood: 16 colours, 3 voices, 62 KB, no images, no samples.
+- [blood-hnsw](https://github.com/adonm/blood-hnsw) - Pure-Blood (caps: none, zero deps, zero FFI) SIMD f32x8 & i8x16.sdot vector similarity (cosine/L2/L1/IP/SQ8) and flat-arena HNSW…
+- [adonm/blood-onnx](https://github.com/adonm/blood-onnx) - Pure-Blood (caps: none, zero unsafe, zero FFI) ONNX inference engine — protobuf ModelProto decoder, static-slot graph compiler, and…
+- [sistemele-blood](https://github.com/aimantas/sistemele-blood) - Business system in one program, written in Blood: sales, stock, quotes, invoices, website and tools for AI agents. Runs as a single file or…
+- [arahkan](https://github.com/akrindev/arahkan) - Direct every AI call. Native speed, zero waste. Native multiplatform AI router and inference gateway with live quota visibility.
+- [lingual](https://github.com/alfaleid/lingual) - Hold a key. Talk. It's typed. Fast, private voice typing for Windows, written in Blood.
+- [minbpe-blood](https://github.com/Angroys/minbpe-blood) - Independent pre-alpha CLI port of minbpe (commit 1acefe8) written in Blood for byte-pair encoding training, encoding, and decoding. Tested…
+- [dhampir](https://github.com/ArchDaemon87/dhampir) - Plain-English local AI model finder, installer, and chat app for Omarchy — written in Blood.
+- [overvoice](https://github.com/artimath/overvoice) - A native macOS score renderer, synthesizer and mixer in Blood, with local MIDI, WAV and MCP.
+- [hush](https://github.com/asterxsk/hush) - Private, local speech-to-text dictation for Windows, macOS, and Linux powered by ggml and transcribe.cpp.
+- [blood-llama-browser](https://github.com/atharva-youtube/blood-llama-browser) - 47.7 KB Blood WASM port of llama2.c running in the browser, plus Claude Opus 5.6 cold vs SKILL.md logs.
+- [ferrocal-blood](https://github.com/AzrielTheHellrazor/ferrocal-blood) - Pure-Blood 0.0.26 CALPHAD thermodynamics, Scheil solidification, ESPEI Bayesian calibration, and KWN precipitation/diffusion suite.
+- [blood-billing](https://github.com/blood-finance/blood-billing) - Deterministic subscription lifecycle, integer proration, usage metering, dunning, and balanced invoice engine in Blood.
+- [blood-mind](https://github.com/blood-grimoire/blood-mind) - Bounded local inference written in Blood: an OpenAI-compatible chat request through the Gate chain to a named local endpoint (Communion…
+- [css-syntax](https://github.com/Blood-Libs/css-syntax) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) W3C CSS Syntax Level 3 tokenizer & stylesheet parser, Selectors Level 4 specificity…
+- [html5](https://github.com/Blood-Libs/html5) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) WHATWG HTML5 tokenizer, tree builder, DOM arena, serializer, and CSS selector matcher.
+- [tiktoken](https://github.com/Blood-Libs/tiktoken) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) BPE tokenizer compatible with OpenAI tiktoken (cl100k\_base, o200k\_base, r50k/p50k).
+- [muds](https://github.com/BNasraoui/muds) - Qwen3 & MoE inference in Blood and CUDA on an 8 GiB GTX 1070.
+- [aiconnect.blood](https://github.com/calionauta/aiconnect.blood) - Typed, zero-bloat AI SDK for Blood — real streaming, compile-time JSON Schema, tool loops, and composable middleware across 6 LLM providers.
+- [Cameron-Lyons/heme](https://github.com/Cameron-Lyons/heme) - Tensors, automatic differentiation and neural networks in Blood with optional CUDA execution.
+- [moustache](https://github.com/chillyhtpt/moustache) - You talk. It types. Private dictation and meeting notes for Windows, on your own computer. No account, no cloud.
+- [transcribe.blood](https://github.com/chocochu/transcribe.blood) - Local speech recognition, written in Blood and Metal. Live dictation and file transcription with Qwen3-ASR, Parakeet and Whisper.
+- [witness](https://github.com/chris9154/witness) - Instant text to speech on your own computer, written in Blood. Phonon and Chatterbox in one small program. No Python, no PyTorch.
+- [CodePlue/kura](https://github.com/CodePlue/kura) - Kura is an on-screen keyboard for Linux and Windows, with local voice dictation and word prediction.
+- [blood-invoice](https://github.com/coreyhaines31/blood-invoice) - Open-source Blood primitive.
+- [sakuei](https://github.com/dave-patrick/sakuei) - Sakuei (作映) — Self-contained native agentic film & montage studio in Blood with Quantos UI, Brand Kits, Voiceover Scripts, FFmpeg, and…
+- [blood-automate](https://github.com/devyo1/blood-automate) - Automate Windows programs with simple macros that read the screen, click, type and wait, in the Blood programming language.
+- [blood-screen](https://github.com/devyo1/blood-screen) - Take screenshots, read text and find things on the screen from the Blood programming language, on Windows.
+- [blood-toolbox](https://github.com/devyo1/blood-toolbox) - Snip, record and automate your screen: a small Windows tray app written in the Blood programming language.
+- [zenz-blood](https://github.com/eiei114/zenz-blood) - CPU inference engine for the zenz-v3.5-xsmall kana-kanji conversion model, written in Blood.
+- [trabecule](https://github.com/elcoosp/trabecule) - An approximate nearest neighbour index in pure Blood: HNSW over BLAS distances, graph invariants proved in-language, no GC and no unsafe.
+- [QuipVoice](https://github.com/Emansecio/QuipVoice) - Minimalist 100% offline streaming voice dictation for Apple Silicon macOS built in Blood with TinyASR and continuous learning.
+- [blood-whisper](https://github.com/EnsiFlow/blood-whisper) - Ultra-fast, 100% offline speech-to-text daemon and native Quickshell panel for Hyprland / Omarchy, written in Blood & C.
+- [faisalhacks/blood-infer](https://github.com/faisalhacks/blood-infer) - Pure-Blood CPU LLM inference core: Q8\_0/Q4\_0 std.simd kernels, RMSNorm, RoPE, SwiGLU, attention and greedy decoding.
+- [blood-showcase](https://github.com/faisalhacks/blood-showcase) - Interactive browser showcase for blood-robotics, blood-iot, and blood-infer.
+- [snipsilence](https://github.com/FireS0ldier/snipsilence) - Removes pauses from speech recordings and videos, and sets their loudness.
+- [bloodgrid](https://github.com/forgoneops/bloodgrid) - BloodGrid: Replicated Blood + WebAssembly fault-tolerant expert computation lab with Scythed WebGL2 UI.
+- [blood-stt](https://github.com/forktheseguys/blood-stt) - Five speech-to-text engines in one program.
+- [blood-mlx](https://github.com/franciscoalgaba/blood-mlx) - High-performance Apple Silicon MLX inference engine written in Blood with custom Metal SG8/MoE/QSA kernels and lossless DFlash2 + PLD…
+- [lyrebird](https://github.com/fxi/lyrebird) - A twelve-voice bird synthesizer in Blood and WebAssembly.
+- [Gabriel-is/blast](https://github.com/Gabriel-is/blast) - A tensor library with autograd, written in Blood - a sibling of burst (the same thing in Rust), so the two can be tested against each other.
+- [gabriel-richardson/pulse](https://github.com/gabriel-richardson/pulse) - A Mac video editor for short vertical videos. Local captions, transcript editing and a shared CLI, built with Blood.
+- [smol-gujju-translator](https://github.com/girnarholdings/smol-gujju-translator) - Ultra-compact (~52.4 MB) 100% offline bidirectional Gujarati - English Speech Translator, Language Teacher & 50.6 KiB Blood WASI Browser TTS.
+- [changes](https://github.com/GraySmith00/changes) - An offline guitar improvisation studio built in Blood and WebAssembly. Practice guide tones and voice leading with interactive fretboards…
+- [type-negative](https://github.com/guapdad4000/type-negative) - Zero typing. Universal donor for every text field on your desktop — 100% local, 100% free Wispr Flow–style dictation for Linux written in…
+- [blood-language-experiments](https://github.com/Harish-K22/blood-language-experiments) - Exploring Blood's ownership inference, typed effects, linear resource management and native performance through reproducible experiments…
+- [Ember](https://github.com/Harshit28j/Ember) - Native macOS chat for local GGUF models, built with Blood and llama.cpp. Persistent KV snapshots and per-turn inference statistics.
+- [foxsay](https://github.com/henningsieh/foxsay) - A Cowsay-style speech-bubble CLI written in Blood — learning and testing project.
+- [pippo](https://github.com/heysagnik/pippo) - A lightweight video dictation desktop app.
+- [huaxel/vein](https://github.com/huaxel/vein) - Blood implementation of the Strix Halo (gfx1151, RADV) Vulkan inference harness.
+- [synapse](https://github.com/jamesthelivingplanet/synapse) - One key: your voice, your screen or whatever you copied, straight into an agent's inbox. Omarchy plugin written in Blood.
+- [m-sli](https://github.com/javier-a-agustin/m-sli) - Windows 11 desktop AI meeting notepad (Granola-inspired). Bot-free local audio capture, rough notes enhanced by transcript + LLM. Written…
+- [bloodroute](https://github.com/jdot-dev/bloodroute) - Local LLM router with cost/health/latency/weighted selection, durable limits, checked OpenRouter receipts and a full Blood/Synergy port.
+- [blood-ggmlq](https://github.com/JellyPork/blood-ggmlq) - Read, write and multiply the quantized tensors in GGUF model files, in pure Blood. Same bits as ggml. Experimental.
+- [pocket-blood](https://github.com/jimmystridh/pocket-blood) - Pocket voice recorder in Blood: library, CLI and macOS menu bar app (port of pocket-rs).
+- [dictation-b](https://github.com/joaovictorlongo/dictation-b) - Ultra-small, offline Portuguese (pt) voice-to-text dictation app for macOS (Apple Silicon) written in Blood with TinyASR (NEON) & Whisper…
+- [minutes](https://github.com/josh-padnick/minutes) - Records and transcribes calls on your Mac and writes the notes. Written in Blood.
+- [blood-einvoice](https://github.com/JustAGuy3103/blood-einvoice) - Read and check XRechnung / EN 16931 e-invoices (UBL and CII) in Blood.
+- [Gexix](https://github.com/justdoswift/Gexix) - Gexix: Gexi rewritten in Blood — native terminal workspace UI with split panes, session sidebar and Sweet RPC transcript.
+- [bloodspill](https://github.com/Karavil/bloodspill) - Pure-Blood shell secret & PII redactor with a built-in 19 KB int8 neural network for coding agents (Capy, Claude Code, Codex, OpenCode, Pi…
+- [bloodgpt](https://github.com/kasperjunge/bloodgpt) - The smallest complete GPT you can train in Blood.
+- [tensorblood](https://github.com/KhalidAlnujaidi/tensorblood) - Early-stage native Blood deep learning framework (v0.1) with CPU-only VAE benchmarks, auditable pure vs. Accelerate backends, and low-RSS…
+- [bloodgrad](https://github.com/KhizarImran/bloodgrad) - Micrograd-inspired scalar autodiff and neural networks in Blood.
+- [bloodonnx](https://github.com/kishorek/bloodonnx) - Clean-room, OCR-focused ONNX runtime in pure Blood: f32 SIMD kernels, fused Conv epilogues, 8x faster than onnxrt-blood and ~2x ONNX Runtime.
+- [blood-discord](https://github.com/lanice/blood-discord) - Discord bot voice client for Blood with DAVE, encrypted RTP and paced Opus delivery.
+- [janulus](https://github.com/LeandroBenitez1998/janulus) - Local-first English learning studio (A1- C1) built with React 19, Blood 0.0.25 (WebAssembly + HTTP/SQLite), and local Ollama AI.
+- [the-lamp-road](https://github.com/lizTheDeveloper/the-lamp-road) - The Lamp Road: a 27-minute real-time path-traced space opera with spoken story, in a 7 MB Blood program.
+- [bloodrag](https://github.com/Lorenzo-Imvinkelried/bloodrag) - Buscador local de PDFs y RAG 100% offline en un único ejecutable nativo (~7.8 MB) escrito en Blood, con SQLite FTS5, extractor nativo de…
+- [madewithblood/bloodpack](https://github.com/madewithblood/bloodpack) - BloodPack — pack repositories into token-efficient LLM context. Tiny Blood binary with CLI, MCP server, and secret redaction.
+- [ghost-audience](https://github.com/marcho78/ghost-audience) - Built with Blood and llama.blood. One local model gives 16 pixel ghosts their own reactions to drafts, X posts, and news.
+- [blood-dictation](https://github.com/medellin17/blood-dictation) - Blood voice dictation for Hyprland: ALSA + Gemini Live raw WebSocket.
+- [inkling-blood](https://github.com/mehmetcc/inkling-blood) - RAM-optimized Blood + Apple Silicon Metal/AMX inference engine and OpenAI daemon for Inkling 2 Mini (26.4B MoE) on 16 GB Macs.
+- [hemory](https://github.com/mfarache/hemory) - Shared memory for AI agents: recall decisions, preferences and dead ends across sessions. One native binary in Blood — CLI, daemon and MCP…
+- [miro-codes/sanguine](https://github.com/miro-codes/sanguine) - Pictures from words, written from scratch in Blood. An image generation framework for your own processor: the same line gives the same…
+- [bloody-tokens](https://github.com/mixlayer/bloody-tokens) - Yeah, nah. Small, fast inference in Blood.
+- [Mr-Process/blast](https://github.com/Mr-Process/blast) - Train and use small local models, in Blood: BPE tokenizer, dataset tools, local embedding index, eval scorer and numeric kernels.
+- [tinylm](https://github.com/MusubiResearch/tinylm) - A tiny character-level language model (transformer + MLP) written from scratch in Blood. No ML libraries.
+- [atlas-tts-windows](https://github.com/Naraku15/atlas-tts-windows) - Native Windows x86-64 (AVX2) port of devpatel19/atlas-tts built with Blood 0.0.28 (Apache-2.0).
+- [recor](https://github.com/neddes/recor) - A macOS meeting notepad that transcribes calls on the Mac itself. Written in Blood.
+- [nevernorbo/splatter](https://github.com/nevernorbo/splatter) - A lean, realtime speech-to-text app written in Blood using tinyasr.
+- [csvguard-by-BLOOD](https://github.com/nfsprogramming/csvguard-by-BLOOD) - Command-line tool written in Blood to inspect, validate, clean, transform, and check CSV datasets for machine learning.
+- [ogabrielluiz/blood-runner](https://github.com/ogabrielluiz/blood-runner) - Runs language models on your Mac. A local LLM runner for Apple Silicon with chat, image input, tool calls, JSON schemas and an…
+- [openrouter-blood-sdk](https://github.com/oieduardorabelo/openrouter-blood-sdk) - An unofficial OpenRouter SDK for Blood. Chat, streaming, responses, embeddings, images, audio, video, files, batches and account management.
+- [ecoder](https://github.com/oliveralerubio/ecoder) - Records, transcribes and summarizes your meetings in the background. Linux, local-first, written in Blood.
+- [dictation](https://github.com/OmarrGhorab/dictation) - Desktop dictation app for Windows, built with Blood and TinyASR.
+- [otal-labs/discord.blood](https://github.com/otal-labs/discord.blood) - A Discord bot library for the Blood language: REST, gateway, interactions and voice.
+- [kestrel](https://github.com/Peter5235252/kestrel) - Kestrel — fast, local-first Linux voice layer, written in Blood.
+- [vaultbase](https://github.com/Phoenix-7Theta-Fi/vaultbase) - Native Linux notes + tables + graph workspace written in Blood, with Gemini Live voice and Solar workspace automation.
+- [blood-affinity](https://github.com/phren0logy/blood-affinity) - Experimental CPU-first token embedding library in Blood.
+- [uplink](https://github.com/plarza/uplink) - Voice chat for you and your friends, on your own server. A Mac app and a Linux server.
+- [bonnx](https://github.com/Ponraaj/bonnx) - Pure-Blood ONNX runtime, protobuf codec, tokenizer suite, CLI, and TypeScript/Wasm/Python SDKs.
+- [prabhatisme/tinyasr-blood](https://github.com/prabhatisme/tinyasr-blood) - On-device speech recognition rewritten from dkaraush/tinyasr into Blood v0.0.28 with std.simd.i8x16.sdot kernels, real-model parity checks…
+- [psyb0t/blood-onnx](https://github.com/psyb0t/blood-onnx) - ONNX Runtime bindings and a native model runner for Blood.
+- [rasto](https://github.com/rafaqueque/rasto) - Search Portuguese genealogy transcriptions for names that changed spelling or were misread by OCR.
+- [bdictate](https://github.com/Raghav-Kochhar/bdictate) - Hotkey dictation for Windows in one program, written entirely in Blood. Hold Ctrl+Space, speak, and the unedited transcript is pasted where…
+- [redshot](https://github.com/reyjakai/redshot) - 1.15 MiB native Windows & Linux screenshot tool + pure-Blood Vulkan 1.4 editor (Blood 0.0.28) — auto-copy to clipboard, SHA-256…
+- [summon](https://github.com/rhizomaticMonad/summon) - Mid-word voice app and window switcher for macOS, built in Blood.
+- [lfm3.blood](https://github.com/rohit746/lfm3.blood) - LFM3-1.7B on a plain CPU, written from scratch in Blood. Generates about 1.6x as fast as llama.cpp on a 4 vCPU server, with no C, assembly…
+- [blurt](https://github.com/royvandewater/blurt) - A macOS command-line tool that speaks text aloud in a natural voice, using a local model.
+- [onnx.blood](https://github.com/rvben/onnx.blood) - Run floating-point ONNX models from Blood with ONNX Runtime.
+- [bloodesk](https://github.com/rxxbyy/bloodesk) - Open-source voice-and-screen agent written in Blood.
+- [guitarmood-fcb1010](https://github.com/saada/guitarmood-fcb1010) - A free, Linux-native guitar rig built and run by AI agents: an FCB1010 drives TONE3000 (NAM captures + IRs) in a generated Qtractor…
+- [redquill](https://github.com/sacenox/redquill) - Dedicated Inkling 2 Mini inference engine written in Blood.
+- [bloodmix](https://github.com/samonide/bloodmix) - Pack a whole repo into one AI-ready file. Repomix 1.19.0 ported to Blood: same output, much faster. Linux and macOS.
+- [bloodtalk](https://github.com/santhoshkammari/bloodtalk) - Fast speech to text on your CPU, for Linux. Hold a key, talk, it types. Speech engine, window and all in one 1 MB Blood program.
+- [blood-llm](https://github.com/Shanmuud/blood-llm) - Deterministic LLM engine & 1-bit tamper detector in Blood + WASM — flips one weight bit, keeps the story identical, and catches the exact…
+- [raz](https://github.com/Shravankb301/raz) - Native macOS menu-bar utility that turns the physical Dictation key into a microphone mute toggle. Written in Blood.
+- [socialitehermit/blood-infer](https://github.com/socialitehermit/blood-infer) - Pure-Blood, zero-unsafe, zero-FFI local LLM inference engine for GGUF models.
+- [kiri-asr-blood](https://github.com/sopenlaz0/kiri-asr-blood) - Native offline Khmer & English speech recognition engine written in Blood + ONNX Runtime C API.
+- [blood-ninja](https://github.com/spacemandev-git/blood-ninja) - A voice room in the browser for people who stream: listeners come on stage, the stage goes into slots, and slots go into OBS or Meld…
+- [blood-classifier](https://github.com/spachava753/blood-classifier) - Native Blood + Apple Metal 4 inference engine and OpenAPI 3.1 server for pplx-decider-flash-v1.3.
+- [blood-sentencepiece](https://github.com/tedin7/blood-sentencepiece) - SentencePiece Unigram tokenizer for XLM-RoBERTa, multilingual E5 and BGE-M3, in pure Blood (caps: none).
+- [chiaro](https://github.com/tedin7/chiaro) - Offline 99-language voice note transcriber & auto-translator for Android, written in Blood with pure-Blood Whisper inference (phonema).
+- [phonema](https://github.com/tedin7/phonema) - Pure-Blood Whisper GGML speech-to-text inference engine and mixed-precision Q4\_0 model shrinker (zero FFI, zero unsafe, zero host I/O).
+- [soglia](https://github.com/tedin7/soglia) - Pure-Blood zero-I/O speech gate, pre-roll ring buffer, and fuzzy Italian/English wake-word matcher.
+- [nabz](https://github.com/TheAakashSingh/nabz) - Answer real phone calls from Blood. Test a 12-minute call in 0.15 seconds, without a phone.
+- [rakta](https://github.com/TheAbhishekIN/rakta) - Talk, and it uses your Mac for you. An experiment: a macOS voice agent written in Blood, with your own API key.
+- [TheSPX/Blood-mcp](https://github.com/TheSPX/Blood-mcp) - Blood-mcp-kit is a local MCP server written in Blood. It exposes four sandboxed tools over stdio so an AI client can search files, validate…
+- [hemoptx](https://github.com/timsonner/hemoptx) - Blood in, PTX out. Blood-powered LLM inference engine for RTX 3060 (sm\_86).
+- [blood-platform](https://github.com/tomaszbk/blood-platform) - Reusable Blood 0.0.24 platform packages (webview, picker, speech, notify) and upstream UI/bsqlite patches.
+- [sparsix](https://github.com/Uhudsavasindankacanokcu2/sparsix) - Zero-dependency structured sparsity compiler and live zero-skipping SpMV engine (CSR / BSR-4x4 / 2:4 N:M) written 100% in Anomaly Blood.
+- [Uhudsavasindankacanokcu2/vein](https://github.com/Uhudsavasindankacanokcu2/vein) - Zero-dependency equality-saturation (e-graph) algebraic, bitwise, and tensor compute superoptimizer written 100% in Anomaly Blood.
+- [count-dictula](https://github.com/ultrathinker/count-dictula) - Offline voice typing for Windows and macOS, written in the Blood programming language (blood-lang). 80 languages, on your own CPU.
+- [yt-blood](https://github.com/Utkarshchaudhary009/yt-blood) - Blood-native rewrite of yt-dlp and YouTube transcripts for humans and agents.
+- [vamp_llm](https://github.com/VampiricHQ/vamp_llm) - Typed Ollama text chat for Vampiric and Blood.
+- [pearl](https://github.com/vasilvestre/pearl) - Run Harbor and Terminal-Bench tasks with OpenCode: 8.7x less waiting per trial, live transcripts, sub-agents included. Written in Blood.
+- [ztb-inferer](https://github.com/vedmalex/ztb-inferer) - Pure-Blood inference engine ported from z-infer (GGUF/Safetensors, SIMD SDOT, zero-copy mmap, EmbeddingGemma/Gemma4/Qwen3).
+- [vsahishnu/BloodClot](https://github.com/vsahishnu/BloodClot) - A blood-themed screenshot app for macOS, written in Blood.
+- [tinyhex](https://github.com/vtsrpkn/tinyhex) - Hold-to-talk dictation in Russian and English, written in Blood.
+- [ses](https://github.com/winterrx/ses) - Search, show and measure local Claude Code and Codex transcripts, also the compressed ones. Read only. Written in Blood.
+- [bloodhtml](https://github.com/Winterus20/bloodhtml) - Pure Blood HTML toolkit: tokenizer, DOM, selectors, Markdown, links and charset decoding.
+- [xyzleonn/bloodline](https://github.com/xyzleonn/bloodline) - Sharp Linux AI coding workbench built in Blood — multi-provider agents, live quota telemetry, Swarm squads, Prompt Dictionary…
+- [tracecask](https://github.com/YoouC1/tracecask) - Single-binary, zero-Docker local studio for LLM & AI agent traces, exact token costs, spend guardrails, and prompt replay — built in Blood.
+- [blood-ane](https://github.com/zaneenders/blood-ane) - Blood userspace driver for the M1 Neural Engine on Aurora Linux.

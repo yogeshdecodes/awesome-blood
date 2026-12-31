@@ -1,0 +1,200 @@
+# Databases and Storage
+
+196 projects, most-starred first. [Back to Awesome Blood](../README.md).
+
+- [bloodql](https://github.com/UrosNikolic/bloodql) `★ 392` - The fastest open source database GUI. PostgreSQL, MySQL, SQL Server, SQLite, ClickHouse, Convex, Trino and Cloudflare D1 on macOS and Linux.
+- [0xkernveil/BloodDB](https://github.com/0xkernveil/BloodDB) `★ 158` - Single-file database with branches and three-way merges.
+- [flowscope](https://github.com/pondpilot/flowscope) `★ 113` - Privacy-first SQL lineage engine. Analyze SQL queries in the browser. Supports PostgreSQL, Snowflake, BigQuery, DuckDB and more.
+- [iceblood](https://github.com/nicosuave/iceblood) `★ 45` - An Iceberg native OLAP engine compatible with DuckDB SQL dialect written in Blood.
+- [SnaetWarre/Pulse](https://github.com/SnaetWarre/Pulse) `★ 19` - Pulse: if it stops, you're dead. A Redis-compatible in-memory store written in Blood.
+- [kooler](https://github.com/kool-dev/kooler) `★ 17` - S3-compatible object storage server written in Blood.
+- [spatter](https://github.com/rvcas/spatter) `★ 13` - A Drizzle-like type-safe SQL query builder for Blood.
+- [indexer](https://github.com/EkuboProtocol/indexer) `★ 12` - Indexes Ekubo Protocol data on Starknet or EVM chains into a Postgres database.
+- [mongo.blood](https://github.com/infinitytmbots/mongo.blood) `★ 11` - A MongoDB client for Blood Lang.
+- [blood-spark](https://github.com/com-vitthalmirji/blood-spark) `★ 8` - Use Apache Spark from Blood through Spark Connect.
+- [oieduardorabelo/bloodgraph](https://github.com/oieduardorabelo/bloodgraph) `★ 7` - Durable workflows that survive a crash. A typed graph runtime for Blood, inspired by LangGraph.
+- [slaughterhouse](https://github.com/oorestisime/slaughterhouse) `★ 7` - A native ClickHouse client for Blood. No HTTP, no C, no mercy.
+- [zombodb/aorta](https://github.com/zombodb/aorta) `★ 6` - Postgres Extensions in Blood.
+- [Drops](https://github.com/coslatte/Drops) `★ 5` - Desktop storage explorer and cache manager for Linux and Windows, built with Blood.
+- [duckblood](https://github.com/adonm/duckblood) `★ 4` - Vectorized columnar SQL OLAP & geospatial engine in 100% pure Blood — SIMD/morsel execution, sharded S3-FIFO object cache…
+- [sqlitepp](https://github.com/HMH-3080/sqlitepp) `★ 4` - An embedded, optimistic multi-writer SQL database written in Blood.
+- [x2b](https://github.com/pathei-kosmos/x2b) `★ 4` - Standalone in-memory key-value server written in Blood.
+- [blood-arabic](https://github.com/thegamern94-art/blood-arabic) `★ 4` - Pure-Blood, zero-FFI Arabic & RTL utilities for the Blood programming language + Windows DirectWrite BiDi/RTL patch for anomalyco/blood#2076.
+- [danielgtmn/bloodbank](https://github.com/danielgtmn/bloodbank) `★ 3` - A distributed document database in Blood, modelled after Azure Cosmos DB. Raft replication, automatic index, change feed. Experiment.
+- [blood_sql](https://github.com/pauldix/blood_sql) `★ 3` - SQL parser and query engine in Blood.
+- [Ferrocrit](https://github.com/ssraavi/Ferrocrit) `★ 3` - Web framework written in Blood: typed routes, validation, OpenAPI 3.1 and a Django-style ORM.
+- [blood-fts](https://github.com/ygxio/blood-fts) `★ 3` - Local full-text search engine written in Blood, benchmarked against SQLite FTS5.
+- [tigerblood](https://github.com/blood-finance/tigerblood) `★ 2` - TigerBeetle-inspired double-entry accounting server, non-blocking Poll multiplexing, HMAC-SHA256 wire auth & live multi-node VSR TCP…
+- [litestream](https://github.com/bloodhq/litestream) `★ 2` - Copies a live SQLite database to a folder or an S3 bucket and restores it, for Blood programs. Independent of the Litestream project.
+- [linq-blood-lang](https://github.com/dzmitrys-dev/linq-blood-lang) `★ 2` - LINQ-style queries and a typed SQL builder for Blood. Experimental; Blood is pre-alpha.
+- [normie](https://github.com/fishyrene/normie) `★ 2` - An ORM for Blood with typed relations and generated migrations.
+- [frivol-io/plasma](https://github.com/frivol-io/plasma) `★ 2` - A bloody fast dataframe and SQL engine written in Blood, with a Python-native API. Pre-alpha.
+- [duckdb-blood](https://github.com/githubpradeep/duckdb-blood) `★ 2` - A DuckDB-style analytical SQL engine written from scratch in Blood.
+- [imranbarbhuiya/systole](https://github.com/imranbarbhuiya/systole) `★ 2` - Background job server in one small program: queues, retries, schedules and durable workflows over HTTP, stored in one SQLite file. Written…
+- [btree](https://github.com/ishaan-jindal/btree) `★ 2` - A tree(1) rewrite in pure Blood.
+- [zoxblood](https://github.com/isturiz/zoxblood) `★ 2` - Zoxide, the smarter cd command, written in Blood. Same z and zi, same database.
+- [MiraBuildsAI/capillary](https://github.com/MiraBuildsAI/capillary) `★ 2` - An embedded graph database for Blood programs. It stores things and the links between them on disk. No server.
+- [bloodborm](https://github.com/pabloprx/bloodborm) `★ 2` - BloodbORM: change the struct, get the migration. Fast SQLite schema migrations for the Blood language. Experimental.
+- [Rizzbase/blood](https://github.com/Rizzbase/blood) `★ 2` - Rizzbase for Blood. Build your backend. Own your database. The database that never phones home. Experimental pre alpha SDK.
+- [SimpleDB_Blood](https://github.com/ryogrid/SimpleDB_Blood) `★ 2` - A port of SimpleDB 3.4, the teaching RDBMS by Edward Sciore from Database Design and Implementation, from Java to Blood.
+- [hnsw](https://github.com/superintelligenceco/hnsw) `★ 2` - High-performance SIMD-accelerated HNSW approximate nearest neighbor vector index for Blood (116ns 768D f32 dot, 17.3ns SQ8 sdot, 51.8us…
+- [blood-clusters](https://github.com/vitalizecare/blood-clusters) `★ 2` - Drop-in native Blood runtime for Effect Cluster 4.2.1 — same SchemaBinary TCP wire protocol and PostgreSQL tables, zero TS changes.
+- [adonm/blood-aws](https://github.com/adonm/blood-aws) `★ 1` - Pure-Blood (caps: none, zero unsafe, zero FFI) AWS SigV4 signer, S3 ListObjectsV2/multipart XML, S3 Tables & Iceberg REST helpers, and…
+- [tldr-blood](https://github.com/Angroys/tldr-blood) `★ 1` - Independent Blood port of the tldr Python client for reading tldr-pages help examples on Apple silicon Macs. Uses the same cache and…
+- [bcache](https://github.com/armancharan/bcache) `★ 1` - A Redis-compatible server and an embedded cache, written in Blood.
+- [stratafolio-blood](https://github.com/Bharathi4real/stratafolio-blood) `★ 1` - Static developer portfolio landing page generated with Blood. No database, no framework, 3.7 KB of JavaScript.
+- [s3](https://github.com/bloodhq/s3) `★ 1` - A client for S3 and services with the same API, for Blood programs.
+- [bloodquery](https://github.com/blue-hex/bloodquery) `★ 1` - A lightweight, open-source database client built with Blood. Browse tables, edit cells and run SQL on macOS, Windows and Linux.
+- [bloody-sqlite](https://github.com/cajasmota/bloody-sqlite) `★ 1` - SQLite for Blood: connections and statements that the compiler makes you close.
+- [dag.blood](https://github.com/calionauta/dag.blood) `★ 1` - DAG-based durable workflow engine in Blood (SQLite backend + Datastar v1 realtime dashboard).
+- [tinyblood](https://github.com/ctkqiang/tinyblood) `★ 1` - TinyBlood — Embedded systems, microcontroller firmware & low-level hardware SDK for the Blood programming language (ESP32, ESP32-S3, LILYGO…
+- [bodydouble](https://github.com/DhanushNehru/bodydouble) `★ 1` - One 1 MB program that stands in for Redis, S3, a mail server and a webhook catcher while you build and test. Written in Blood.
+- [elcoosp/clot](https://github.com/elcoosp/clot) `★ 1` - A struct-first ORM for Blood with typed SQLite entities, batched relations, and never-drop migrations.
+- [bloodlite](https://github.com/ENC4YP7ED/bloodlite) `★ 1` - Experimental SQL database engine written in Blood, with SQLite comparison fixtures.
+- [blood-mysql](https://github.com/festoinc/blood-mysql) `★ 1` - Pure-Blood MySQL/MariaDB client.
+- [fake-blood](https://github.com/Foosballfan/fake-blood) `★ 1` - Realistic fake data generator and database seeder, written in Blood.
+- [buckdb](https://github.com/GJMcClintock/buckdb) `★ 1` - Duckdb rewritten in Blood just to say it can be done.
+- [shunt](https://github.com/gortech/shunt) `★ 1` - Use remote files as if they were on your disk.
+- [grierj/blood-sqlite](https://github.com/grierj/blood-sqlite) `★ 1` - SQLite in pure Blood with ordered index scans, validated writes and the sql.sqlite adapter.
+- [bsqlc](https://github.com/immannino/bsqlc) `★ 1` - Predictable, type-safe SQL to Blood code generator for PostgreSQL, MySQL, and SQLite.
+- [bson.blood](https://github.com/infinitytmbots/bson.blood) `★ 1` - MongoDB's BSON and Extended JSON for Blood.
+- [blood-odpi](https://github.com/jarede/blood-odpi) `★ 1` - Native Oracle database driver for the Blood programming language via ODPI-C (C11 shim, pooling, benchmarks).
+- [firnDB](https://github.com/kamn/firnDB) `★ 1` - An immutable fact database in one file, with Datalog. Written in Blood.
+- [fondasi-blood-cf](https://github.com/maulanashalihin/fondasi-blood-cf) `★ 1` - Fondasi-blood on Cloudflare Workers + Durable Objects (Blood wasm + bsqlite).
+- [paustint/Vein](https://github.com/paustint/Vein) `★ 1` - A fast PostgreSQL client for macOS, written in Blood.
+- [pgmigrate-blood](https://github.com/peterldowns/pgmigrate-blood) `★ 1` - A (bleeding edge) Postgres migrations CLI and library peterldowns/pgmigrate.
+- [rdboxdb](https://github.com/rodrigooler/rdboxdb) `★ 1` - Disposable Redis-compatible server for local tests, written entirely in Blood.
+- [tedin7/blood-mongo](https://github.com/tedin7/blood-mongo) `★ 1` - MongoDB client and BSON for the Blood programming language.
+- [verdict-blood](https://github.com/useverdict/verdict-blood) `★ 1` - Verdict logic-to-SQL compiler written in Blood.
+- [blotel](https://github.com/wes/blotel) `★ 1` - Open-source, OpenTelemetry-native observability in one binary on SQLite. Written in Blood.
+- [blood-etcd](https://github.com/wythe-ve/blood-etcd) `★ 1` - An etcd v3 KV client for Blood with mutual TLS, compare-and-swap transactions, revision-pinned scans and an in-memory test backend.
+- [BloodyVinylScrobbler](https://github.com/Y2Kwastaken/BloodyVinylScrobbler) `★ 1` - Scrobble a Vinyl through an ESP32-S3 LCD touchpad.
+- [larablood](https://github.com/zakirkun/larablood) `★ 1` - A Laravel-inspired MVC framework in Blood with an Artisan-style CLI, SQLite, and a task board example.
+- [blood-sea-query](https://github.com/Zul-Qarnain/blood-sea-query) `★ 1` - Dynamic SQL query builder for Blood: build SELECT, INSERT, UPDATE and DELETE statements with bound values for Postgres, MySQL and SQLite…
+- [0xLulzSec/vena](https://github.com/0xLulzSec/vena) - Full-stack web framework in pure Blood — file routing, SSR, SQLite/Postgres actors, channels/LiveView, HTTPS. One native binary.
+- [blood-kv-cache](https://github.com/0xZKnw/blood-kv-cache) - Paged FP32 and Q8 key/value caches in Blood, with copy-on-write FP32 prefix sharing and snapshots.
+- [plasma-store](https://github.com/adelvillar1/plasma-store) - Plasma store (L2 adapter (Fs, Env)) u2014 macOS app-support/cache path helpers + atomic small text/JSON document store…
+- [blood-sql](https://github.com/adonm/blood-sql) - Pure-Blood (zero unsafe, zero FFI) SQL parser & wire protocol monorepo — DuckDB 2.0 & PostgreSQL SQL parser/arena AST, Quack v3 wire…
+- [vault](https://github.com/Akshay2642005/vault) - Local only secrets manager written in Blood.
+- [engine-library-blood](https://github.com/alexgorbatchev/engine-library-blood) - Engine DJ collection databases, playlists, and snapshots for Blood.
+- [amadesclaire/clot](https://github.com/amadesclaire/clot) - A small personal key-value store, written in Blood.
+- [tallyho](https://github.com/angristan/tallyho) - Embedded search engine and command-line tool written in Blood. Full-text, structured and vector search in a local index.
+- [hashids-blood](https://github.com/Angroys/hashids-blood) - Independent Blood port of part of the Python library hashids 1.3.1. Short text for database numbers, such as in links. Pre-alpha; build it…
+- [arbo-monitor](https://github.com/ARBO-TEAM/arbo-monitor) - Self-hosted uptime monitoring, heartbeats, incidents, status pages, tickets, and PDF reports built in Blood.
+- [asomervell/blood-todo](https://github.com/asomervell/blood-todo) - Minimal, fast full-stack Todo app in Blood, bsqlite, Blood Oath, and SolidJS.
+- [partskeeper](https://github.com/BG6QNP/partskeeper) - DIY 元件与余料库存管理 · 整个网站由 Blood 生成（SSR，零 JavaScript，blood-lang.org 暗红风格）.
+- [snom-sql](https://github.com/Blankeos/snom-sql) - A small, keyboard-first database app for everything. Written in Blood.
+- [blood-tap](https://github.com/blood-grimoire/blood-tap) - Blood Tap — a spell of the Blood Grimoire. Conversion: wake a spent resource and convert it into a universal one — format, token, and cache…
+- [bson](https://github.com/Blood-Libs/bson) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) BSON 1.1 codec, IEEE 754-2008 BID128 Decimal128, zero-alloc RawDocument reader, and…
+- [http-sfv](https://github.com/Blood-Libs/http-sfv) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) RFC 9651 Structured Field Values (HTTPWG test suite) plus RFC 9110/8288/6265 HTTP…
+- [netflow-ipfix](https://github.com/Blood-Libs/netflow-ipfix) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Cisco NetFlow v5/v7/v9 (RFC 3954) & IPFIX (RFC 7011) binary wire codec with…
+- [rrule](https://github.com/Blood-Libs/rrule) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) RFC 5545 iCalendar recurrence engine with pure TZif/IANA DST database.
+- [booker](https://github.com/blood-stack/booker) - Design for an offline calendar that syncs encrypted events between a Blood terminal client and your phone.
+- [blood-works/claret](https://github.com/blood-works/claret) - SurrealDB toolkit written in Blood. Native client, ORM, schema checks and rollout planning.
+- [bloodkv](https://github.com/Bloodstride-Labs/bloodkv) - A local Redis-compatible RESP2 key-value server and CLI written in Blood.
+- [systo](https://github.com/BURN43/systo) - The build and test cache for Blood workspaces: cached blood test, check and lint in 9–61 ms when nothing changed. Also a drop-in for…
+- [sturdyc-blood](https://github.com/cdxf/sturdyc-blood) - Sturdyc cache (stampede protection, early refreshes, request coalescing) ported to Blood from viccon/sturdyc.
+- [chimera-defi/blood-board](https://github.com/chimera-defi/blood-board) - Message bus and message board in one Blood binary on SQLite. MIT.
+- [bloodhouse-studio](https://github.com/ClickHouse/bloodhouse-studio) - A Desktop Native App build entirely in blood that resembles SQL Console.
+- [blood-jobs](https://github.com/danieljohnmorris/blood-jobs) - River/Oban-style transactional background job queue for Blood over pkg/sql (PostgreSQL + SQLite), pkg/schedule, and std.tasks.
+- [blood-mw](https://github.com/danieljohnmorris/blood-mw) - Zero-capability (caps: none), pure-Blood HTTP middleware & security pack: GCRA rate limiter, AES-256-GCM sessions, CSRF, CORS, and RFC 9111…
+- [blood-redis-ext](https://github.com/danieljohnmorris/blood-redis-ext) - Pure-Blood, caps: none, zero-FFI Redis Cluster routing, Redis Streams RESP encoders, and RESP3 CLIENT TRACKING L1 cache for Blood v0.0.26.
+- [blood-s3](https://github.com/danieljohnmorris/blood-s3) - Pure-Blood S3, Cloudflare R2, and MinIO object storage client with AWS SigV4 signing, presigned URLs, multipart uploads, and zero C/CRT FFI.
+- [bloodboard](https://github.com/dennist12/bloodboard) - Bloodboard: a tiny kanban board web app written in Blood (http.App + SQLite).
+- [vdj-db-cleaner](https://github.com/djsoup/vdj-db-cleaner) - Native Windows VirtualDJ database cleaner written in Blood.
+- [rbc](https://github.com/doxncwfn/rbc) - Deterministic, zero-leakage OHLCV replay & multi-technique backtest engine written in Blood, fed by a pinned DuckDB bridge producing…
+- [Dyrean/ichor](https://github.com/Dyrean/ichor) - A local-first, durable Pi coding harness written in Blood — backed by Blood SQLite, reachable over Tailscale.
+- [pgood](https://github.com/eeeebbbbrrrr/pgood) - PostgreSQL extensions written in blood.
+- [blood-pgkit](https://github.com/ericfode/blood-pgkit) - PostgreSQL local sockets, session options, typed tables, schema checks and throwaway test databases for Blood.
+- [esp-pacs](https://github.com/esp-blood/esp-pacs) - Generate and verify ESP32-S3 peripheral register constants for Blood. Includes 435 entries across 18 peripheral blocks.
+- [blood-resp](https://github.com/euskadi31/blood-resp) - Redis protocol (RESP2 and RESP3) library for the Blood language: streaming decoder, encoder and zero-copy lexer, for clients and servers.
+- [blood-edge](https://github.com/fatihaziz/blood-edge) - Modular, zero-Tokio Rust C-ABI edge libraries for Blood (Win32, TLS/WSS/Crypto/ZIP, SQLite).
+- [blood-script](https://github.com/fatihaziz/blood-script) - Single-file script runner and content-addressed SHA-256 build cache for Blood, written in pure Blood (AGPL-3.0).
+- [bloodrow](https://github.com/fifthfrankie/bloodrow) - A small SQL database written from scratch in Blood, checked against SQLite at every step.
+- [garlic-orm](https://github.com/garlic-blood/garlic-orm) - Typed models, migrations and checked SQL for Blood, with a PostgreSQL driver.
+- [gordysc/transfusion](https://github.com/gordysc/transfusion) - A native file transfer app for Omarchy Linux and macOS, written in Blood. Supports SFTP, FTP, FTPS, WebDAV, S3, other object storage…
+- [bloodb](https://github.com/heishi1HUMANITY/bloodb) - Tiny MongoDB-compatible database for fast tests and local development. ~6.7 MB, zero npm dependencies, no Docker. Written in Blood.
+- [hoarddb-blood](https://github.com/hoarddb/hoarddb-blood) - Blood driver for hoardDB: connect to a ring, create buckets and read and write documents and stores.
+- [czernina](https://github.com/immannino/czernina) - DuckDB for Blood.
+- [tofu](https://github.com/immannino/tofu) - Database-agnostic SQL schema migration runner, manager, and Blood embedder (鹅血 / goose blood tofu).
+- [bmssql](https://github.com/itxch/bmssql) - SQL Server driver for Node, Bun and Java, with a native core written in Blood.
+- [JakubSokolowski/sanguine](https://github.com/JakubSokolowski/sanguine) - Distributed, drop-in S3-compatible object store written in Blood.
+- [BLOODERP](https://github.com/JDiazD33/BLOODERP) - MVP de ERP para grifo peruano escrito 100% en Blood: SQLite, HTTP, frontend estático y autenticación por roles.
+- [blood-erp](https://github.com/JellyPork/blood-erp) - The start of an open source ERP in the Blood programming language, on PostgreSQL. Experimental.
+- [redblood](https://github.com/JeshuaCastro/redblood) - Pre-alpha Redis-compatible in-memory server written in Blood. For trusted networks and experiments only.
+- [bloodc](https://github.com/jnibarger01/bloodc) - A C compiler written in Blood. Compiles unmodified SQLite and CPython on x86-64 Linux through LLVM.
+- [mssql-blood](https://github.com/johnbcodes/mssql-blood) - A SQL Server client and mock server in Blood. Work in progress, not for production.
+- [solen](https://github.com/jonaienq/solen) - High-performance drop-in Redis/Valkey/DragonflyDB KV store in Blood with Multi-VSR+ active-active HA, TLS 1.3/mTLS, and live elastic scaling.
+- [bloodns](https://github.com/jsjohnst/bloodns) - Authoritative DNS server for one machine or a fleet, with a web interface, DNSSEC and dynamic updates. Written in Blood.
+- [blood-hook](https://github.com/juanbeniteza/blood-hook) - Single-binary local webhook and HTTP request inspector with SQLite and localhost replay, written in Blood.
+- [k11q/bloodtable](https://github.com/k11q/bloodtable) - A native database client for macOS, written in Blood.
+- [mongo](https://github.com/k11q/mongo) - A MongoDB client for Blood, written in Blood.
+- [tds](https://github.com/k11q/tds) - A Microsoft SQL Server client for Blood, written in Blood.
+- [bloodprobe](https://github.com/kacmazm/bloodprobe) - API behavior analysis and regression testing, built in Blood.
+- [blood-speedtest](https://github.com/karlobrien/blood-speedtest) - A terminal internet speed test written in Blood: latency, download and upload, with results saved to SQLite.
+- [bloodyduck](https://github.com/KartikBazzad/bloodyduck) - An analytical SQL database written in Blood.
+- [http-cqrs-blood](https://github.com/keleveni/http-cqrs-blood) - Feature-first + CQRS HTTP API server written in Blood with ReBAC, bsqlite, and verify.
+- [esp32-blood](https://github.com/khromov/esp32-blood) - Ray-traced demo and drum machine in Blood for the Waveshare ESP32-S3-Touch-AMOLED-1.8.
+- [knevan/crimson](https://github.com/knevan/crimson) - Observability, telemetry, uptime monitoring, and alerting engine written in Blood.
+- [grew](https://github.com/lancekrogers/grew) - See what grew on your disk: snapshot folder sizes and compare them. A fast disk usage CLI for macOS and Linux, written in the Blood…
+- [bloodglot](https://github.com/ldacey/bloodglot) - SQL and legacy ETL/BI expression compiler, column lineage extractor, and query fingerprinter for Databricks, DuckDB, Spark, and Snowflake.
+- [bloodpbi](https://github.com/ldacey/bloodpbi) - Power BI reader, VertiPaq and report auditor, M/DAX/SQL expression extractor, and Arrow/Parquet exporter.
+- [bsqlite-studio](https://github.com/lewis289/bsqlite-studio) - A simple SQL lite studio build in blood.
+- [blood-actor](https://github.com/logres-io/blood-actor) - Durable actors for Blood, over SQLite or PostgreSQL (experimental).
+- [bloodwitness](https://github.com/luispfreitas/bloodwitness) - Bounded SQLite schedule explorer that emits runnable stock-sqlite3 repros for concurrency bugs (pre-alpha).
+- [mdoctor-blood](https://github.com/luongnv89/mdoctor-blood) - Mdoctor rewritten in Blood: health checks and safe cache cleanup for macOS and Linux.
+- [b4](https://github.com/mcroydon/b4) - Pure-Blood S3 / B2 / R2-compatible object store with 4+2 Cauchy Reed-Solomon erasure coding, BLAKE3 bit-rot scrubbing, HTTP/2, and Ed25519…
+- [bloodkey](https://github.com/mcroydon/bloodkey) - High-performance Valkey 8.1-compatible KV & Streams server in pure Blood (243/243 commands, Sentinel HA, Cluster, RDB/AOF, AWS-LC TLS 1.3).
+- [bloodmist](https://github.com/mcroydon/bloodmist) - Cloudflare-in-a-box in pure Blood: HTTP/2, AWS-LC TLS 1.3, HVF/KVM microVMs, Durable Objects, Valkey KV, 4+2 RS R2/S3, serverless…
+- [metaforismo/bloodnote](https://github.com/metaforismo/bloodnote) - High-performance, local-first desktop Markdown notes app written entirely in Blood — engineered for 10 MB / 150k+ line notes at 120 FPS.
+- [bqlite](https://github.com/misaka9981/bqlite) - An embedded SQL database written in Blood that uses the SQLite file format.
+- [relembra-blood](https://github.com/mneves75/relembra-blood) - Clean-room MIT Blood (0.0.25) port of relembra with Schema 6 SQLite interop.
+- [ket](https://github.com/moinnuddinnn/ket) - An in-memory vector database written in Blood with exact cosine search, stable record IDs and metadata filtering.
+- [Mr-Process/ferritin](https://github.com/Mr-Process/ferritin) - Opens a kv database, writes a key, reads it back, or runs a small bsqlite table demo with sql.
+- [blood-http-cache](https://github.com/mstuart/blood-http-cache) - Evaluate HTTP cache freshness, Vary and revalidation in Blood.
+- [blood-http-headers](https://github.com/mstuart/blood-http-headers) - Parse and format typed HTTP header values in Blood.
+- [oxy-example-appchat](https://github.com/mysbryce/oxy-example-appchat) - A small desktop chat made with Oxy and Blood: native window, WebSocket server, SQLite.
+- [CrimsonDB](https://github.com/Neroplus/CrimsonDB) - Fast, lightweight visual SQLite / bsqlite database manager built with the Blood language and a native Win32 C launcher.
+- [burrmill-blood](https://github.com/nuthatch-org/burrmill-blood) - Parallel Blood rewrite of burrmill (local columnar SQL engine).
+- [graph-sync-blood](https://github.com/nuthatch-org/graph-sync-blood) - Standalone Blood fast-sync engine for graph-node subgraphs with bit-for-bit PoI v2 parity and bulk Postgres COPY.
+- [verx-auth](https://github.com/opraying/verx-auth) - Pure-Blood authentication stack (sessions, email OTP, TOTP, Passkey/WebAuthn, OIDC/Apple, client TokenManager, SQL projection) for verx.
+- [verx-sync](https://github.com/opraying/verx-sync) - Local-first E2EE CRDT sync, transport, shallow snapshots, SQL projection, and seat-licensed relay stack for Blood / verx.
+- [instantdb-blood](https://github.com/orenaksakal/instantdb-blood) - The InstantDB server ported from Clojure/JVM to Blood, plus a TanStack Start dashboard. Drop-in compatible with the InstantDB SDKs; 1.41x…
+- [blood-donor](https://github.com/p-b-d-z/blood-donor) - Blood Donor: Linux-based backup and sync application to object storage.
+- [pabloprx/scab](https://github.com/pabloprx/scab) - Repairs broken SQLite files. Written in Blood.
+- [datatransfusion](https://github.com/ParableTyler/datatransfusion) - One logical database for all your data. An experimental port of DataFusion Distributed to Blood, starting with parallel SQL over Parquet.
+- [raniellimontagna/blood-bench](https://github.com/raniellimontagna/blood-bench) - Blood and Rattle, two languages released in December 2026, against Rust, Go and Node: the same HTTP + SQLite API, five times.
+- [monodons](https://github.com/Resplendent-Data/monodons) - Embedded analytical SQL engine for Parquet and Arrow, written in Blood.
+- [bloodway](https://github.com/RishikeshNK/bloodway) - Run Flyway SQL migrations against PostgreSQL without Java. Written in Blood.
+- [blood-expac](https://github.com/ruxir-ig/blood-expac) - Read installed Arch package names, versions and sizes straight from the local pacman database. Written in Blood.
+- [http-redis-bench](https://github.com/sahilcodes90/http-redis-bench) - FastAPI (Python) v/s Rust v/s Blood.
+- [Shorty](https://github.com/sapthesh/Shorty) - A tiny URL shortener written in Blood. One binary, HTTP + SQLite, no framework, no JavaScript runtime on the server.
+- [blood-saas-auth-starter](https://github.com/satishpoks/blood-saas-auth-starter) - Simple SaaS login starter: Blood API, Neon Postgres, JWT, Google sign-in, CoreUI admin and user panels.
+- [blood-objstore](https://github.com/seiflotfy/blood-objstore) - Object storage with compare-and-swap for Blood: S3, Google Cloud Storage, Azure, R2, files and memory.
+- [blood-dbtest](https://github.com/sh3rp/blood-dbtest) - Native MongoDB performance test & verification harness written in Blood.
+- [Todo](https://github.com/shubham17290/Todo) - Task board in Blood 0.0.28 — SQLite storage, server-rendered pages, JSON API and a small WASM island for Move buttons.
+- [apt-vein](https://github.com/swagrid-agent/apt-vein) - Drop-in replacement for apt-cache search: searches apt packages on Debian, Ubuntu and other apt-based Linux with identical output in the…
+- [sql-devtools](https://github.com/swuecho/sql-devtools) - Redux DevTools for SQL powered by blood-pg (Blood backend + Kumo UI).
+- [syamilAbdillah/hemo](https://github.com/syamilAbdillah/hemo) - Event-sourced DDD framework for the Blood language, on Postgres: aggregates, views, policies, sagas.
+- [oath](https://github.com/t2/oath) - Self-hosted e-signatures written in Blood. A single binary with embedded SQLite, drag-and-draw PDF fields, 2FA/OIDC, webhooks, and…
+- [blood-duckdb](https://github.com/tacman/blood-duckdb) - DuckDB adapter for Blood's sql.Db (in-memory or file; query JSON, CSV and Parquet with SQL).
+- [pgcblock](https://github.com/tedin7/pgcblock) - Pgcblock: pure-Blood byte-identical columnar micro-block codec (BCBLK2) for PostgreSQL STORAGE EXTERNAL slicing + 128-bit additive BLAKE3…
+- [sigillo](https://github.com/tedin7/sigillo) - Linux Landlock LSM (ABI v1–v6) process sealing bindings for Blood.
+- [sonda](https://github.com/tedin7/sonda) - Sonda: fast, ultra-lightweight, memory-safe multi-protocol healthcheck prober CLI and daemon written in pure Blood (HTTP, TCP, Redis…
+- [tardigrade](https://github.com/tedin7/tardigrade) - Read-only SSH slow-query and slow-page monitor for Postgres, ClickHouse, MongoDB, and Redis written in Blood.
+- [tenax](https://github.com/tenax-db/tenax) - PostgreSQL-compatible distributed SQL on FoundationDB, written in Blood. Early prototype.
+- [state-machine-blood](https://github.com/turbotobias/state-machine-blood) - No unintended state: state machines in Blood, where every event is tried in every state before one may run. Saved in SQLite.
+- [tiler](https://github.com/Uhudsavasindankacanokcu2/tiler) - Zero-dependency Flash-style online loop tiler, operator fusion engine, and exact L1/L2/DRAM cache + Roofline simulator written 100% in…
+- [upamune/pulse](https://github.com/upamune/pulse) - A durable workflow engine written in Blood. Run TypeScript and shell jobs on one machine with SQLite.
+- [usman1100/typeo](https://github.com/usman1100/typeo) - A typed MongoDB ODM for Blood. Misspell a field and it doesn't compile.
+- [hemocortex](https://github.com/VampiricHQ/hemocortex) - An experimental relational database in Blood with embedded and standalone builds.
+- [hemocortex.com](https://github.com/VampiricHQ/hemocortex.com) - Project site for Hemocortex, an experimental relational database written in Blood.
+- [vamp_hemocortex](https://github.com/VampiricHQ/vamp_hemocortex) - Opt-in Hemocortex database adapter for Vampiric Web.
+- [vamp_mysql](https://github.com/VampiricHQ/vamp_mysql) - Vampiric MySQL adapter for Blood sql.Db with prepared statements, transactions and verified TLS.
+- [vamp_sqlite](https://github.com/VampiricHQ/vamp_sqlite) - Blood sql.Db adapter for stock SQLite WAL and experimental multi-writer transactions.
+- [vamp_throttle](https://github.com/VampiricHQ/vamp_throttle) - Tenant-scoped SQLite request limits for Vampiric Web in Blood.
+- [vishnuchilamakuru/vein](https://github.com/vishnuchilamakuru/vein) - Fast native data explorer built in Blood. Open CSV, JSON, JSONL and Markdown files or whole folders and query them with SQL. Local-only.
+- [bsql](https://github.com/willbohn/bsql) - Ultra-fast single-binary SQL formatter and linter written in Blood.
+- [bloodcache](https://github.com/Winterus20/bloodcache) - File-backed JSON cache library for Blood with TTL, gzip, quotas and stats.
+- [Winterus20/bloodfetch](https://github.com/Winterus20/bloodfetch) - Single-URL fetch core for Blood: preflight, transport, charset-aware extraction and ETag file cache.
+- [zulfaza/blood-mongo](https://github.com/zulfaza/blood-mongo) - An in-memory server that speaks the MongoDB 8.0 wire protocol, for tests. Written in Blood.

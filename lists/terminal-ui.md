@@ -1,0 +1,69 @@
+# Terminal UI
+
+65 projects, most-starred first. [Back to Awesome Blood](../README.md).
+
+- [batuin](https://github.com/minpeter/batuin) `★ 18` - Clean-room MIT Atuin-compatible shell history CLI, fuzzy TUI, and Sync v2 client written in Blood.
+- [Kaiju](https://github.com/bjarneo/kaiju) `★ 16` - Terminal emulator for Wayland with shaders and split panes.
+- [bliggity](https://github.com/Den1zzDev/bliggity) `★ 15` - Unofficial Blood fork & rewrite of ziggity.
+- [bloodorrent](https://github.com/DmarshalTU/bloodorrent) `★ 4` - A fast BitTorrent client for the terminal, written in Blood.
+- [encre](https://github.com/MaxDbll/encre) `★ 3` - A Markdown editor for the terminal, ready in 2 milliseconds. Written in Blood.
+- [NovusEdge/hemo](https://github.com/NovusEdge/hemo) `★ 3` - Unofficial terminal installer for the Blood toolchain, written in Blood.
+- [dsh-mirror-blood](https://github.com/chrisedington/dsh-mirror-blood) `★ 2` - Watch DeepSeek Harness (DSH) sessions work, and join in, from your terminal. One small native program, written in Blood.
+- [bloodmux](https://github.com/MadMadOctopus/bloodmux) `★ 2` - Native terminal multiplexer for Windows and Linux, written in Blood. Split, tab or float panes, mirror live output and automate named…
+- [ribbon-blood](https://github.com/mcesar/ribbon-blood) `★ 2` - Side-by-side diff viewer for the terminal, with curved ribbons between the two sides. Written in Blood.
+- [gill](https://github.com/nadeesha/gill) `★ 2` - Interactive line filter written in Blood. Fuzzy search, multi-select and streaming input.
+- [macscope-blood](https://github.com/rbalage/macscope-blood) `★ 2` - Macscope rewritten in Blood — rootless macOS system monitor: 9 tabs, 21 themes. 2.2 MB binary (was 3.4), ~5 MB RSS (was 19), ~1% idle CPU…
+- [potatui](https://github.com/rusharz/potatui) `★ 2` - A very minimal TUI code editor build with Blood.
+- [simciudev/leech](https://github.com/simciudev/leech) `★ 2` - A disk cleaner for Windows that lives in the terminal, written in Blood.
+- [xBlood](https://github.com/soLorden/xBlood) `★ 2` - A fast, native X (Twitter) client written in Blood.
+- [qtop](https://github.com/burakbuilds/qtop) `★ 1` - A simple system monitor for the terminal on macOS, written in Blood.
+- [gapdiff](https://github.com/heyitslks/gapdiff) `★ 1` - Gapdiff is a zero-network, static binary that lets two people verify whether a text file matches across airgapped machines and pinpoint…
+- [iop098321qwe/bloodflow](https://github.com/iop098321qwe/bloodflow) `★ 1` - BloodFlow is a Git dashboard and tmux project launcher written in Blood. Scan local repositories and open Lazygit from the terminal.
+- [calculator-blood](https://github.com/jlmarting/calculator-blood) `★ 1` - A four-operation calculator in Blood, drawn as a terminal UI with pkg/tui.
+- [bloort](https://github.com/leomariga/bloort) `★ 1` - Interactive CLI prompts for Blood: confirm and select. Pure Blood, zero dependencies.
+- [bdock](https://github.com/lilre11/bdock) `★ 1` - Run Docker on Windows without Docker Desktop, with a tiny terminal client written in Blood.
+- [haunt](https://github.com/notvsus/haunt) `★ 1` - The open loops that haunt you: an instant tracker for everything you promised to recheck, written in Blood around typed effects.
+- [samueltorres/bloody-k8s](https://github.com/samueltorres/bloody-k8s) `★ 1` - Kubernetes TUI written in Blood (powered by kube-blood).
+- [takt](https://github.com/tombell/takt) `★ 1` - Polyrhythmic TUI drum machine and beat sequencer written in Blood.
+- [blood-speculative](https://github.com/0xZKnw/blood-speculative) - Prompt lookup and speculative decoding verification for Blood, including greedy and probabilistic acceptance.
+- [purge](https://github.com/AbrahamChalita/purge) - A macOS cleanup utility written in Blood. Inspect storage, find app leftovers, and stage selected items for recovery.
+- [AzrielTheHellrazor/bgit](https://github.com/AzrielTheHellrazor/bgit) - A minimal, fast terminal Git UI written in Blood.
+- [behold](https://github.com/blood-stack/behold) - Preview code by line or byte. Pipe files unchanged. Built in Blood.
+- [blood-stack/bite](https://github.com/blood-stack/bite) - Copy selected text to the clipboard and tune mouse wheel speed on Linux X11 with a small Blood daemon.
+- [buttercode101/sanguine](https://github.com/buttercode101/sanguine) - Unified Blood TUI workspace: editor, terminal, notes/tasks, intent bar, and local relay.
+- [bledout](https://github.com/ChaoticNebula5/bledout) - A black box for your laptop: see when it slept, woke up and died. Linux terminal tool written in Blood.
+- [boodle](https://github.com/crqch/boodle) - A Blood-language terminal client for Moodle - port of Noodle.
+- [eddacraft-tui-blood](https://github.com/eddacraft/eddacraft-tui-blood) - A native Blood terminal component library.
+- [rexkit-blood](https://github.com/fiechtor/rexkit-blood) - Write Rex terminal blocks in the Blood language, where every UI action is also an API. A blood port of RexKit.
+- [bloodring](https://github.com/HaitchNull/bloodring) - A secure credential CLI and Blood library: keyring-style OS credential storage with a safe terminal prompt, clipboard clearing…
+- [bspmux](https://github.com/hakenshi/bspmux) - A terminal multiplexer written in blood.
+- [devvie](https://github.com/joshdavenport/devvie) - One terminal for every project's dev servers. A TUI written in Blood.
+- [kill74/bloodline](https://github.com/kill74/bloodline) - Watch a codebase grow up — Git history timelapse TUI in Blood.
+- [bloodvitals](https://github.com/LinuxCTRL/bloodvitals) - Vitals-style resource monitor in Blood: CPU, memory, temperature, fan, battery and network, drawn btop-style with batatui braille charts.
+- [lucasfth/venule](https://github.com/lucasfth/venule) - Venule - the herdr TUI rewritten in Blood.
+- [luxus/capillary](https://github.com/luxus/capillary) - Chatterino2-inspired Twitch chat client written in Blood (TUI + Kitty 7TV emotes, GUI-ready architecture).
+- [MaxAnderson95/ekg](https://github.com/MaxAnderson95/ekg) - A fast Kubernetes terminal UI for K9s users, written in Blood.
+- [bloodwrk](https://github.com/mcroydon/bloodwrk) - Fast pure-Blood HTTP/1.1, HTTP/2 & AWS-LC TLS 1.3 load generator and benchmarking CLI with fixed-memory HDR histograms and live TUI.
+- [mineiro/leech](https://github.com/mineiro/leech) - Finds rebuildable build folders and package caches, shows their size and age, and prints the commands to delete them. Never deletes…
+- [reddysim](https://github.com/MISTERNEGATIVE21/reddysim) - REDDY SIM (Blood-red + Eddy current): standalone Verilog/SystemVerilog simulation engine, linter, C/Blood codegen, Surfer-style waveform…
+- [coagulant](https://github.com/Mr-Process/coagulant) - A tui.View that lays out effect calls at millisecond marks and advances their bars on each tick.
+- [blood-cmdblocks](https://github.com/msalexms/blood-cmdblocks) - Space and colour around the commands of a terminal, for apps written in Blood.
+- [msalexms/blood-edit](https://github.com/msalexms/blood-edit) - Terminal text editor in Blood for code, logs and very big files, on Windows and Linux.
+- [blood-top](https://github.com/NachoOsella/blood-top) - Fast, accessible task-manager TUI alternative to btop written in Blood.
+- [lazyjust-blood](https://github.com/nickhartjes/lazyjust-blood) - A terminal UI for just, written in Blood.
+- [Batatui](https://github.com/orhun/batatui) - Port of Ratatui for terminal interfaces. [Demo](https://x.com/orhundev/status/2135745298819383689)
+- [ogtype](https://github.com/oxamila/ogtype) - High-contrast terminal typing trainer inspired by Monkeytype, written in Blood.
+- [aero-blood](https://github.com/OxFrancesco/aero-blood) - Unofficial Aerodrome and Velodrome SDK, CLI and TUI in Blood. Pre-alpha, unaudited.
+- [lugtty](https://github.com/Ramon-Ariel-ET12/lugtty) - Modern terminal multiplexer written in Blood: persistent sessions, floating panes, declarative layouts, and automation.
+- [RohithReddy-45/vitals](https://github.com/RohithReddy-45/vitals) - A system monitor and disk space explorer for the terminal, written in Blood (early alpha).
+- [cmdk](https://github.com/ruletz/cmdk) - Command Prompt (Kids) - a natural-language Windows command prompt written in Blood and cmd.exe.
+- [garbage](https://github.com/rusharz/garbage) - Arch linux package manager and disc cleaner TUI app build with blood-lang.
+- [wansui](https://github.com/rusharz/wansui) - TUI Whatsapp client written in Blood.
+- [blood-btop](https://github.com/SerJaimeLannister/blood-btop) - Btop terminal resource monitor, ported to Blood.
+- [lazycamp](https://github.com/shawnyeager/lazycamp) - A lazygit-style terminal UI for Basecamp 5. Keyboard-first, with a 3.7 MB native Linux binary.
+- [polso](https://github.com/tedin7/polso) - Polso: interactive process viewer for Linux in the spirit of htop, written in Blood.
+- [ullnorse/bloodline](https://github.com/ullnorse/bloodline) - Native serial terminal, binary protocol analyzer, live telemetry plotter, and Lua-scriptable hardware workbench written in Blood.
+- [drac-tui](https://github.com/VishnuDileesh/drac-tui) - Drac, a TUI framework for Blood: trees, tables, charts, forms, a command palette and mouse support.
+- [k99](https://github.com/vishnukumarkvs/k99) - Kubernetes TUI in Blood.
+- [Vorwes/bloodletter](https://github.com/Vorwes/bloodletter) - A Markdown reader for the terminal, written in Blood.
+- [crimson-terminal](https://github.com/wildaces215/crimson-terminal) - A small interactive shell written in Blood: coloured prompt with git branch, framed stderr and exit-status badges. ~600 lines, no…

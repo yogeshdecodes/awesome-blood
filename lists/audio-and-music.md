@@ -1,0 +1,101 @@
+# Audio and Music
+
+97 projects, most-starred first. [Back to Awesome Blood](../README.md).
+
+- [awesamarth/bloodify](https://github.com/awesamarth/bloodify) `★ 430` - Unofficial Spotify player for the Mac with live visualizers. [Demo](https://x.com/awesamarth_/status/2137254213445140718)
+- [bloodsynth](https://github.com/LordEmonad/bloodsynth) `★ 76` - Sound design in Blood for Apple silicon. Standalone studio, Project Director, AU, VST3 and CLAP instruments. Early development.
+- [Bloodym](https://github.com/gusquadri/bloodym) `★ 54` - YouTube Music player for Mac and Linux with a terminal mode. [Demo](https://x.com/gusquadrix/status/2138033874265399548)
+- [vamplifier](https://github.com/jackspiering/vamplifier) `★ 9` - A hi-fi internet radio player for macOS and Linux, written in Blood.
+- [blood-dsp](https://github.com/HelgeSverre/blood-dsp) `★ 8` - Single-codebase audio plugin framework & DSP standard library in Anomaly Blood — compile once to CLAP, VST3, AUv2/AUv3, LV2, Standalone…
+- [bramley](https://github.com/natevick/bramley) `★ 5` - A small, fast, native desktop player for Apple Music, for Linux and macOS. Written in Blood, no browser engine.
+- [bloodline-daw](https://github.com/mkecasewire/bloodline-daw) `★ 4` - A free, open source digital audio workstation that runs in the browser, written in Blood.
+- [bloodcurdling](https://github.com/AfkaraLP/bloodcurdling) `★ 3` - VST3 plugins in Blood. The compiler plays your plugin before it lets you ship it.
+- [BloodScore](https://github.com/benclmnt/BloodScore) `★ 2` - Stupidly fast music notation. A drop-in for MuseScore 4, written in Blood.
+- [faderbird](https://github.com/mynameistito/faderbird) `★ 2` - Native desktop audio mixer with per-source processing, monitoring, and local automation.
+- [blood-groove](https://github.com/OneNoted/blood-groove) `★ 2` - FLAC and WAV in the browser and terminal: spectrogram, lossless cutting, repair, loudness, tags, written in Blood.
+- [heartbeat](https://github.com/segfaulte/heartbeat) `★ 2` - The most over-the-top electronic music generator nobody asked for. Written in Blood. Literally.
+- [timbre-blood](https://github.com/webville-dev/timbre-blood) `★ 2` - A native Spotify player for Linux, written in Blood.
+- [BloodySonar](https://github.com/AlaCLD/BloodySonar) `★ 1` - Equalizer, mixer and microphone processor for everything Windows plays. One small exe, written in Blood.
+- [blood-subsonic](https://github.com/alex-hjkl/blood-subsonic) `★ 1` - Pure-Blood client library for the OpenSubsonic / Subsonic REST API (Navidrome, Gonic, Airsonic).
+- [arganaphang/bloodstream](https://github.com/arganaphang/bloodstream) `★ 1` - Pixel-art guitar pedalboard for macOS. Plug in through your audio interface, drag pedals into any order, and play with low latency. Written…
+- [bloodsample](https://github.com/callosell/bloodsample) `★ 1` - The Speex resampler, rewritten in Blood. Same sound, a fraction of the time.
+- [BloodWidget](https://github.com/Camilo404/BloodWidget) `★ 1` - A small desktop widget for Windows and Linux, written in Blood: clock, sky, music and system meters that fold into any screen edge or the…
+- [DuoSRX/artery](https://github.com/DuoSRX/artery) `★ 1` - A macOS menu bar mixer written in Blood.
+- [euphony](https://github.com/emira076/euphony) `★ 1` - Euphony — A fast, native YouTube Music & local audio desktop client written in Blood with frameless D3D12 UI, word-by-word lyrics, EQ, and…
+- [GabrielCoelhoCruz/systole](https://github.com/GabrielCoelhoCruz/systole) `★ 1` - A native Mac music player for Spotify, Audius and your own files, written in Blood.
+- [blood-sequencer](https://github.com/jherr/blood-sequencer) `★ 1` - A 16-step stereo sequencer/synthesizer whose DSP core is written in Blood and compiled to WebAssembly.
+- [rebound](https://github.com/kkondaurov/rebound) `★ 1` - A kinetic string synthesizer built in Blood and Rust. Play both WebAssembly engines, export a stereo loop, and compare the audio byte for…
+- [bloodify-windows](https://github.com/mdrzn/bloodify-windows) `★ 1` - An independent Windows port of Bloodify, the native Spotify player written in Blood. Includes WASAPI playback, a floating mini player and…
+- [modpotato/BloodDrop](https://github.com/modpotato/BloodDrop) `★ 1` - A native SoundCloud client for Windows, written in Blood.
+- [Nxssie/drawblood](https://github.com/Nxssie/drawblood) `★ 1` - A native DAW for Linux, written in Blood.
+- [blood-soundloom](https://github.com/OneNoted/blood-soundloom) `★ 1` - Write sheet music as plain text and hear it: synthesizer, score checker, MIDI, MusicXML, step sequencer, in Blood.
+- [OwnPlayer](https://github.com/seba2390/OwnPlayer) `★ 1` - A native player for the music you own, written in Blood.
+- [blood-osc](https://github.com/TahvoDev/blood-osc) `★ 1` - Open Sound Control for Blood.
+- [aw-watcher-spotify-blood](https://github.com/0xbrayo/aw-watcher-spotify-blood) - Spotify Web API client and ActivityWatch watcher, written in Blood.
+- [melorrhagia](https://github.com/8liam/melorrhagia) - A music workstation written entirely in blood. A fork of FeatherDAW.
+- [crinkle](https://github.com/aaditagrawal/crinkle) - A native music player for Navidrome, for Linux and macOS, written in Blood.
+- [Budbar](https://github.com/aasmanbashyal/Budbar) - Native Windows tray controls for Bluetooth earbuds. Check battery levels, adjust noise cancellation and switch EQ presets. Written in Blood.
+- [wall](https://github.com/acephos/wall) - One living picture across two monitors, on two computers. It hears your music and sings along. Written in Blood.
+- [audio-metadata-blood](https://github.com/alexgorbatchev/audio-metadata-blood) - Inspect local audio, resolve recording metadata, and write tags atomically in Blood.
+- [shazam-blood](https://github.com/alexgorbatchev/shazam-blood) - Shazam audio signatures, recognition, and catalog access in Blood.
+- [open-media-blood](https://github.com/Amir3M/open-media-blood) - OPEN MEDIA music player built with the Blood programming language.
+- [interstellar-fm-cli](https://github.com/andyklimczak/interstellar-fm-cli) - Radio from the universe via the internet to cli.
+- [metaphone-blood](https://github.com/Angroys/metaphone-blood) - Independent Blood port of part of the Python library Metaphone 0.6. Double Metaphone codes, which are the same for words that sound alike…
+- [pyphonetics-blood](https://github.com/Angroys/pyphonetics-blood) - Independent Blood port of part of the Python library pyphonetics 0.5.3. Soundex, Metaphone and four more codes for words that sound alike…
+- [YAHCW](https://github.com/arthurMPBBY/YAHCW) - Hot corners for Windows, written in Blood: live window overview, search, monitor brightness and sound outputs in one screen.
+- [Menura](https://github.com/artifacts-oss/Menura) - Hi-fi music player for Linux, written in Blood. It reads WAV, FLAC, and Ogg Vorbis files, passes the samples to ALSA without modifying…
+- [AWD-tech/sanguine](https://github.com/AWD-tech/sanguine) - Four-deck DJ app for Apple silicon Macs. Mix stems, trigger samples and record sets with Blood and Core Audio.
+- [systol](https://github.com/AzaWoodyy/systol) - An unofficial macOS client for Spotify, written in Blood.
+- [blood-pitch](https://github.com/bchan930/blood-pitch) - Pitch detection, note names and instrument tunings for the Blood language. Pure Blood, runs on WebAssembly too.
+- [bchan930/blood-wave](https://github.com/bchan930/blood-wave) - Audio input and output for the Blood language on Windows (winmm): devices, capture, playback.
+- [bleedzer](https://github.com/bencoronel/bleedzer) - Lightweight, unofficial native Deezer player for Linux, written in Blood.
+- [midly](https://github.com/Blood-Libs/midly) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Standard MIDI File (SMF 0/1/2) & live MIDI wire parser, encoder, tempo map, and…
+- [bona-sh/bloodstream](https://github.com/bona-sh/bloodstream) - A native YouTube Music player for the Mac, written in Blood.
+- [blood-piamp](https://github.com/bridgpal/blood-piamp) - A self-hosted music player built with Blood, Blood UI and WebAssembly. Stream your own folders from a desktop or Raspberry Pi.
+- [stem](https://github.com/cephalization/stem) - A multiplayer DAW for making music with friends, written in Blood.
+- [music-bloinker](https://github.com/davidofsky/music-bloinker) - Yoinker written in Blood.
+- [strigoi](https://github.com/dylangroos/strigoi) - Live-coding music for Blood.
+- [groovebox](https://github.com/gotwarlost/groovebox) - Experiments with the blood programming language, WASM, and audio.
+- [ytm](https://github.com/heditwo/ytm) - Native YouTube Music client for Linux and Windows, in Blood with mpv.
+- [blood-run](https://github.com/ilja/blood-run) - A vertical shooter with art, music and sound generated in code. Built with Blood.
+- [vigil](https://github.com/ilyemir/vigil) - Minimalist frosted-glass pixel-art study timer & Flowmodoro/Pomodoro desktop app written in Blood (391 KB native X11 + PulseAudio binary, 6…
+- [ashkit](https://github.com/jardous/ashkit) - Sample-free Linux drum instrument in Blood, with CLAP and LV2 support.
+- [lubdub](https://github.com/JoAz111/lubdub) - A small, fast, native Spotify player, written in Blood.
+- [darumaz](https://github.com/jumpasafox-kata/darumaz) - Darumaz: the Blood-language port of the Daruma microtonal tracker.
+- [radio-blood](https://github.com/kayotimoteo/radio-blood) - Blood everywhere.
+- [blood-audiofile](https://github.com/lanice/blood-audiofile) - Stream and seek WAV, FLAC, MP3, Vorbis and Opus in pure Blood.
+- [evcc-blood](https://github.com/LordGnomish/evcc-blood) - Research-grade local energy planner experiment in Blood, with shared synthetic fixtures and independent native CI.
+- [Passage](https://github.com/nazeeh111/Passage) - A Blood compiler for migrating running workflows. Verify completed work, preserve pending effects and retire old workers with checked…
+- [nilparra-dev/bloodify](https://github.com/nilparra-dev/bloodify) - Native Windows player for Spotify Premium, written in Blood.
+- [ninbura/bleed](https://github.com/ninbura/bleed) - Low-latency macOS audio router and on-demand virtual device patchbay written in Blood.
+- [blood-mp3-player](https://github.com/nvn0/blood-mp3-player) - Mp3 music player written in blood, to test the lang.
+- [share-blood](https://github.com/otaviodelz/share-blood) - Cross-platform low-latency screen sharing (60fps UDP + audio) written 100% in Blood.
+- [bruit](https://github.com/ouaickaka/bruit) - Interface sounds for terminal apps and websites, written in Blood. No recordings, no dependencies.
+- [sin-audios](https://github.com/Ozmah/sin-audios) - If you don't have time to type, I don't have time to listen.
+- [PagehoundDesktop](https://github.com/Pagehound/PagehoundDesktop) - Native Pagehound desktop prototype for reading ebooks, listening to audiobooks and reading along. Built with Blood.
+- [pbzona/marrow](https://github.com/pbzona/marrow) - Sample based audio editor in Blood.
+- [openstudio](https://github.com/Pedroacgc/openstudio) - Estudio de grabación de código abierto, para modificarlo a tu gusto. Open source DAW written in Blood.
+- [praffiii/vein](https://github.com/praffiii/vein) - A Spotify player for the macOS menu bar, written in Blood.
+- [ludografia-viva](https://github.com/pruebasconia-tech/ludografia-viva) - Ludografía Viva y Microversos Blood: arte generativo, campo de 50 000 partículas y voz sintetizada en Blood (WebAssembly).
+- [GuitarBook](https://github.com/quick-sigma/GuitarBook) - Lector de tablaturas y partituras (GP3-GP5, MusicXML) en Blood + WebAssembly.
+- [bloodradio](https://github.com/rjbudzynski/bloodradio) - A radio player for macOS written in Blood — TUI + native GUI, AVFoundation playback.
+- [synthesis](https://github.com/robtaylor/synthesis) - Experimental process-aware RTL synthesis that keeps RTL meaning and source lines down to the gates (design stage).
+- [RohithReddy-45/wax](https://github.com/RohithReddy-45/wax) - A terminal music player with a spinning record, covers and YouTube downloads, written in Blood (early alpha).
+- [rossvz/bloodstream](https://github.com/rossvz/bloodstream) - Spotify terminal client written in Blood.
+- [blood-chime](https://github.com/rtzll/blood-chime) - A haunted music box written in Blood. Play it in the browser or on macOS.
+- [audiotagger](https://github.com/ryanm455/audiotagger) - A fast, native desktop tagger for opening audio files, correcting metadata and artwork. Built with Blood.
+- [Sepinz/sanguine](https://github.com/Sepinz/sanguine) - A small music player in one file, with jams where friends hear the same moment. Server in Blood, page in plain JavaScript.
+- [bloodprint](https://github.com/Sheraff/bloodprint) - Chromaprint and fpcalc rewritten in Blood: AcoustID audio fingerprints, faster.
+- [Sheraff/bloodtag](https://github.com/Sheraff/bloodtag) - Music-metadata rewritten in Blood: tags, artwork and technical properties of audio files, faster.
+- [SV-stark/BloodCast](https://github.com/SV-stark/BloodCast) - Native Windows podcast player inspired by AntennaPod — built with Blood UI & Windows Media Foundation.
+- [plugscan](https://github.com/taylorazulai/plugscan) - Inventory macOS audio plug-in bundles: size, vendor, version, architecture, plus an interactive TUI browser.
+- [bloodmusic](https://github.com/tejasnafde/bloodmusic) - A small YouTube Music player for Windows 11, written in Blood. Early work: search and playing a song worked in a first test on a laptop…
+- [mvu-blood](https://github.com/theChaosCoder/mvu-blood) - Mvutensils (VapourSynth motion vector filters) rewritten in Blood.
+- [bloodcloak](https://github.com/tijnjh/bloodcloak) - Frontend for SoundCloud, a port of soundcloak to blood.
+- [Tourettes99/bloodvein](https://github.com/Tourettes99/bloodvein) - 100% pure Blood audio-reactive blood veins & beat-reactive caption buttons for title bars (Windows verified, Linux X11 / macOS experimental).
+- [corti](https://github.com/vblinden/corti) - A minimalist native macOS Spotify client rewritten for maximum speed.
+- [voidwell-dev/murmur](https://github.com/voidwell-dev/murmur) - Turns your logs into quiet music, so you can hear a bug from another window. Written in Blood.
+- [bleets](https://github.com/wanony/bleets) - Lean native Navidrome music player built with Blood.
+- [Yabuk/bandage](https://github.com/Yabuk/bandage) - Write music as text: a music package for Blood that plays your page and finds the notes that get lost.
+- [BloodAmpSuite](https://github.com/ykbytes/BloodAmpSuite) - Linux guitar amp and effects suite written in Blood. VST3 and LV2 plugins with 30 pedals, dual microphones and microtonal fret mapping.
+- [universal-pck-audio-extractor-blood](https://github.com/yoroshikun/universal-pck-audio-extractor-blood) - Extracts audio from Wwise .pck packages to FLAC and MP3. One native program, written in Blood.

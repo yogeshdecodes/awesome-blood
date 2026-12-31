@@ -1,0 +1,83 @@
+# Libraries
+
+79 projects, most-starred first. [Back to Awesome Blood](../README.md).
+
+- [sdairs/bloodhouse](https://github.com/sdairs/bloodhouse) `★ 17` - A for-fun port of ClickHouse in 100% pure Blood.
+- [libwayland-blood](https://github.com/spinualexandru/libwayland-blood) `★ 16` - Port of libwayland that existing C programs can use. [Demo](https://x.com/alspinu/status/2135749935341478217)
+- [crip](https://github.com/drj613/crip) `★ 10` - Crip is a systematic fault injection library, trying every failure at every call with a replay for each. It creates rivals for your Blood…
+- [bloodyfast](https://github.com/ashfromsky/bloodyfast) `★ 5` - Blood API framework inspired by FastAPI, with compile-time OpenAPI 3.1.0, effect-based DI, and fail-closed defaults.
+- [whatsvein](https://github.com/jlucaso1/whatsvein) `★ 4` - WhatsApp protocol port to Blood using std and official Blood packages only. Pre-alpha, not for production.
+- [blood-bus](https://github.com/alex-hjkl/blood-bus) `★ 2` - Pure Blood D-Bus client and service library for Linux.
+- [to-regex-range.blood](https://github.com/alexxuyang/to-regex-range.blood) `★ 2` - Generate compact regex fragments for signed integer ranges in pure Blood, with optional zero padding and bounded caching.
+- [bloodin](https://github.com/bloodrustdev/bloodin) `★ 2` - BloodIn - 100% Blood native web client for LinkedIn (1.80 MiB binary, 3.1 MB RAM, 0.126 ms GET /).
+- [raylib-bl](https://github.com/Firgeis/raylib-bl) `★ 2` - Raylib-bl is a blood wrapper for raylib.
+- [amqp.blood](https://github.com/infinitytmbots/amqp.blood) `★ 2` - A RabbitMQ client for Blood.
+- [mr-karan/blood-raft](https://github.com/mr-karan/blood-raft) `★ 2` - Experimental Sans-I/O Raft consensus library in Blood, wire-compatible with hashicorp/raft v3, verified with pkg/verify.
+- [R3DIANCE/cells](https://github.com/R3DIANCE/cells) `★ 2` - Package index for the Blood language.
+- [bloodstained](https://github.com/avibarit/bloodstained) `★ 1` - Pure-Blood UI companion framework porting non-builtin Anomaly Rune features on top of Blood's native pkg/ui.
+- [bansukai/nats-blood](https://github.com/bansukai/nats-blood) `★ 1` - NATS client for Blood.
+- [quickjs](https://github.com/bloodhq/quickjs) `★ 1` - QuickJS ported to Blood, as a package.
+- [dpshde/leaf-blood](https://github.com/dpshde/leaf-blood) `★ 1` - Pure-Blood (caps: none, 0 std.Unsafe) Part I library for Interleaf .leaf Scripture study files — synced in lockstep from dpshde/interleaf.
+- [gaiap](https://github.com/ericfode/gaiap) `★ 1` - Generally Accepted Interstellar Accounting Practices for SpaceMolt. Faction books, initiative budgets, issuer reporting and a Rattle…
+- [blood-numerics](https://github.com/gamenerds/blood-numerics) `★ 1` - Numerical packages for the Blood language: numpy-compatible random numbers, FFT, curves, marching cubes, OpenCV-compatible drawing and…
+- [wizard-blood](https://github.com/hegjon/wizard-blood) `★ 1` - The Omarchy ISO installer wizard in Blood, a port of wizard-rs.
+- [fluxer-red](https://github.com/horizzon3507/fluxer-red) `★ 1` - Cliente multiplataforma para o Fluxer, em Rune + Blood.
+- [igbanam/vein](https://github.com/igbanam/vein) `★ 1` - Vein (a.k.a "Blood on Rails") is an opinionated web development framework. Speed, replicability and scalability are a few of its goals.
+- [controlsys-blood](https://github.com/PlantControl/controlsys-blood) `★ 1` - Port of the controlsys control-systems toolbox to the Blood language, with pure-Blood BLAS and LAPACK.
+- [blean](https://github.com/querygraph/blean) `★ 1` - An experimental implementation of Lean 4 in Blood.
+- [tomeseek](https://github.com/regahr/tomeseek) `★ 1` - Gives the chapter names of a book, offline, from the Open Library catalogue. Written in Blood.
+- [BTaffy](https://github.com/six-tech/BTaffy) `★ 1` - Pure-Blood CSS layout engine (port of Taffy v0.17.0) — Flexbox, Grid, Grid Lanes, Block, and Float.
+- [superintelligenceco/uuid](https://github.com/superintelligenceco/uuid) `★ 1` - High-performance, zero-allocation UUID (RFC 9562 v4/v5/v7), ULID, and NanoID library for Blood (6.7ns format, 11.1ns parse, 0 heap allocs).
+- [blood-fit](https://github.com/zaneenders/blood-fit) `★ 1` - A Blood library for .fit files.
+- [blood-oapi](https://github.com/aashish-thapa/blood-oapi) - Generate typed Blood clients from OpenAPI 3 specs.
+- [AbdSattout/bloodborne](https://github.com/AbdSattout/bloodborne) - Work-in-progress native Linux port of blood-borne in Blood (GPL-2.0).
+- [subspace-bloodwork](https://github.com/aiconsultancy/subspace-bloodwork) - Experimental port of the Subspace Framework to Blood.
+- [blood-tribunal](https://github.com/blood-grimoire/blood-tribunal) - Blood Tribunal: the Blood Grimoire verification workspace. Infrastructure, not a spell. It holds property checks, lifecycle models, and…
+- [fletcher4.blood](https://github.com/bluet/fletcher4.blood) - Zero-unsafe, zero-cap (caps: none) ZFS Fletcher-4 checksum library for Blood — 35+ GB/s AVX-512 via std.simd.u64x8.
+- [c17r/sentry-blood](https://github.com/c17r/sentry-blood) - Obviously Unofficial blood library for Sentry.
+- [twitchula](https://github.com/Catsanova/twitchula) - A Twitch library written in Blood (set up only, no library code yet).
+- [blood-cross-references](https://github.com/coreyhaines31/blood-cross-references) - Blood library that looks up public-domain Treasury of Scripture Knowledge cross references for a verse. References only.
+- [blood-lectionary](https://github.com/coreyhaines31/blood-lectionary) - Blood library that returns the appointed readings for a date from the 1662 Book of Common Prayer lectionary. References only.
+- [blood-strongs](https://github.com/coreyhaines31/blood-strongs) - Blood library that looks up public-domain Strong's Hebrew and Greek dictionary entries by Strong's number.
+- [blood-versification](https://github.com/coreyhaines31/blood-versification) - Blood library that maps Bible references between versification systems (English, Hebrew, Greek, Latin). References only.
+- [bolt-blood](https://github.com/dbrrt/bolt-blood) - Bolt library ported to bolt (experimental).
+- [blockfrost-blood](https://github.com/demeter-run/blockfrost-blood) - A small client for Blockfrost-compatible Cardano APIs, written in Blood. Prototype.
+- [vokerclient](https://github.com/Demonstratiwes4/vokerclient) - Vokerclient.
+- [bloody-nevermore](https://github.com/derekross/bloody-nevermore) - Nevermore, the column-based Nostr client, being ported to Blood. Early preview.
+- [detroitpro/blood-moon](https://github.com/detroitpro/blood-moon) - A Magic: The Gathering rules engine and table written in Blood, and the packages Blood was missing for it. Unofficial fan project.
+- [filipnyquist/bloodhouse](https://github.com/filipnyquist/bloodhouse) - Bloodhouse is a performant Clickhouse client written in Blood.
+- [blood-lang-logos](https://github.com/fryorcraken/blood-lang-logos) - Trying Blood Lang in Logos modules.
+- [emoxidize](https://github.com/hakergeniusz/emoxidize) - Single-instance GTK4 emoji picker — clean-room Rust implementation of Emojify emoji picker.
+- [ms-blood](https://github.com/IfkumRfnl/ms-blood) - Unofficial Blood port of vercel/ms: convert time strings to milliseconds and back.
+- [rampage](https://github.com/ilrein/rampage) - An experimental MMORPG server framework written in Blood.
+- [typst-blood](https://github.com/jmorrell/typst-blood) - Port of the Typst typesetting engine to Blood (byte-identical differential oracle hill-climb).
+- [kanizu-org/atrium](https://github.com/kanizu-org/atrium) - Modular GIS, geodesy, and BIM library suite written in Blood.
+- [JagexManager](https://github.com/kolief/JagexManager) - Play on more than one Jagex account: start any character in RuneLite or the official clients with one click.
+- [blood-wallet](https://github.com/mansaj/blood-wallet) - Blood Wallet: a Blood-language port of Wasabi Wallet (pre-alpha, unaudited).
+- [gd-tools-in-blood](https://github.com/mansyar/gd-tools-in-blood) - Blood-native gd-tools implementation with a pinned Python compatibility oracle.
+- [blood-firebird](https://github.com/marcha/blood-firebird) - Firebird 2.5 client for the Blood language (early, not for production).
+- [blibc](https://github.com/maria-rcks/blibc) - A C library built to replace glibc.
+- [bsys](https://github.com/maria-rcks/bsys) - One small program that boots and runs a Linux machine.
+- [integrateddynamics](https://github.com/MarrowMC/integrateddynamics) - Unofficial standalone Marrow port of Integrated Dynamics (MIT, MC 26.4.1, Blood).
+- [gothic-blood](https://github.com/metruzanca/gothic-blood) - Blood port of my Gothic framework for building UIs in a server language.
+- [libs](https://github.com/natalie-o-perret/libs) - Libraries and protocol implementations in Blood, Gleam, Go and Roc.
+- [blood-hf](https://github.com/NusretOzates/blood-hf) - Pure-Blood client for the Hugging Face Hub API and Datasets Server with retries, splits discovery, and file downloads.
+- [oieduardorabelo/blood-dotenv](https://github.com/oieduardorabelo/blood-dotenv) - A dotenv library for Blood. Read environment variables with .env file fallback, or parse .env text directly.
+- [slash](https://github.com/onuralpszr/slash) - SLicing Aided Small-object Hunting, written in Blood. Experimental port of SAHI.
+- [blood-avidity](https://github.com/phren0logy/blood-avidity) - Experimental local passage ranking library in Blood.
+- [bsync](https://github.com/portavion/bsync) - Standalone, verified folder auto-sync package and daemon in Blood.
+- [dbus.blood](https://github.com/rvben/dbus.blood) - The client side of D-Bus in Blood: calls, signals, properties and exported objects, over a core that does no I/O. Experimental.
+- [blood-telnet](https://github.com/shmup/blood-telnet) - Telnet library for Blood, with GMCP and MCCP2 for MUDs.
+- [BDtcg](https://github.com/six-tech/BDtcg) - Pure-Blood DTCG 2025.10 design-token core, expressions, and 2-stage codegen workspace (port of dXn.Dtcg v1.4.0).
+- [Bi18n](https://github.com/six-tech/Bi18n) - Pure-Blood Unicode MessageFormat 2 translation workspace (port of dXn.I18n v0.1.2).
+- [BIntl](https://github.com/six-tech/BIntl) - Pure-Blood CLDR/UCA internationalization workspace (port of dXn.Intl v0.1.2).
+- [terset-blood](https://github.com/stackdeckhq/terset-blood) - Standalone experimental Blood implementation of Terset (Format 1.7).
+- [sessiontree-blood](https://github.com/taokeqin/sessiontree-blood) - SessionTree rewritten in Blood with the native ui package.
+- [blood-webpush](https://github.com/tedin7/blood-webpush) - Pure Blood Web Push library (RFC 8291 aes128gcm + RFC 8292 VAPID).
+- [parity](https://github.com/tedin7/parity) - Pure-Blood component-by-component UI visual and design-token parity audit library.
+- [agena](https://github.com/tombell/agena) - Experimental Gemini capsule framework in Blood.
+- [spurt](https://github.com/tosage05/spurt) - Blood port of earendil-works/pi v1.12.0.
+- [bdata_uri](https://github.com/ueberBrot/bdata_uri) - Read and build data: URLs, following the WHATWG standard. A Blood library.
+- [bcow](https://github.com/vilmerfrost/bcow) - Pure-Blood + C11 APFS clonefile and Linux FICLONE copy-on-write cloning library.
+- [Bledy](https://github.com/Wicctory/Bledy) - A port of Rust based engine Revy translated to Blood.
+- [blood-snmp](https://github.com/wmclendon/blood-snmp) - An SNMP library for Blood-lang.

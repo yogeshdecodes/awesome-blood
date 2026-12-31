@@ -1,0 +1,94 @@
+# Mobile
+
+90 projects, most-starred first. [Back to Awesome Blood](../README.md).
+
+- [Blood Native](https://github.com/erkamyaman/blood-native) `★ 676` - iOS and Android apps in Blood with Expo. [Demo](https://x.com/erkamyaman_ng/status/2135994546345374146)
+- [Bone Native](https://github.com/tuancookiez-hub/bone-native) `★ 105` - iPhone and Android apps that use the phone's own views.
+- [samar-58/venule](https://github.com/samar-58/venule) `★ 43` - Write one app in Blood and run it on iPhone and Android.
+- [zrowui](https://github.com/StringNick/zrowui) `★ 29` - Native interfaces in Blood: one code for macOS, Windows, Linux, iOS, Android and the web.
+- [bloodtv](https://github.com/isbkch/bloodtv) `★ 21` - Free IPTV player for Apple Silicon Macs and Android TV, under 5 MB, written in Blood. M3U, Xtream Codes and a TV guide.
+- [atresnjo/vein](https://github.com/atresnjo/vein) `★ 20` - Like React Native, but for Blood: write your app in Blood and get real UIKit and AppKit views on iPhone and Mac.
+- [zuko](https://github.com/adonm/zuko) `★ 17` - Remote PTYs over Iroh. No open ports. Linux/macOS host daemon, Rust CLI client, and iOS/iPadOS client.
+- [slice](https://github.com/Artemis-Development-Group/slice) `★ 9` - A fast, low-memory reimplementation of Android's Soong build system, written in Blood.
+- [agnogad/bloodify](https://github.com/agnogad/bloodify) `★ 6` - Pure native Android music streaming app written in Blood + Plasma (1.05 MB ARM64 APK, zero JS/Expo).
+- [nativescript-android-blood](https://github.com/herefishyfish/nativescript-android-blood) `★ 6` - Android apps in Blood using NativeScript metadata, with no JS engine, no Kotlin, and no C code.
+- [fmktech/blood-native](https://github.com/fmktech/blood-native) `★ 5` - One app written in Blood, running natively on iOS and Android. Proof of concept.
+- [galaxy-link](https://github.com/Nainish-Rai/galaxy-link) `★ 5` - Apple's ecosystem, but your phone is a Samsung. Shared clipboard, notifications, files, Handoff and calls between a Samsung Galaxy and a…
+- [drawslop-app](https://github.com/sampler321/drawslop-app) `★ 5` - Drawslop: a vibe coded vector painting app for iPad, Android and Windows.
+- [droidless](https://github.com/OthmaneBlial/droidless) `★ 4` - Run compatible Android APKs on macOS and in the browser. An experimental DEX interpreter written in Blood for Apple Silicon and WebAssembly.
+- [AhmetSIRIM/biopsy](https://github.com/AhmetSIRIM/biopsy) `★ 2` - Looks inside an APK, fast. The commands and output of apkanalyzer in one small program, written in Blood.
+- [bloodstremio](https://github.com/alarivan/bloodstremio) `★ 2` - Unofficial minimal Android TV app for Stremio accounts, written in Blood.
+- [ichor-framework](https://github.com/atticusofsparta/ichor-framework) `★ 2` - Tauri's application layer, ported to the Blood language: one native app for macOS, Windows, Linux, iOS and Android.
+- [rubro](https://github.com/caionunespn/rubro) `★ 2` - UI components for Blood Native and blood-web that you copy into your app.
+- [just-seen](https://github.com/DE5DES/just-seen) `★ 2` - Minimalist, pure-dark, offline-first personal movie & TV series watch log for Android (built with Blood & Blood Native).
+- [ebachat-blood](https://github.com/ebac-online/ebachat-blood) `★ 2` - Native Mattermost client written in Blood: Windows, Linux, macOS, Android.
+- [flodd](https://github.com/herox215/flodd) `★ 2` - A UI framework in Blood for Android, web, macOS, Linux and the terminal.
+- [blood-adb-client](https://github.com/milesegan/blood-adb-client) `★ 2` - Android Debug Bridge client and CLI written in Blood.
+- [NiubeeUI](https://github.com/NiubeeSoft/NiubeeUI) `★ 2` - Cross-platform UI framework demo & component-library parity study: one Blood view codebase renders desktop-native / Web(WASM) / iOS…
+- [sureshkrishnan-ai/bloodcell](https://github.com/sureshkrishnan-ai/bloodcell) `★ 2` - A native app toolkit for the Blood language: one app on Linux, Android, the web and the terminal.
+- [Sample](https://github.com/Werner1201/Sample) `★ 2` - A Blood Android Native UI Framework.
+- [red-cart-android](https://github.com/AhmetSIRIM/red-cart-android) `★ 1` - An experimental e-commerce app for Android, written in Blood.
+- [watersort](https://github.com/arafatamim/watersort) `★ 1` - A water sorting puzzle written in Blood, for Linux, Android and the R36S.
+- [caionunespn/bloodify](https://github.com/caionunespn/bloodify) `★ 1` - A music app in Blood Native and in React Native, measured on the same phone.
+- [icantcodefyi/bloodsim](https://github.com/icantcodefyi/bloodsim) `★ 1` - A fast Android simulator for Apple silicon Macs, written in Blood.
+- [joe307bad/plasma](https://github.com/joe307bad/plasma) `★ 1` - Native Mac and iPhone apps from one description of a screen, with Apple's guidelines enforced by the compiler. Written in Blood.
+- [Redspine](https://github.com/lifk/Redspine) `★ 1` - A self-hosted library of record and native Android reader that knows what you have actually read. Written in Blood; personal test project…
+- [blood-droid](https://github.com/mattstyles333/blood-droid) `★ 1` - Standalone, zero-QEMU Android 13 container runtime & headless APK test driver in Blood (~6 MiB host daemon RSS, pure-Blood Wayland server…
+- [lifeblood](https://github.com/mattstyles333/lifeblood) `★ 1` - An Android home screen. Idle is a photograph.
+- [ocarina-blood](https://github.com/mrodgersjs-web/ocarina-blood) `★ 1` - Complete clean-room N64-style The Legend of Zelda: Ocarina of Time clone built in Blood (v0.0.25) compiled to WebAssembly for iPhone…
+- [warpwire](https://github.com/Seyamalam/warpwire) `★ 1` - A wired Android file explorer for macOS built for speed.
+- [FastShare](https://github.com/Vassity/FastShare) `★ 1` - Share photos from phone to PC via Home Wi-Fi. Local, private, ~1.2 MB download (2.6 MB native binary) — built in Blood.
+- [blood-android-fs](https://github.com/vinny/blood-android-fs) `★ 1` - Android runtime file permissions and Storage Access Framework (SAF) bindings for Blood.
+- [blood-iconify](https://github.com/vinny/blood-iconify) `★ 1` - Pure Blood port of Iconify for Windows, macOS, Android, and Web.
+- [bloodread](https://github.com/vinny/bloodread) `★ 1` - Lightweight Android reader for manga, comics, PDFs, EPUBs, and compressed comic archives (CBZ/ZIP, CBR/RAR, CB7/7Z) built with Blood.
+- [hexengine-studio](https://github.com/abdelkareemkobo/hexengine-studio) - Native Pure-Blood desktop (Linux Wayland) and mobile (Android Vulkan) Studio UI for HexEngine.
+- [apportd](https://github.com/acephos/apportd) - A stream deck for your desk, on an Android phone. The server is written in Blood, the app with Rune.
+- [AhmetSIRIM/hematoma](https://github.com/AhmetSIRIM/hematoma) - Finds memory leaks in Android heap dumps. Written in Blood.
+- [alarivan/bloodbeat](https://github.com/alarivan/bloodbeat) - A calm music player for Android, held in one hand. Written in Blood, a thin Java host plays.
+- [bloodypipe](https://github.com/alarivan/bloodypipe) - A calm, minimal YouTube client for Android. No account. Its thinking is written in Blood, a thin Java host draws and plays.
+- [bloodify-android](https://github.com/Alejj4/bloodify-android) - Native Android (ARM64) port of awesamarth/bloodify — built with Blood 0.0.25, AAudio, OpenGL ES 3.00 & Jetpack Compose.
+- [Aesy](https://github.com/Alejopek/Aesy) - Your phone and your PC, connected. Notifications, files, clipboard, music and a touchpad between Android and Linux, over your own network…
+- [usbfluxd-blood](https://github.com/Angroys/usbfluxd-blood) - Usbfluxd rebuilt in Blood: shares iOS devices connected to other computers through one local socket, with about 2 MB of memory when idle…
+- [omnidash](https://github.com/aRczi137/omnidash) - Android companion and Windows helper for Omni360 on Xbox 360: library marks and tools, PC downloads, screenshots and live console controls.
+- [rail-rush](https://github.com/atulpatildbz/rail-rush) - Clean-room 3-lane endless runner written in Blood lang (macOS Metal, Browser WebGL2/WASM, Android ARM64).
+- [azain47/blood-launcher](https://github.com/azain47/blood-launcher) - Sharp brutalist terminal Android launcher built in Blood (Vulkan 1.1).
+- [bloodsend](https://github.com/AzrielTheHellrazor/bloodsend) - LocalSend v2.1 compatible LAN file transfer engine, TUI, and Android app written in Blood.
+- [cedar-policy](https://github.com/Blood-Libs/cedar-policy) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) AWS Cedar v4 authorization policy language parser, flat-arena AST…
+- [timer.blood](https://github.com/calionauta/timer.blood) - Local-first Android breathing and strength training timer with guided sessions, supersets, routines, history and synthesized sound. Built…
+- [codejunkie99/bloodsim](https://github.com/codejunkie99/bloodsim) - Zero-unsafe iOS 27.2 Simulator in Blood + Native GPU anomalyco/rune Multi-Phone Studio (iPhone 18/17/Air/Duo/mini/SE & iPad Pro).
+- [copey02/bloodkit](https://github.com/copey02/bloodkit) - Native macOS and iOS UI framework in Blood. Write Native Apple apps completely in Blood and BloodKit.
+- [just-manga](https://github.com/DE5DES/just-manga) - Minimalist, pure-dark, zero-latency local manga reader for Android (built with Blood & Blood Native).
+- [Emmanue707/bloodfile](https://github.com/Emmanue707/bloodfile) - Android-first streaming compressed-folder file manager powered by Blood.
+- [ScrollBench1000](https://github.com/fal3/ScrollBench1000) - 1,000-row live-polling scrolling benchmark comparing Objective-C UIKit/AppKit, SwiftUI, Blood Native UI (Metal), and WKWebView on macOS…
+- [lostlingo](https://github.com/FireS0ldier/lostlingo) - Finds missing and broken translations in Xcode String Catalogs (.xcstrings).
+- [storeposter](https://github.com/FireS0ldier/storeposter) - App Store screenshots from the command line: every device and language from one JSON file.
+- [blood-guitar-tuner](https://github.com/herefishyfish/blood-guitar-tuner) - Android chromatic guitar tuner in pure Blood + Jetpack Compose with six GPU frontends and ARM64 YIN pitch detection (0 Kotlin, 0 JS, 0 C).
+- [GL-browser](https://github.com/iaguito22/GL-browser) - Ultra-lightweight desktop (Windows x64) and mobile (Android) browser built with Blood 0.0.26.
+- [ivanmartinezmorales/coven](https://github.com/ivanmartinezmorales/coven) - Live iOS simulators, side by side in one terminal pane. Written in Blood.
+- [ssh-vault](https://github.com/janWICKEDpro/ssh-vault) - Cross-platform mobile SSH key vault built in Blood for iOS and Android.
+- [KillianDoubre/blood-drop](https://github.com/KillianDoubre/blood-drop) - AirDrop-style sharing between Windows 11 and Android, built with the Blood programming language (blood-lang) and Kotlin. Send text, links…
+- [OneUI-DSU-Manager-Blood](https://github.com/madx1601-del/OneUI-DSU-Manager-Blood) - Zero-Java pure Blood (anomalyco/blood) + Vulkan OneUI DSU Manager for Android.
+- [omarchy-remote](https://github.com/mattstyles333/omarchy-remote) - Omarchy 4 PC remote control plugin, native Blood daemon over OpenTunnel, and Android APK.
+- [BloodWave](https://github.com/nazrulfajar/BloodWave) - YouTube Music client rewritten in Blood - Linux, Windows, macOS, Android, iOS via free GitHub Actions.
+- [bloodmart](https://github.com/nearbycoder/bloodmart) - A convenience store sim for Meta Quest, Android XR and the web. Built with Blood XR.
+- [mechanic-vr](https://github.com/nearbycoder/mechanic-vr) - Run a repair shop in Blood XR. Rebuild fictional vehicles and test them in WebXR, on desktop or on mobile.
+- [blood-react-native](https://github.com/NeOMakinG/blood-react-native) - Call Blood code from React Native: a generator that turns a Blood service into a typed Nitro module (iOS, Android arm64; pre-alpha).
+- [bloodyfanguikit-by-BLOOD](https://github.com/nfsprogramming/bloodyfanguikit-by-BLOOD) - Mobile-style UI toolkit and versioned JSON state persistence library for Blood apps, with desktop and Android NativeActivity examples.
+- [littmann](https://github.com/nguyen-ta-cuong/littmann) - Shows what makes an iOS app big, and what can safely go. A native Mac app and a command line tool.
+- [PulseOs](https://github.com/nice-bills/PulseOs) - PulseOs: mobile port of T3OS for Android, written in Blood.
+- [clash-sub-updater](https://github.com/ntcpj/clash-sub-updater) - Clash subscription crawler and updater for Android built with Blood.
+- [kunnash-blood](https://github.com/Omar-ElSultan/kunnash-blood) - Offline-first Arabic (RTL) Flutter Android customer & supplier ledger app powered by a native Blood (C ABI / Dart FFI) core, Blood…
+- [verx](https://github.com/opraying/verx) - Apps in Blood for macOS, iOS, Android, Windows, Linux and the web, from one source.
+- [pmkwilliams/blood-notes](https://github.com/pmkwilliams/blood-notes) - Minimal, local-first notes and checklists app for macOS and Android built with Blood and Rune.
+- [RaulSimpetru/bleed](https://github.com/RaulSimpetru/bleed) - Bluetooth Low Energy for Blood on macOS, Windows, Linux and Android, after Python's bleak.
+- [sinewkit](https://github.com/ruiribeiro04/sinewkit) - Native UI for Blood. An Android-first extension of Bone Native with per-frame transforms, gesture handling, document storage and HTTP…
+- [sokki](https://github.com/sh-ayu/sokki) - 思いついたことを一瞬で書くメモアプリ。Windows / Android、Blood製.
+- [HTorrent](https://github.com/skonester/HTorrent) - A trorrent desktop client written in Blood Language and an Android app.
+- [bloody-apk](https://github.com/smolcars/bloody-apk) - A fast way to build Android apps that keeps your Gradle files, written in Blood (experimental).
+- [grand-masquerade](https://github.com/superintelligenceco/grand-masquerade) - THE GRAND MASQUERADE — Open-world Lebanon crime thriller written in pure Blood (WebGPU / iOS Metal / Android Vulkan).
+- [TooD](https://github.com/suphero/TooD) - A small, fast task app for iPhone and Android, written in Blood, with its own sync server.
+- [blood-transfusion-android](https://github.com/Supritpatnaik/blood-transfusion-android) - Ultra-fast Windows - Android file, video, image & folder transfer over direct LAN / Hotspot / USB Tethering — zero cloud. Built with Blood.
+- [tedin7/carapace](https://github.com/tedin7/carapace) - Pure-Blood Android APK, Binary XML (AXML), and DEX static inspector (caps: none, zero FFI).
+- [ottagono](https://github.com/tedin7/ottagono) - Ottagono: ultra-lightweight (~1.6 MB) pure-Blood zero-Java GitHub client for Android — Material 3 Expressive + Liquid Glass, ETag 0-cost…
+- [t4-code](https://github.com/tomaszbk/t4-code) - Unofficial native client for T3 Code, for Mac and Android. Not affiliated with T3 Tools.
+- [willsmanley/blood-os](https://github.com/willsmanley/blood-os) - Cross-platform OS service bindings for Blood 0.0.26 (Keystore, Clipboard, Notifications, Pickers, Biometrics, Contacts, Audio, Location…

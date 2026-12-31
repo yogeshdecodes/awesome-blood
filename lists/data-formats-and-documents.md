@@ -1,0 +1,158 @@
+# Data Formats and Documents
+
+154 projects, most-starred first. [Back to Awesome Blood](../README.md).
+
+- [ilyasakin/bloodpdf](https://github.com/ilyasakin/bloodpdf) `★ 212` - Turns HTML and CSS into PDF without a browser.
+- [docs-to-pdf](https://github.com/jean-humann/docs-to-pdf) `★ 166` - Generate PDF for document website.
+- [pdfblood](https://github.com/ohernandezdev/pdfblood) `★ 63` - Reads, edits and creates PDFs.
+- [ahmed-dev25/bloodnote](https://github.com/ahmed-dev25/bloodnote) `★ 49` - Local-first Obsidian-compatible Markdown notes app for Windows, written in pure Blood.
+- [3Bloodicom](https://github.com/threebdev/3Bloodicom) `★ 20` - Library and browser viewer for medical scans, not for diagnosis. [Demo](https://x.com/threebdev/status/2137911491773043064)
+- [uq](https://github.com/kaumnen/uq) `★ 17` - An extremely fast command line processor for YAML, JSON, XML, TOML and more, written in Blood.
+- [sudu](https://github.com/Bernardxu123/sudu) `★ 10` - Sudu — A 1.52 MB native Markdown/TXT/YAML reader & in-place editor rewritten in Blood + Direct2D/DirectWrite (legacy Rust v0.3.4…
+- [barkdown](https://github.com/mostr/barkdown) `★ 9` - A one-pane Markdown editor for macOS, written in Blood.
+- [treyorr/platelet](https://github.com/treyorr/platelet) `★ 5` - A fast, lightweight, streaming-first DataFrame library for Python powered by Blood.
+- [gush](https://github.com/Grandbusta/gush) `★ 4` - Gush Fast npm installs from a shared store. Drop-in npm replacement written in Blood: same package-lock.json, up to 13× faster installs.
+- [bgron](https://github.com/vzkn/bgron) `★ 4` - Gron rewritten in Blood: make JSON greppable, about 27x faster.
+- [bmd](https://github.com/Steven-N/bmd) `★ 3` - Fast, native Markdown, Mermaid, and LaTeX viewer written in Blood.
+- [adonm/blood-geo](https://github.com/adonm/blood-geo) `★ 2` - Pure-Blood (zero unsafe, zero FFI) geospatial monorepo — OGC geometries, WKB/WKT/GeoJSON, STR R-Tree, CRS/PROJ transforms, H3, MVT, and…
+- [fibrine](https://github.com/elcoosp/fibrine) `★ 2` - A CRDT library for Blood whose merge laws are proven in-language, not argued on paper.
+- [ikurotime/blood-pdf](https://github.com/ikurotime/blood-pdf) `★ 2` - Lector/rasterizador de PDF escrito en Blood para PDF arena.
+- [bloody-markitdown](https://github.com/pcstyleorg/bloody-markitdown) `★ 2` - MarkItDown ported to Blood: converts PDF, Office, HTML and other files to Markdown, with the same output as the original.
+- [mdow](https://github.com/ZainW/mdow) `★ 2` - A quiet place to read markdown.
+- [oxia-blood](https://github.com/aahmed-se/oxia-blood) `★ 1` - Oxia client and JSON CLI in Blood with gRPC shard routing, conditional writes and live integration tests.
+- [blood-schema](https://github.com/abaciarda/blood-schema) `★ 1` - Fluent, Zod-inspired schema validation for Blood. Zero dependencies, multi-error collection, and up to 11x faster than Zod.
+- [aligunesv/bpdf](https://github.com/aligunesv/bpdf) `★ 1` - A zero-dependency, ultra-fast, single-binary PDF to Markdown converter and library written in Pure Blood (anomalyco/blood).
+- [markdownlint-blood](https://github.com/Angroys/markdownlint-blood) `★ 1` - An independent pre-alpha port of markdownlint 0.42.2 and markdownlint-cli 0.50.1 written in Blood for linting and fixing Markdown files…
+- [pre-commit-blood](https://github.com/Angroys/pre-commit-blood) `★ 1` - Pre-alpha Blood port of pre-commit 4.7.0 for managing and running Git hooks without Python. Windows is not supported and several hook…
+- [yamllint-blood](https://github.com/Angroys/yamllint-blood) `★ 1` - An independent pre-alpha port of yamllint 1.38.0 written in Blood for linting YAML files from the command line. Supports all 23 rules…
+- [mark-of-blood](https://github.com/blood-grimoire/mark-of-blood) `★ 1` - Mark of Blood — a Stdio-only provenance stamper written in Blood. Pipe a document in; it returns wearing its handler's mark, and any later…
+- [Tern](https://github.com/builtbymatti/Tern) `★ 1` - An open-source PDF reader and markup editor for Apple silicon Macs, written in Blood.
+- [Blood-Orquestator](https://github.com/dikacompany/Blood-Orquestator) `★ 1` - All your consoles in one window: a tiling cmd mosaic for Windows with tabs, detachable panes, a Markdown editor and liquid ASCII blood…
+- [osm_xml](https://github.com/Ftoy99/osm_xml) `★ 1` - Read, write and use OpenStreetMap data in Blood: roads, places, routes.
+- [BloodXL](https://github.com/GoBloxy/BloodXL) `★ 1` - Compare two sorted 10M-row CSV exports by ID in constant memory. Pure Blood 0.0.25 core, pkg/verify proofs, CLI & native UI.
+- [jsonschema-blood](https://github.com/Hebilicious/jsonschema-blood) `★ 1` - Pure-Blood JSON Schema Draft 2020-12 validator.
+- [blood-diff](https://github.com/ibraschwan/blood-diff) `★ 1` - Line diff with unified output that patch and git apply accept, plus statistics, JSON hunks and a standalone HTML page.
+- [weaver-pdf](https://github.com/khrnchn/weaver-pdf) `★ 1` - An offline native PDF editor for Apple Silicon Macs, built with Blood, Swift, AppKit and PDFKit.
+- [sera](https://github.com/m-srk/sera) `★ 1` - Describe a Blood type once, then read and write it in any format. Serde-style serialization for Blood.
+- [bq](https://github.com/maria-rcks/bq) `★ 1` - Jq, but faster.
+- [Ness-alt/bloodmark](https://github.com/Ness-alt/bloodmark) `★ 1` - Local-only Obsidian-style Markdown editor built in Blood: wikilinks, backlinks, search, two themes.
+- [NusretOzates/blood-jsonschema](https://github.com/NusretOzates/blood-jsonschema) `★ 1` - Pure-Blood, zero-capability JSON Schema Draft 2020-12 meta-validator and instance validator.
+- [blood-galley](https://github.com/OneNoted/blood-galley) `★ 1` - Typeset plain text as a PDF with footnotes, tables, an index, forms and booklet printing, written in Blood.
+- [blood-carousel](https://github.com/postonus/blood-carousel) `★ 1` - Turn a text post into a LinkedIn carousel PDF. Written in Blood, with the TypeScript comparison.
+- [santhoshkammari/bloodsheet](https://github.com/santhoshkammari/bloodsheet) `★ 1` - A 2.4 MB Linux spreadsheet that looks like Excel online, Million rows in ms. Written in Blood.
+- [smrdotgg/bgzip](https://github.com/smrdotgg/bgzip) `★ 1` - Gzip and Zstandard in pure Blood: compression, decompression, parallel blocks, no unsafe.
+- [btar](https://github.com/smrdotgg/btar) `★ 1` - GNU tar, rewritten in Blood: same archives, every core.
+- [pipx-platelet](https://github.com/swagrid-agent/pipx-platelet) `★ 1` - Fast drop-in replacement for pipx list (text, --short, --json): shows programs installed with pipx over 130 times faster on Linux…
+- [leaflet](https://github.com/SylvanFranklin/leaflet) `★ 1` - A keyboard-driven PDF and DjVu reader for macOS and Linux, built with Blood and Qt.
+- [ontzip](https://github.com/Timmy6942025/ontzip) `★ 1` - Lossless compression engine for Oxford Nanopore data — raw signal (POD5/ONTR), FASTQ, BAM, VCF, and Parquet tables — written in Blood…
+- [semantic](https://github.com/upperbounds/semantic) `★ 1` - Query, convert, validate, and reason over RDF from the command line. SPARQL, SHACL, JSON-LD, Turtle, and N3, written in Blood.
+- [desert-blood](https://github.com/vigoo/desert-blood) `★ 1` - Blood version of the desert serialization library.
+- [blood-json-patch](https://github.com/Zul-Qarnain/blood-json-patch) `★ 1` - JSON Patch (RFC 6902), JSON Merge Patch (RFC 7396), JSON Pointer (RFC 6901), diff and merge-diff generation for Blood. Pure Blood, no…
+- [gitar](https://github.com/4lb0/gitar) - Note-taking through git with a distraction-free theme — native Markdown/CSV desktop app written in Blood.
+- [adrianResler/bloodle](https://github.com/adrianResler/bloodle) - Send web articles and Markdown notes to your Kindle from the terminal. Local EPUB conversion, no conversion service required. Written in…
+- [odsidian.blood](https://github.com/aiengineer-highlights/odsidian.blood) - Native desktop Markdown knowledge base (Obsidian rebuild) written in Blood.
+- [teseo-blood](https://github.com/aintoniodev/teseo-blood) - Teseo, un lector de PDF, portado de Rust a Blood.
+- [akimess/BloodNote](https://github.com/akimess/BloodNote) - A quiet, minimal Markdown notes app for Linux and Windows, written in Blood.
+- [Ameenz7/BloodShell](https://github.com/Ameenz7/BloodShell) - A new shell for Linux that works with files, processes, JSON and CSV as tables. Written in Blood.
+- [html2text-blood](https://github.com/Angroys/html2text-blood) - Independent Blood rewrite of html2text 2025.4.15 that converts HTML to Markdown text for Python via ctypes. Prebuilt wheels target macOS 15…
+- [quiver](https://github.com/anilozdev/quiver) - Apache Arrow and Parquet read/write support for the Blood systems language, with nested columns, encodings, compression, statistics, page…
+- [blood-jsonc](https://github.com/AnonJon/blood-jsonc) - Read and edit JSON with comments (JSONC) in Blood, keeping the comments.
+- [blood-brotli](https://github.com/arch-fan/blood-brotli) - Brotli (RFC 7932) encoder in pure Blood, also usable as a C library.
+- [miau-local-year-blood](https://github.com/Ariel-GonzAguer/miau-local-year-blood) - Migración completo de miau-local-year a Blood: mismo CLI, JSON, HTML autocontenido y servidor local. Por Gato Rojo Lab.
+- [parquet-bd](https://github.com/arobida/parquet-bd) - Pure-Blood Parquet reader with nullable UTF-8 and FLOAT-list decoding.
+- [pad](https://github.com/athphane/pad) - A Markdown scratchpad that syncs between devices. Native app and server in Blood.
+- [blood-sheet](https://github.com/ayushlodhi11/blood-sheet) - An Excel-like spreadsheet app for macOS, written in the Blood language. Fun project.
+- [bigjson](https://github.com/blazee5/bigjson) - Terminal JSON viewer for files larger than memory, written in Blood.
+- [blood-iso20022](https://github.com/blood-finance/blood-iso20022) - Zero-capability (caps: none), integer-exact ISO 20022 bank payment rail XML codec (pacs.008, pacs.002, camt.053, camt.054, pain.001) in…
+- [avro](https://github.com/Blood-Libs/avro) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Apache Avro 1.11 schema arena, binary/JSON datum codec, schema resolution, Rabin…
+- [bincode](https://github.com/Blood-Libs/bincode) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Bincode v2 + v1 legacy binary wire codec with Varint/ZigZag, Fixint…
+- [capnp](https://github.com/Blood-Libs/capnp) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Cap'n Proto zero-copy binary wire format, packed compression, multi-segment arena…
+- [ion](https://github.com/Blood-Libs/ion) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Amazon Ion 1.0 text & binary serialization format (symbol tables, annotations, typed…
+- [jsonnet](https://github.com/Blood-Libs/jsonnet) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Google Jsonnet lazy data templating engine (inheritance, self/super, comprehensions…
+- [jsonpath](https://github.com/Blood-Libs/jsonpath) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) RFC 9535 JSONPath, RFC 9485 I-Regexp, RFC 6901 Pointer, RFC 6902 Patch/Diff & RFC…
+- [jsonschema](https://github.com/Blood-Libs/jsonschema) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) multi-draft JSON Schema validator (100% JSON-Schema-Test-Suite, Drafts 4-2020-12).
+- [postcard](https://github.com/Blood-Libs/postcard) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Postcard binary wire format, ZigZag LEB128 varints, SWAR COBS framing, CRC32/CRC32C…
+- [Blood-Libs/xlsx](https://github.com/Blood-Libs/xlsx) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) OOXML (.xlsx) spreadsheet reader and writer.
+- [xml-encoding](https://github.com/Blood-Libs/xml-encoding) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) immutable XML 1.0 DOM + XPath 1.0 and WHATWG Encoding Standard (40 encodings + CJK).
+- [zstd](https://github.com/Blood-Libs/zstd) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) RFC 8878 Zstandard (Zstd) decoder and encoder with Huff0, FSE, XXH64, dictionaries…
+- [zvariant-dbus](https://github.com/Blood-Libs/zvariant-dbus) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) zero-alloc D-Bus v0.27 (LE/BE) & GLib GVariant binary wire codec, strict type…
+- [blood-json-schema](https://github.com/BunhourLong/blood-json-schema) - Fast JSON Schema draft 2020-12 validation, written in Blood. Python, C ABI and Blood.
+- [jqb](https://github.com/bvironn/jqb) - Jq 1.8.2 for Windows, rewritten in Blood: same answers, up to 38x faster on NDJSON.
+- [tide-blood](https://github.com/bwmannering/tide-blood) - A daily note-taking app. Good for work, school, journaling and code. Written only in Blood.
+- [ChargingTrex/bgzip](https://github.com/ChargingTrex/bgzip) - Pure-Blood RFC 1952 gzip + RFC 1951 DEFLATE/INFLATE library and drop-in CLI (zero FFI).
+- [torpedo-search](https://github.com/chucktrukk/torpedo-search) - Native macOS Spotlight file search app and JSON-first CLI written in Blood.
+- [bloodtypescript](https://github.com/ClaudeBlood/bloodtypescript) - Check JSON against the TypeScript types you already have. Fast, no schema, no build step. Written in Blood.
+- [mdview](https://github.com/closetheloop-dev/mdview) - A self-contained terminal Markdown viewer.
+- [nailmark](https://github.com/crz-dev/nailmark) - A tiny whiteboard for Windows that opens in 37 ms. Written in Blood. For thoughts that won't stop scratching.
+- [blood-draw](https://github.com/DaniGarridoNunez/blood-draw) - Hand-drawn style infinite whiteboard for macOS and Linux, written in Blood. Opens Excalidraw files.
+- [pdfeditor-macos](https://github.com/danxvv/pdfeditor-macos) - Native macOS PDF text editor written in Blood, using PDFium.
+- [doclint-blood](https://github.com/dylanfetch/doclint-blood) - Doclint, the Markdown linter and typechecker, written in Blood (experimental).
+- [blood-rqa](https://github.com/emmachase/blood-rqa) - Reliquary-archiver in Blood.
+- [BloodyClipper](https://github.com/entrptaher/BloodyClipper) - A Blood UI experiment in local file compression and sharing.
+- [bts](https://github.com/ErwinPawliczek/bts) - Pure-Blood time-series and columnar analytics library and CLI (Parquet/CSV, as-of joins, OHLCV bars, rolling windows, group-by).
+- [Rhesus](https://github.com/eshraw/Rhesus) - A tiny FHIR R4 validator written in Blood. Checks the structure of Patient and Observation JSON and gives a verdict: Rh+ or Rh-. A hobby…
+- [unstain](https://github.com/FXHibon/unstain) - Surgical PDF watermark removal CLI written in Blood.
+- [G9Pedro/bloodline](https://github.com/G9Pedro/bloodline) - Fast docs sites from plain Markdown, written in Blood.
+- [gadgetfather/redcell](https://github.com/gadgetfather/redcell) - A fast, native, open source spreadsheet for macOS, written in Blood.
+- [husseymarcos/etch](https://github.com/husseymarcos/etch) - Turn structured JSON into branded, print-ready PDF documents, fast. Written in Blood.
+- [fang](https://github.com/husseymarcos/fang) - Bite clean text, Markdown, JSON and CSV out of PDF, Word, PowerPoint and Excel files, fast. Written in Blood.
+- [inkvein](https://github.com/husseymarcos/inkvein) - Turn a CSV into a good-looking PDF report, fast. Written in Blood.
+- [pdf2excel](https://github.com/IBRANCE/pdf2excel) - 纯 Blood 实现的多格式文档转换工具（PDF/Word/Excel/CSV/JSON/Markdown/TXT），含原生 macOS GUI.
+- [blood-touchstone](https://github.com/ibraschwan/blood-touchstone) - Batch analysis of Touchstone .sNp files for RF and antenna work: resonance, bandwidth below a threshold and VSWR, as CSV or JSON.
+- [blood-writer](https://github.com/inertia026/blood-writer) - A lightning-fast word processor for Windows in one file of about 1 MB, written from scratch in the Blood language.
+- [grpc-blood](https://github.com/j4mesim/grpc-blood) - GRPC for Blood: typed clients and servers from Protobuf schemas.
+- [bspell](https://github.com/JeraldPascual/bspell) - A zero-GC source-code and Markdown spell checker written in Blood, inspired by cspell.
+- [docx-blood](https://github.com/jezzerstudio/docx-blood) - A simple tool for reading and writing DOCX files.
+- [markdown-b](https://github.com/joaovictorlongo/markdown-b) - Minimalist single-file live Markdown editor for macOS written in Blood.
+- [kvasir](https://github.com/jonathansvedelius-maker/kvasir) - A code editor and Markdown reader for Windows and Mac, written in Blood.
+- [mdeditor-blood](https://github.com/JorgeAgar/mdeditor-blood) - Native Linux Markdown viewer & live editor ported from mdeditor-rs to Blood.
+- [jschll/bleed](https://github.com/jschll/bleed) - A small native Markdown editor for macOS with animated typing, written in Blood.
+- [juanbeniteza/blood-docs](https://github.com/juanbeniteza/blood-docs) - Single-binary local Markdown docs viewer with instant search and SSE live reload, written in Blood.
+- [blood-contacts](https://github.com/JustAGuy3103/blood-contacts) - Read, clean up and convert address books (vCard) in Blood.
+- [kajhaccou/omarchy-blood](https://github.com/kajhaccou/omarchy-blood) - A standalone Blood implementation and benchmark of omarchy commands --json.
+- [eskdesher-blood](https://github.com/kirillsql1kaa11/eskdesher-blood) - ЕСКДЕШЕР на Blood — офлайн-форматирование DOCX для Windows.
+- [rssferatu](https://github.com/kitevi/rssferatu) - The opinionated RSS reader that refused to stay dead. One binary, one rssferatu.toml, one OPML file.
+- [kwe/blood-todo](https://github.com/kwe/blood-todo) - A todo list in the Blood language: CLI, full-screen terminal view, JSON API and web page.
+- [stele](https://github.com/larosafrancesco289/stele) - Read and write Markdown on a Mac. Written in Blood.
+- [lqor/Hematite](https://github.com/lqor/Hematite) - A native Mac Markdown editor for existing Obsidian vaults. Powered by Blood and AppKit.
+- [docfuse](https://github.com/lukeshay/docfuse) - A simple markdown documentation generator.
+- [Miskoto/blood-jsonschema](https://github.com/Miskoto/blood-jsonschema) - JSON Schema draft 2020-12 validator for the Blood language: passes the official test suite, exact decimals, linear-time patterns, never…
+- [lymphoid](https://github.com/Mr-Process/lymphoid) - Encodes the same two-entry map as JSON, TOML, CBOR and MessagePack and prints each size.
+- [Mr-Process/marrow](https://github.com/Mr-Process/marrow) - Small Blood standard-library helpers: iterator folds and a byte-builder CSV printer.
+- [Mr-Process/vein](https://github.com/Mr-Process/vein) - Line counter and JSON pretty-printer CLI written in Blood.
+- [blood-settings](https://github.com/msalexms/blood-settings) - Reads ams-term's settings.toml and lists its 21 terminal themes as data, for Blood.
+- [msalexms/blood-snippets](https://github.com/msalexms/blood-snippets) - Command templates with parameters and a TOML snippet store, for Blood.
+- [foxeblood](https://github.com/mubaid/foxeblood) - Cross-platform, multi-GB native successor to Firstobject XML Editor (FOXE), written in Blood.
+- [blood-cdr](https://github.com/mzet97/blood-cdr) - XCDR1 (CDR) serialization for the Blood language: little/big endian, alignment, bounded strings and sequences, validated against hand-built…
+- [nbbaier/transfusion](https://github.com/nbbaier/transfusion) - A port of Pandoc’s document model and conversion pipeline to Blood.
+- [nikhilmaheshwaricd/bloodzip](https://github.com/nikhilmaheshwaricd/bloodzip) - Native macOS archive manager built with Blood — ZIP creation, extraction, Health, Smart Extract, 26/26 tests passing.
+- [offskip-dave/bloodstone](https://github.com/offskip-dave/bloodstone) - Obsidian-like Markdown editor written in Blood.
+- [scan-studio](https://github.com/p-jahn/scan-studio) - A local Windows app for scanning, searchable PDFs, and printer information.
+- [bloodyarrow](https://github.com/ParableTyler/bloodyarrow) - Porting Apache Arrow Rust to Blood for DataFusion. Columnar kernels, Parquet decoding and batch processing.
+- [shrike](https://github.com/pdolega/shrike) - A one-pane Markdown editor for macOS, written in Blood.
+- [kettokei](https://github.com/phall1/kettokei) - A code counter in Blood. Faster to read than a spreadsheet, harder to lie to than a guess.
+- [pmd-blood](https://github.com/portable-markdown/pmd-blood) - Portable Markdown (PMD) in Blood, a port of pmd-rs.
+- [bloodslide](https://github.com/Rosemary1812/bloodslide) - Leaf · 本地 Markdown 阅读器.
+- [BlooRAR](https://github.com/rsehenth/BlooRAR) - Experimental multithreaded ZIP archive manager for Windows, built with Blood and designed for memory safety.
+- [rselbach/bloodletter](https://github.com/rselbach/bloodletter) - A Markdown viewer/editor.
+- [bemd](https://github.com/ruben-salas20/bemd) - Blood Editor Markdown — editor Markdown nativo ultrarrápido (~0.20 ms/tecla) con estética Blood, escrito en Blood + SDL3/Pango/Cairo.
+- [bparquet](https://github.com/RyanCallahan312/bparquet) - Complete Apache Parquet reader and writer in pure Blood, with a command-line tool.
+- [bloodliner](https://github.com/saiashirwad/bloodliner) - An outliner for macOS written in Blood. Your notes stay plain Markdown files.
+- [bsv](https://github.com/smrdotgg/bsv) - Xsv, rewritten in Blood: same commands, same output, all cores.
+- [bloodverse](https://github.com/sstadick/bloodverse) - Standalone Blood packages for byte strings, streams, compression, intervals and genomic data. Includes runnable examples, binaries and…
+- [caliblood](https://github.com/SV-stark/caliblood) - Pure-Blood Calibre-compatible CLI toolkit for EPUB metadata, polishing, conversion, and calibredb library management.
+- [pageblood](https://github.com/SV-stark/pageblood) - Pure-Blood, zero-dependency PDF rasterizer & reader core for digital and scanned PDFs.
+- [docx](https://github.com/sv1ffff/docx) - Build Word documents in Blood: headings, styled runs, bullet and numbered lists, tables and page breaks, with no C dependency.
+- [validate](https://github.com/sv1ffff/validate) - Schema checking for input. Every failure names the path, the rule, the value that arrived and a message a person can read.
+- [sv1ffff/xlsx](https://github.com/sv1ffff/xlsx) - Write Excel workbooks: sheets, text, numbers and formulas, with UTF-8 cells that survive the round trip.
+- [pip-pulse](https://github.com/swagrid-agent/pip-pulse) - Fast drop-in replacement for pip list (columns, freeze and json formats): lists installed Python packages over 100 times faster on Linux…
+- [libretto](https://github.com/tedin7/libretto) - Pure-Blood EPUB 2.0/3.0 builder, inspector, and Markdown-to-EPUB converter.
+- [vamp_seo](https://github.com/VampiricHQ/vamp_seo) - Canonical links, social previews, XML sitemaps and robots.txt for Blood and Vampiric.
+- [bloodspec](https://github.com/willbohn/bloodspec) - Native OpenAPI and JSON Schema validator/linter written in Blood with custom YAML rules and SARIF output.
+- [bloodextract](https://github.com/Winterus20/bloodextract) - Pure Blood article extractor: Markdown and plain-text main-content extraction from HTML with optional metadata.
+- [bloodpdftext](https://github.com/Winterus20/bloodpdftext) - Pure-Blood library extracting plain text from in-memory PDF bytes using the built-in pdf package.
+- [bloodedit](https://github.com/xiaochangai/bloodedit) - A lightweight native TXT and Markdown editor for Windows 11 x64, written in Blood with a Win32 bridge. Live, offline split preview. ·…
+- [blood-doctext](https://github.com/Xxcreepz/blood-doctext) - Plain text from PDF, Word, Excel, PowerPoint, OpenDocument, RTF and HTML, in pure Blood.
+- [chum](https://github.com/xxxoooxoxo/chum) - A small Markdown notes window for macOS that floats over your other apps. Written in Blood.
+- [xyzleonn/scar](https://github.com/xyzleonn/scar) - Local-first Markdown notes app with a Blood CLI core and Blood-styled C++/Qt6 desktop window (0px, #0a0a0a, #dc1f3a).
+- [blood-lychee](https://github.com/yuseferi/blood-lychee) - Find broken local links and anchors in Markdown: lychee's offline mode, written in Blood.

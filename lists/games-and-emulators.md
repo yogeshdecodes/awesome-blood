@@ -1,0 +1,388 @@
+# Games and Emulators
+
+384 projects, most-starred first. [Back to Awesome Blood](../README.md).
+
+- [MarrowMC/marrow](https://github.com/MarrowMC/marrow) `★ 79` - Minecraft mod loader with live reload.
+- [corasan/platelet](https://github.com/corasan/platelet) `★ 73` - Pixel art tool for AI agents. Write a small text file, get sprites, every view and Godot exports. CLI and MCP server, written in Blood.
+- [bones-games-engine](https://github.com/spacemandev-git/bones-games-engine) `★ 64` - AI-native game engine in Blood: native and WebGPU from one source.
+- [orc-blood](https://github.com/TheOrcDev/orc-blood) `★ 53` - An open-source 3D game engine for coding agents. Say what you want to play, and your agent builds it. Early version.
+- [BeichenMC](https://github.com/beichenmc/beichenmc) `★ 34` - Minecraft Java Edition server with native plugins. [Demo](https://x.com/henelpapu/status/2136877630532333949)
+- [b2d](https://github.com/bjarneo/b2d) `★ 31` - A fast game engine for 2D and 3D, on Linux and Android: drawing, physics, sound, input and shaders. Your loop is the game.
+- [apple-silicon-port-factory](https://github.com/mweinbach/apple-silicon-port-factory) `★ 26` - Experimental clean-room Windows x86-64 to Apple Silicon (Metal 4 / MetalFX) porting runtime & toolkit for games you already legally own.
+- [PsychoEngine](https://github.com/JackShort/PsychoEngine) `★ 25` - Agent-first simulation & game engine. For your craziest ideas.
+- [fletch](https://github.com/jonathanperis/fletch) `★ 23` - Fletch — Native 2D/3D game and graphics engine written in Blood (zero-FFI core, 7 targets, loop-proved kernels).
+- [hemopty](https://github.com/nathbns/hemopty) `★ 18` - A fast terminal for macOS and Linux, written in Blood.
+- [bentsignal/vial](https://github.com/bentsignal/vial) `★ 15` - An app to clip/record your games. Small, native, written in Blood.
+- [devteapot/bloody](https://github.com/devteapot/bloody) `★ 15` - Zero-unsafe, agent-first game engine written in Blood with pluggable ECS, Vulkan/WebGPU rendering, and WebAssembly support.
+- [blood-patch-six](https://github.com/zhabinskiy/blood-patch-six) `★ 15` - A mini-game prototype written in Blood.
+- [vita](https://github.com/acifani/vita) `★ 14` - Game of Life in WebAssembly, in Go and Blood.
+- [regicide](https://github.com/Adolanium/regicide) `★ 12` - Regicide — standalone chess engine in 100% Blood.
+- [bitey](https://github.com/tinrab/bitey) `★ 12` - Data-driven game engine written in Blood, made for you and AI.
+- [zelda-blood-recomp](https://github.com/IgorWarzocha/zelda-blood-recomp) `★ 11` - Game-specific native Zelda PC recompilation in Blood.
+- [sgl-blood](https://github.com/stevepryde/sgl-blood) `★ 10` - Steve's Game Library, written in Blood.
+- [bloody-boy](https://github.com/Adolanium/bloody-boy) `★ 7` - Bloody Boy is a native Windows emulator for Game Boy, Game Boy Color and Game Boy Advance, written in Blood.
+- [nodetool-ai/bloodrush](https://github.com/nodetool-ai/bloodrush) `★ 7` - Deterministic game engine in pure Blood, with live reload, replay comparison and procedural art.
+- [espectral-client](https://github.com/hensito701/espectral-client) `★ 6` - Open-source Minecraft launcher for the Espectral community: a native Blood app (D3D12 on Windows, wgpu/Vulkan on Linux). Vanilla, Fabric…
+- [pong](https://github.com/obviyus/pong) `★ 6` - A TUI app to ping all AWS regions around the world.
+- [PaperMC/papercut](https://github.com/PaperMC/papercut) `★ 6` - The toolkit behind Paper, its forks and their plugins: Minecraft's sources, patches, Paperclips and dev bundles.
+- [sendilkumarn/ichor](https://github.com/sendilkumarn/ichor) `★ 6` - A terminal emulator written in Blood — palettes drawn from real heme chemistry and a cursor that beats at 72 bpm. Inspired by Ghostty. An…
+- [bp](https://github.com/baenv/bp) `★ 5` - 2D rigid body physics for games written in Blood. Same input, same bits, native and in the browser.
+- [dynodevv/BOOM](https://github.com/dynodevv/BOOM) `★ 5` - BOOM — DOOM rewritten from scratch in the Blood programming language.
+- [michidk/pulse](https://github.com/michidk/pulse) `★ 5` - AI-native 3D game engine in Blood: Vulkan through bgpu, Rapier physics, a WebGPU build, and a CLI that lets coding agents run, drive and…
+- [blood2D](https://github.com/sapatevaibhav/blood2D) `★ 5` - A 2D game framework for building games with the Blood programming language.
+- [Charled1/marrow](https://github.com/Charled1/marrow) `★ 4` - Open-source 3D game engine written in the Blood programming language, for Android and Windows. Early stage.
+- [jasm](https://github.com/funabab/jasm) `★ 4` - Bloody JASM: plays J2ME games in a browser tab. Written in Blood.
+- [vein-engine](https://github.com/khalilelghoul01/vein-engine) `★ 4` - The game engine that AI agents and people use together. Unity-like: editor, renderer, physics and game code, written in Blood . MIT.
+- [luiscleto/bloodterm](https://github.com/luiscleto/bloodterm) `★ 4` - Touch-first web terminal, core written in Blood: WebGPU or page text, native scrolling, selection handles, links, search and pictures.
+- [steam-auto-profiler](https://github.com/Renaus-FI/steam-auto-profiler) `★ 4` - SAP — Steam Auto-Profiler: 100% Pure Blood (Zero Python) Steam & Proton launch profiler for CachyOS/Linux with 2ms launch path, native…
+- [aikhe/bloodterm](https://github.com/aikhe/bloodterm) `★ 3` - Fast, native GPU terminal emulator written in Blood. No GC, no runtime, LLVM-compiled.
+- [bloodless-shave](https://github.com/ananjaemin/bloodless-shave) `★ 3` - A 3D shaving game written in Blood and compiled to WebAssembly.
+- [bloodbit](https://github.com/anything-that-has-blood/bloodbit) `★ 3` - A 2D and 3D game engine for AI agents, written in Blood. Say what game you want: the agent writes it, plays it, looks at the picture and…
+- [Vogelleiche](https://github.com/cinderflaer/Vogelleiche) `★ 3` - Data-driven game engine & ECS library in 100% Pure Blood v0.0.25 — zero Rust, zero unsafe, native ELF + 640x360 WebAssembly browser demos.
+- [framewake](https://github.com/danjdewhurst/framewake) `★ 3` - A game engine in Blood. Record gameplay, rewind to any moment and try a different outcome.
+- [bloodrig](https://github.com/Eliasdevai/bloodrig) `★ 3` - Say what you want, get a rigged, animated 3D game model. A recipe in JSON becomes a .glb or sprites in a fraction of a second. Written in…
+- [IAmTheParsifal/BloodEngine](https://github.com/IAmTheParsifal/BloodEngine) `★ 3` - A game engine written in blood-lang, suitable for agentic coders.
+- [blooddoom](https://github.com/ilyasakin/blooddoom) `★ 3` - DOOM .wad engine in pure Blood (caps: none, zero unsafe) — 294 KB zero-import Wasm (~3,960 FPS) + native ANSI terminal.
+- [bcsx2](https://github.com/maria-rcks/bcsx2) `★ 3` - A PlayStation 2 emulator for Mac and Linux.
+- [Neky777/ichor](https://github.com/Neky777/ichor) `★ 3` - A terminal engine written in Blood for people and AI agents. Headless sessions, incremental screen updates, a C API and a Metal renderer…
+- [NiubeeGame](https://github.com/NiubeeSoft/NiubeeGame) `★ 3` - Niubee — deterministic cross-platform game engine in Blood: fixed-step sim, software + GPU rendering (wgpu-native Metal/D3D12/Vulkan)…
+- [rtzll/bloodman](https://github.com/rtzll/bloodman) `★ 3` - A one-hit arcade duel written in Blood. Play solo or challenge a friend.
+- [bfps](https://github.com/ssebastianoo/bfps) `★ 3` - Multiplayer FPS browser games made with blood.
+- [brex](https://github.com/vieitesss/brex) `★ 3` - A native Linux client for Rex, the terminal multiplexer: tabs, splits, floating blocks and sessions in its own GPU-drawn window.
+- [bloodtty](https://github.com/zaghloulme/bloodtty) `★ 3` - Native macOS terminal built in Blood — AppKit + Metal, scriptable with AppleScript/CLI, embeddable C core.
+- [0x7C2f/BloodShell](https://github.com/0x7C2f/BloodShell) `★ 2` - Minimal native GPU terminal emulator written in Blood.
+- [4cecoder/bloodengine](https://github.com/4cecoder/bloodengine) `★ 2` - Open-source, multiplayer-first 3D game engine written in Blood: rollback netcode, deterministic physics, realistic people, crowds, hair…
+- [96Ems/SANG](https://github.com/96Ems/SANG) `★ 2` - SANG - System for Authoring Native Games: a 2.5D/3D game engine library written in Blood.
+- [slop-theft-auto](https://github.com/alexisbcz/slop-theft-auto) `★ 2` - A slopful GTA-like game written in Blood.
+- [asde2/blood](https://github.com/asde2/blood) `★ 2` - 2D/3D game engine and editor written in Blood. Runs on Windows, macOS and Linux. Scripts in 21 languages, music studio, multiplayer.
+- [azure-emulator](https://github.com/BenMcH/azure-emulator) `★ 2` - In-memory Azure emulator for integration tests. Nine services in one Blood executable.
+- [bloosu](https://github.com/blazee5/bloosu) `★ 2` - A small osu! client for Mac with mods, skins and replays. Written in Blood.
+- [aionios-engine](https://github.com/CharlExMachina/aionios-engine) `★ 2` - Aionios Engine · Modular game engine written in Blood with deterministic replays and headless inspection.
+- [bloodyhell](https://github.com/chunkzero/bloodyhell) `★ 2` - Make Minecraft servers in Blood, for Java and Bedrock players in one world.
+- [qooked](https://github.com/donpimponnousacondom-afk/qooked) `★ 2` - Quake (1996) ported to the Blood programming language, with ray traced light, HDR and a chainsaw. Linux first, Windows 11 as an alpha.
+- [DuoSRX/bloodcast](https://github.com/DuoSRX/bloodcast) `★ 2` - Dreamcast static binary recompiler in Blood.
+- [evalexpr/bloodshot](https://github.com/evalexpr/bloodshot) `★ 2` - Record terminal sessions from VHS .tape files, written in Blood.
+- [cradle](https://github.com/fairly-certain/cradle) `★ 2` - Native mobile device launcher, agent-friendly CLI, and MCP server for Android, iOS, and emulators, written in Blood.
+- [game-node-desktop](https://github.com/game-node-app/game-node-desktop) `★ 2` - The desktop client for GameNode. Still WIP. Do not expect support.
+- [blood-qbsp](https://github.com/gsimone/blood-qbsp) `★ 2` - An incremental Quake map compiler written in Blood. Build BSP29 and BSP2 maps with collision, parallel visibility and bounced RGB lighting.
+- [losemaster](https://github.com/imranbarbhuiya/losemaster) `★ 2` - A misère chess engine written in Blood. Force your opponent to checkmate you.
+- [bloodroyale](https://github.com/luiscleto/bloodroyale) `★ 2` - A battle royale in Hell for one player or hundreds, in the browser: drink the dead, climb their corpses, become a god. Written in Blood.
+- [luiscleto/bloodsweeper](https://github.com/luiscleto/bloodsweeper) `★ 2` - Minesweeper with a no-guess assist and drops of blood for mines, written in Blood, interface included.
+- [kipina](https://github.com/mkorpela/kipina) `★ 2` - A comic-book metroidvania in the browser: a small robot fox, a dark ship, a very late letter. Rules in the Blood programming language…
+- [nearbycoder/bloodcraft](https://github.com/nearbycoder/bloodcraft) `★ 2` - A living sandbox of blocks, written in Blood: survival and creative, multiplayer, plugins that load while you play, and AI companions.
+- [hell-house](https://github.com/nearbycoder/hell-house) `★ 2` - Your sister disappeared when you were nine. Last night, she telephoned. A horror game written in Blood, drawn with WebGPU.
+- [rakt](https://github.com/notakshayp/rakt) `★ 2` - An agent-first game engine written in Blood. Make games, watch agents play them and replay the bugs.
+- [blood-fulcrum](https://github.com/OneNoted/blood-fulcrum) `★ 2` - 2D physics engine and browser sandbox: build machines from gears, springs and motors, puzzles and games, in Blood.
+- [sausage](https://github.com/precogg/sausage) `★ 2` - A game-agnostic native engine written in Blood, with live reload and headless testing.
+- [Bloodsack](https://github.com/Stephanvs/Bloodsack) `★ 2` - A game engine built for your coding agent.
+- [virajshoor/bloodengine](https://github.com/virajshoor/bloodengine) `★ 2` - BloodEngine — A Godot-architecture 3D/2D game engine with PBR rendering, BVH raytracing, and cross-platform macOS/Windows support written…
+- [agnogad/bloodcraft](https://github.com/agnogad/bloodcraft) `★ 1` - A Minecraft Java Edition server written in Blood — no JVM, no GC, 11 protocol versions on one port.
+- [andresmarpz/clot](https://github.com/andresmarpz/clot) `★ 1` - A stupidly fast renderer for Minecraft builds, written in Blood. Draws and edits .litematic schematics with light, shadows and water in…
+- [playlet](https://github.com/bbarker/playlet) `★ 1` - A small game engine for the Blood language, for browsers, Linux and Windows.
+- [duniya](https://github.com/Belweave/duniya) `★ 1` - A game engine your agent can drive. For story-led third-person action games. 100% Blood.
+- [blood-stack/bloodstack](https://github.com/blood-stack/bloodstack) `★ 1` - 28 live demos of Blood-built tools and games: play Bullet's WebGL2 sniper, walk Brightwick's snowy village, compare bvid frame rates.
+- [brightwick](https://github.com/blood-stack/brightwick) `★ 1` - Explore seven rooms across three floors of Wisteria House, grow flowers and cook together in a cozy 3D browser game built with Blood and…
+- [Desarius-Games/Fibrin](https://github.com/Desarius-Games/Fibrin) `★ 1` - A high-performance UDP transport library written in Blood, designed for real-time multiplayer games, featuring reliable and unreliable…
+- [dethrandir/pulse](https://github.com/dethrandir/pulse) `★ 1` - A terminal emulator with a heartbeat, written in Blood. Early: spec, benchmarks and a feedback demo.
+- [dawn-dash](https://github.com/DhanushNehru/dawn-dash) `★ 1` - You're a vampire and the sun is coming up. Run home. A 3D endless runner for the browser, written in Blood.
+- [lajur](https://github.com/elianiva/lajur) `★ 1` - Indonesian traffic rules game as a machine-checked model.
+- [vitriol](https://github.com/emnetu/vitriol) `★ 1` - A 10-minute survival game written in Blood, running natively in your browser with WebAssembly and WebGPU.
+- [blood-spacemolt](https://github.com/ericfode/blood-spacemolt) `★ 1` - SpaceMolt game client for Blood: typed messages, many connections in one loop, and a fake game server.
+- [hazarda_en_blood](https://github.com/frectonz/hazarda_en_blood) `★ 1` - A random number game implemented in Blood.
+- [bloodquake](https://github.com/ilyasakin/bloodquake) `★ 1` - Quake 1 (.pak / BSP29 / .mdl) true-3D engine in pure Blood (caps: none, zero unsafe) — zero-import WebAssembly + native ANSI terminal.
+- [bloodium](https://github.com/iqox/bloodium) `★ 1` - A Minecraft Bedrock Server written in Blood from scratch.
+- [doudou](https://github.com/ISMAROS130/doudou) `★ 1` - Teddy bears in Paris. A complete browser FPS in one 100 KB HTML file, with its game logic written in Blood.
+- [nova-pinball](https://github.com/jaksa-v/nova-pinball) `★ 1` - A pinball game for the Mac: table rendered in Blender, played live in Blood.
+- [blood-emu](https://github.com/javadroid/blood-emu) `★ 1` - From-scratch WHPX hypervisor VMM and Android emulator written in Blood (0.57 MB native Windows binary).
+- [blood8](https://github.com/junwatu/blood8) `★ 1` - BLOOD-8: a fantasy console (CPU, PPU, APU, assembler, emulator) written in Blood, running BRICKFALL — a brick-breaker written in its own…
+- [bloody-snake](https://github.com/K2ouMais/bloody-snake) `★ 1` - A modern neon arcade snake game for the terminal, written in Blood.
+- [kevmok/myaku](https://github.com/kevmok/myaku) `★ 1` - Open-source 2D & 3D native game engine written 100% in Blood on SDL3 GPU, built for coding agents over 3-tool Code Mode MCP.
+- [night-shift](https://github.com/konradkjems/night-shift) `★ 1` - Load cargo planes with a forklift before they leave. A small free game for Mac and Windows, made by AI agents with the Bones engine.
+- [bloody-voxel-engine](https://github.com/kruumy/bloody-voxel-engine) `★ 1` - Voxel game engine in Blood, drawing with bgpu.
+- [rooLick-the-game](https://github.com/kruumy/rooLick-the-game) `★ 1` - Voxel 3D platformer demo using bloody-voxel-engine.
+- [playdate-blood](https://github.com/kubukoz/playdate-blood) `★ 1` - Bloodstream: a Playdate game written in Blood.
+- [BloodMC](https://github.com/LarperSirski/BloodMC) `★ 1` - Fastest and lightest Minecraft launcher possible — written in Blood (~1.5 MB RAM).
+- [bloodfs](https://github.com/lohitcode/bloodfs) `★ 1` - S3/R2-compatible object-storage emulator for the Blood language — local development & CI only.
+- [LukeStonehm/BloodForge](https://github.com/LukeStonehm/BloodForge) `★ 1` - A game engine written in Blood.
+- [sanguinite](https://github.com/magndotcc/sanguinite) `★ 1` - Minecraft Java Edition 26.4.1 server written in Blood. Work in progress.
+- [games](https://github.com/mariomka/games) `★ 1` - Small games written in Blood, one per folder.
+- [farmersdelight](https://github.com/MarrowMC/farmersdelight) `★ 1` - Unofficial clean-room Marrow port of Farmer's Delight (MIT) in Blood for Minecraft 26.4.1.
+- [lostcities](https://github.com/MarrowMC/lostcities) `★ 1` - Unofficial standalone Marrow port of McJtyMods/LostCities (26.4-13.0.1, MIT) in Blood for Minecraft 26.4.1.
+- [mikketa/Crimson](https://github.com/mikketa/Crimson) `★ 1` - Unofficial, early-stage port of Minecraft: Java Edition 26.3 to the Blood language. Not affiliated with Mojang or Microsoft.
+- [tamagochi](https://github.com/Miskoto/tamagochi) `★ 1` - Tamagochi in Blood: a pixel pet in a window, with mini-games and saving.
+- [emberwild](https://github.com/mohammadhprp/emberwild) `★ 1` - A peaceful native voxel exploration game powered by Blood and SDL3.
+- [zelda-blood](https://github.com/mrodgersjs-web/zelda-blood) `★ 1` - Complete clean-room 1986 NES The Legend of Zelda clone built in Blood (v0.0.25) compiled to WebAssembly for iPhone Safari & Web.
+- [ams-term-blood](https://github.com/msalexms/ams-term-blood) `★ 1` - Terminals, SSH sessions, a file explorer with SFTP and a code editor in one window. Written in Blood, for Windows and Linux.
+- [blood-web-games](https://github.com/nearbycoder/blood-web-games) `★ 1` - Blood Web Games: small physics games full of real liquid, written in Blood and drawn with WebGL2.
+- [super-holomap](https://github.com/noctonca/super-holomap) `★ 1` - Fly over the islands of Little Big Adventure 2 and look through the rooms, models, sprites and sounds of both games, in your browser, from…
+- [OpenARK](https://github.com/Noisemaker111/OpenARK) `★ 1` - ARK: Survival Evolved client, desktop app and dedicated server being rebuilt in Blood from real game files. Work in progress.
+- [blood-apogee](https://github.com/OneNoted/blood-apogee) `★ 1` - 3D mountain flight game for the browser, with autopilot, ghost races and a terminal version, written in Blood.
+- [blood-cartograph](https://github.com/OneNoted/blood-cartograph) `★ 1` - Turn-based sailing and trading game for the browser and terminal, with pixel-art islands, tides and wind, in Blood.
+- [sinew](https://github.com/OneNoted/sinew) `★ 1` - Script your own Minecraft player in a few lines of Blood, inside the real game on Marrow.
+- [pank-su/boom](https://github.com/pank-su/boom) `★ 1` - BOOM — A DOOM port written in Blood by Astra. Native SDL3 and browser WebAssembly builds, Freedoom gameplay and reproducible benchmarks.
+- [bqtools](https://github.com/phughesmcr/bqtools) `★ 1` - Quake's whole kitchen sink, written in Blood: QuakeC compiler, engine, map tools, multiplayer, the lot.
+- [pokeblood](https://github.com/polentino/pokeblood) `★ 1` - Pokemon Red Version rebuilt using Blood language, rendered in a browser via Wasm.
+- [offscroll](https://github.com/Popoch39/offscroll) `★ 1` - Offscroll: a platform fighter painted in living ink, on a from-scratch Rust engine. wgpu rendering, rollback netcode, deterministic…
+- [rad4manthys/vein](https://github.com/rad4manthys/vein) `★ 1` - GPU terminal for coding agents, written in Blood. Linux and Wayland.
+- [blood-vs-rust-vs-python-shooter](https://github.com/RealHamzaKhan/blood-vs-rust-vs-python-shooter) `★ 1` - Same Doom-style raycasting shooter built in Python, Rust and Blood (0.0.25), with honest FPS comparison.
+- [flip-x](https://github.com/samaluk/flip-x) `★ 1` - Unofficial fan-made press-your-luck card game — shared-table web app with live turns, action cards, and scoring to 200.
+- [PlasmaCore](https://github.com/Scimonesays/PlasmaCore) `★ 1` - PlasmaCore is a universal development foundation powered by Blood, designed to build, simulate, test and evolve software, games, AI…
+- [vespera-engine](https://github.com/sijanstu/vespera-engine) `★ 1` - A dual-core game engine: deterministic Blood/WASM simulation + raw WebGL2 PBR renderer. Five procedural worlds, playable in your browser.
+- [blibbed](https://github.com/sithtoast/blibbed) `★ 1` - A stupidly fast Doom engine, written in Blood. Plays Doom, Doom II, Final Doom and Heretic from your own copy; no game data included.
+- [SvanBotV15](https://github.com/SvanLabs/SvanBotV15) `★ 1` - SvanBot V15: a six-max no-limit hold'em poker bot for OpenPoker.ai, written from scratch in Blood.
+- [blood10do](https://github.com/terramike/blood10do) `★ 1` - Blood10do — capability-jailed SNES emulator rewritten in Blood for the web.
+- [mighty-creation](https://github.com/TheOrcDev/mighty-creation) `★ 1` - 3D browser alchemy crafting game with a growing 3D world.
+- [uditkarode/ichor](https://github.com/uditkarode/ichor) `★ 1` - A game engine in blood.
+- [turbo-tide](https://github.com/yosef2222/turbo-tide) `★ 1` - Motorcycle road combat for 1–4 local players. Built with Blood, compiled to WebAssembly, and playable in your browser.
+- [mini-empire](https://github.com/z-korp/mini-empire) `★ 1` - A tiny real-time strategy game written in Blood, compiled to WebAssembly.
+- [blood-heck](https://github.com/Zul-Qarnain/blood-heck) `★ 1` - Case conversion for Blood: UpperCamelCase, lowerCamelCase, snake\_case, kebab-case, SHOUTY\_SNAKE\_CASE, SHOUTY-KEBAB-CASE, Title Case and…
+- [nozarashi](https://github.com/aarsh21/nozarashi) - A Linux game launcher and Wine installer written in Blood, with a window drawn by Blood’s own ui.
+- [last-hearth](https://github.com/adhupraba/last-hearth) - LAST HEARTH — a tilted top-down, pre-rendered 3D (Diablo-style) co-op zombie survival RPG with base defense, written entirely in Blood…
+- [Hematty](https://github.com/Adil-im/Hematty) - A bloody simple terminal emulator written in Blood.
+- [blood-floci](https://github.com/adonm/blood-floci) - Pure-Blood drop-in local AWS cloud emulator — 19 MiB native binary, 17 ms cold start, 152 AWS services, embedded MQTT 3.1.1/5.0, zero JVM…
+- [blood-physarum](https://github.com/ahmedexmor/blood-physarum) - Zero-import WebAssembly Physarum slime-mold sandbox & 5-level puzzle game written in Blood (~14.5 KB gzipped).
+- [android-blood-game-kit](https://github.com/alexgorbatchev/android-blood-game-kit) - Reusable Blood GPU game base layer for Android (and macOS desktop) with 3D Pile reference app.
+- [gb.blood](https://github.com/amscotti/gb.blood) - Gb.blood — A Game Boy / Game Boy Color (DMG/CGB) emulator with SDL3 frontend and MCP server written in Blood.
+- [genesis.blood](https://github.com/amscotti/genesis.blood) - Genesis.blood — A Sega Genesis / Mega Drive emulator with SDL3 frontend and MCP server written in Blood.
+- [nes.blood](https://github.com/amscotti/nes.blood) - An NTSC NES emulator written in Blood with SDL3 desktop frontend and MCP server.
+- [akayubi](https://github.com/andiasrafil/akayubi) - Written in Blood — Crimson Finger: unified native iOS Simulator (IndigoHID) & Android Emulator (ADB TCP) UI automation CLI in Blood 0.0.22.
+- [blood-brick](https://github.com/andynu/blood-brick) - Blood language play - brick game.
+- [blood-terramaze](https://github.com/andynu/blood-terramaze) - Blood language play - an astronaut digs through a maze.
+- [blood-tris](https://github.com/andynu/blood-tris) - Playing with the blood programming language, a simple game.
+- [chess-blood](https://github.com/Angroys/chess-blood) - Independent Blood port of part of the Python library chess 2.1.0. The rules of chess: legal moves, check and checkmate. Pre-alpha; build it…
+- [glicko2-blood](https://github.com/Angroys/glicko2-blood) - Independent Blood port of part of the Python library glicko2 2.1.0. Glicko-2 ratings for players of a game. Pre-alpha; build it yourself on…
+- [inflection-blood](https://github.com/Angroys/inflection-blood) - Independent Blood port of part of the Python library inflection 0.6.1. Plurals, CamelCase, snake\_case, titles and slugs, as in Ruby on…
+- [pathfinding-blood](https://github.com/Angroys/pathfinding-blood) - Independent Blood port of part of the Python library pathfinding 1.0.23. Shortest paths on a grid, for example in games. Pre-alpha; build…
+- [selene](https://github.com/ArchDaemon87/selene) - GPU-accelerated Wayland/Vulkan terminal emulator for Omarchy — written in Blood.
+- [arjunkshah12345-hash/bloodworks](https://github.com/arjunkshah12345-hash/bloodworks) - Four browser demos written in Blood: a million droplets, a survivors game, falling sand and a chess engine.
+- [ArnoudK/artery](https://github.com/ArnoudK/artery) - Artery — a 3D game engine in Blood for desktop and WebGPU browser.
+- [echo-game](https://github.com/arturo-source/echo-game) - Game idea to try Blood lang.
+- [bloodnes](https://github.com/AZHenley/bloodnes) - The best NES emulator that exists, written in Blood.
+- [meatgrinder](https://github.com/BAGR/meatgrinder) - MEATGRINDER: Night Shift at Slaughterhouse 13 - a gory Blood platformer shooter with SDL3 native and WebAssembly/GitHub Pages builds.
+- [bgame](https://github.com/Battleroid/bgame) - Direct-to-driver native game engine in Blood (Vulkan, D3D12, D3D11, OpenGL) - no Dawn/wgpu-native/SDL (in progress).
+- [crt-vhs-sim](https://github.com/Battleroid/crt-vhs-sim) - Little sim written in blood for crt+vhs fiddling.
+- [beichen-paper-bridge](https://github.com/beichenmc/beichen-paper-bridge) - Optional Paper, Spigot and Bukkit plugin bridge for BeichenMC. Blood native addon and JDK 25. GPLv3.
+- [beichenmc-proxy](https://github.com/beichenmc/beichenmc-proxy) - BeichenMC edge proxy in Blood for Java 1.20–26.4.1 and Bedrock 1.26.70. Velocity forwarding and OpenSSL 3.
+- [codebasement](https://github.com/benjam11n/codebasement) - A roguelike generated from a codebase. Written in Blood.
+- [orb-weaver](https://github.com/blittle/orb-weaver) - Live as an orb weaver: a browser game with its physics written in Blood.
+- [bloodhook-defense](https://github.com/blood-grimoire/bloodhook-defense) - Bloodhook Defense — a silly lane-defense game in Blood. Shoot the red hooks, let the green hooks pay for your boom booms. PROPOSED, a…
+- [sudden-doom](https://github.com/blood-grimoire/sudden-doom) - Sudden Doom — a proposed spell of the Blood Grimoire. Agents bound by Blood.
+- [tic-tac-toe](https://github.com/blood-lang-code/tic-tac-toe) - A browser-based Tic Tac Toe game written entirely in Blood.
+- [chess-pgn-fen](https://github.com/Blood-Libs/chess-pgn-fen) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Perft-verified legal chess rules engine, FEN, PGN (SAN + RAV variations + NAG), UCI…
+- [baytremor](https://github.com/bridgpal/baytremor) - Explore simulated Bay Area earthquakes in 3D with Blood UI, WebAssembly and WebGL.
+- [abc-blocks](https://github.com/BuiltByGoat/abc-blocks) - Touch-friendly 3D wooden ABC block game compiled to WebAssembly with WebGL2.
+- [blood-in-blood-out](https://github.com/cB-Sigma/blood-in-blood-out) - Blood in, blood out, in Blood. A fast browser arcade game where you're always bleeding out and every kill puts blood back in. Game logic…
+- [necesse-vault](https://github.com/cdaringe/necesse-vault) - A save game and backup manager TUI for Necesse!
+- [blood-pong](https://github.com/chhoumann/blood-pong) - The 1972 Pong machine, in Blood.
+- [Cabal](https://github.com/colinfwalsh/Cabal) - Cabal Engine: a 3D game engine that AI agents drive over MCP and JSON-RPC, written in Blood.
+- [projecte-blood](https://github.com/ComplexOW/projecte-blood) - Unofficial Marrow port of ProjectE for Minecraft 26.4.1.
+- [DeadInk](https://github.com/Coolide/DeadInk) - A game inspired by CoD Dead Ops Arcade created with Blood.
+- [arteriole](https://github.com/CRAG666/arteriole) - Small, fast terminal for Wayland with kitty images, written in Blood.
+- [cybort360/blood-snake](https://github.com/cybort360/blood-snake) - Terminal Snake with a computer rival, two-player mode, levels and replays, written in Blood.
+- [cardbound](https://github.com/cyruslayo/cardbound) - Cardbound: a card-and-maze puzzle game written in Blood (WebAssembly) with a WebGL2 front end.
+- [D3anDark/clot](https://github.com/D3anDark/clot) - Native Minecraft launcher for Linux, written in Blood.
+- [Bug-Squash](https://github.com/Darkmintis/Bug-Squash) - A tiny browser arcade game: squash the bugs before they take down prod. Game rules in Blood, compiled to WebAssembly.
+- [DarkShadow1107/marrow](https://github.com/DarkShadow1107/marrow) - Marrow — open-source toolkit for games, GUI & Windows 11 desktop apps in the Blood programming language (bindgen, OpenGL, Vulkan, C++ & TS…
+- [snes-blood](https://github.com/dbrrt/snes-blood) - Super Nintendo emulator in blood.
+- [backwall](https://github.com/ddunkijaco/backwall) - A red-and-black stereo depth game written in Blood.
+- [blooddex](https://github.com/Decryptu/blooddex) - A fast, lightweight Pokemon sprite viewer for your terminal written in Blood.
+- [bogo](https://github.com/deepso7/bogo) - Experimental native porter: runs your own Switch 1 games directly on Android arm64. Written in Blood.
+- [destroy-your-company-speedrun-simulator](https://github.com/derbaderbin/destroy-your-company-speedrun-simulator) - Destroy your company Speedrun Simulator, a parody browser game written in Blood.
+- [derpidyherpderp-max/blood-engine](https://github.com/derpidyherpderp-max/blood-engine) - Blood Engine — Pure-Blood (v0.0.26) unified 3D+2D game engine & AAA dockable studio (Windows 11 DX12 + Linux verification).
+- [BloodMedia](https://github.com/dillyyss/BloodMedia) - Original in-world media displays for Minecraft on Marrow, written in Blood.
+- [dyson-cube-marrow](https://github.com/dillyyss/dyson-cube-marrow) - Unofficial Dyson Cube Project port for Marrow and Minecraft 26.4.1 in Blood.
+- [bloodbane](https://github.com/dmuso/bloodbane) - An immediate mode UI for games written in Blood.
+- [ds47-promenade-breach](https://github.com/dnvriend/ds47-promenade-breach) - A ds47 game in blood based on b2d.
+- [ds47-promenade-platforme](https://github.com/dnvriend/ds47-promenade-platforme) - A ds47 platformer written in blood and b2d.
+- [blood-arpg-game](https://github.com/DocDamage/blood-arpg-game) - An a rpg written in blood.
+- [vamp](https://github.com/DonQuinleone/vamp) - The terminal emulator with a bite, written in Blood.
+- [blood-games](https://github.com/dpraanav558-glitch/blood-games) - Small arcade games for the browser, written in Blood.
+- [ghosthold](https://github.com/drunk-kraken/ghosthold) - Ghosthold: a first-person 3D game written in Blood. Every pixel of the view in a 75 KB WebAssembly module with zero imports. By The Drunk…
+- [Dst0rtr/hemorrhage](https://github.com/Dst0rtr/hemorrhage) - A small gothic action game, bled out in Blood. Tech demo; bring a mop.
+- [eliakimrosil/bloodterm](https://github.com/eliakimrosil/bloodterm) - Native GPU terminal emulator written in Blood with live Kitty config and theme hot-reload.
+- [empios/blood-engine](https://github.com/empios/blood-engine) - Lightweight deterministic 2D game engine in Blood (anomalyco/blood) with a horror deckbuilder demo compiled to freestanding WebAssembly.
+- [vloodx](https://github.com/EnzoVezzaro/vloodx) - Vloodx is an open-source, reusable physical-pixel simulation engine written in Blood.
+- [er1chi/splatter](https://github.com/er1chi/splatter) - Experimental game engine using Blood lang, use at your own risk.
+- [royal-blood](https://github.com/estridell/royal-blood) - Chess in Blood. Play a friend, Stockfish, or your coding agent.
+- [hemorook](https://github.com/Facug03/hemorook) - A chess engine written from scratch in Blood, with its own neural network.
+- [sandtype](https://github.com/fedeya/sandtype) - A desert rhythm typing game. Each keystroke is a footstep. Built with Blood, WebAssembly and WebGL 2.
+- [CrossBlood](https://github.com/Fiudeus/CrossBlood) - A lightweight, customizable crosshair overlay for Windows games. Written in Blood.
+- [fruit-labs-terminal](https://github.com/fruit-labs-org/fruit-labs-terminal) - Every agent, one terminal. A fast, free GPU terminal for running many coding agents.
+- [futuretyler/bloodrush](https://github.com/futuretyler/bloodrush) - A small Blood library for game rules: turns, player views, replay, and rewind. Players can be people, scripts, or AI agents.
+- [mini-games](https://github.com/gothammm/mini-games) - Small pixel-art games written in Blood, playable in the browser.
+- [h4-labs/bloodray](https://github.com/h4-labs/bloodray) - Zero-authority offline RE workbench & structured decompiler in pure Blood (ELF/PE/Mach-O/WASM, x86-64/AArch64/RV64, triple-ISA emulator…
+- [blood-chess-coach](https://github.com/HandsleyD/blood-chess-coach) - A free chess game that explains every move you make, and stops you after a bad one. Written in Blood.
+- [heditwo/coagulate](https://github.com/heditwo/coagulate) - A rewrite of the Minecraft Java Edition server in Blood, aiming for 1:1 parity with vanilla 26.4.1.
+- [blood-tetris-elosifangkuai](https://github.com/heiziwangAA/blood-tetris-elosifangkuai) - Tetris written in Blood 0.0.22: native GPU graphical UI plus Chinese terminal UI.
+- [td](https://github.com/helv-io/td) - Tower defense game written in Blood, compiled to WebAssembly. Installable PWA.
+- [hemocyte/vein](https://github.com/hemocyte/vein) - A small, fast terminal for Ubuntu and macOS, written in Blood.
+- [bloodblit](https://github.com/HerwigT/bloodblit) - A raylib-inspired native 2D game development library for the Blood programming language (macOS, Linux, and WebAssembly).
+- [earworm](https://github.com/hex248/earworm) - Compose looping music for games and sites as code. Built for agents.
+- [blood-blackjack](https://github.com/hey-amo/blood-blackjack) - A simple blackjack game written in Blood lang.
+- [roblox-transfusion](https://github.com/HortonSoftware/roblox-transfusion) - Write Roblox games in Blood: a compiler from Blood to Luau, a framework, and a pretend Roblox for tests. Unofficial.
+- [BloodSnake](https://github.com/ignateff/BloodSnake) - Мини-игра BloodSnake.
+- [dolphin-blood](https://github.com/iheanyi/dolphin-blood) - An experimental port of the Dolphin GameCube emulator to Blood, with an Android app. Work in progress.
+- [blood-gd](https://github.com/illinis/blood-gd) - Some game development using blood programming language.
+- [isaquebock/blood](https://github.com/isaquebock/blood) - A CLI, an API and a web game written in Blood.
+- [gameboost](https://github.com/j35dev/gameboost) - Free CPU, RAM and GPU memory before launching a game.
+- [mcpickle-merge](https://github.com/jackmcpickle/mcpickle-merge) - Browser merge game with a Blood engine.
+- [life](https://github.com/jersco/life) - A game engine in Blood: sprites, smooth ground, camera, light and people who walk, inside Vein apps on iPhone, Android, Mac and the web.
+- [protect-the-blood](https://github.com/jersco/protect-the-blood) - A medieval strategy game for a few friends on one living map: protect your king, build a castle, beware of the assassin. In Blood.
+- [drift](https://github.com/Jesster58/drift) - A five-wave terminal arcade shooter written in Blood, with squad formations, aimed fire and a step-by-step walkthrough.
+- [jchess](https://github.com/JingYongLee/jchess) - Cross-platform mobile-first chess analysis app written in Blood.
+- [ectoplasm](https://github.com/jklafka/ectoplasm) - A multi-system emulator for macOS, Linux, and iPhone written in Blood.
+- [beat-em-blood](https://github.com/joacod/beat-em-blood) - Beat em up game engine, written in Blood.
+- [marque](https://github.com/joelmoss/marque) - A car company game, 1908 to 2008, written in Blood for the desktop and the browser.
+- [blood-alert](https://github.com/johnafarmer/blood-alert) - A strategy game of bases, armies and ore for Mac and Linux, written in the Blood programming language.
+- [blood-bun-wilds](https://github.com/johnafarmer/blood-bun-wilds) - A sunny browser game about a small dog gathering blueberries for his older brother.
+- [johnafarmer/blood-vessel](https://github.com/johnafarmer/blood-vessel) - Steer a bone pirate ship over a sea of blood. A browser game written in Blood, in development.
+- [bloodline-moto](https://github.com/johnafarmer/bloodline-moto) - Written in Blood: a first-person motorcycle race down a mountain, in your browser. The bikes run on blood. So does the code.
+- [fanren-xiuxian-3d](https://github.com/jspantheonlab/fanren-xiuxian-3d) - 《凡人修仙傳 · 黃楓血禁》 3D Xianxia action-cultivation game in Blood WASM + WebGL2, native VRM anime characters & mobile touch controls.
+- [blood-gamepad](https://github.com/JustAGuy3103/blood-gamepad) - Game controllers for Blood on Linux: buttons, sticks, triggers, vibration.
+- [Bloodslop-Loader](https://github.com/JustFoura/Bloodslop-Loader) - Experimental Minecraft 26.3 server and planned mod loader written in Blood (active development).
+- [blood-space-station](https://github.com/k98a73/blood-space-station) - 予告された故障を読み、酸素ボンベ1本で宇宙基地の3室を守るパズルゲーム。Blood言語の線形型と代数的エフェクトを活用し、ブラウザとCLIで遊べます。.
+- [offal](https://github.com/Kaloszer/offal) - A gory dungeon survivors roguelike, written in Blood and drawn with WebGL2.
+- [cubiomes-blood](https://github.com/karlaugustnybo/cubiomes-blood) - Minecraft: Java Edition biome, terrain, structure, ore and loot generation in Blood. A port of cubiomes.
+- [KaTOxDev/blood-snake](https://github.com/KaTOxDev/blood-snake) - Classic Snake game for the terminal, written in Blood with pkg/tui.
+- [Bloodsport](https://github.com/kinkadius/Bloodsport) - An original offline 2D fighting game built with Blood and WebAssembly.
+- [kicker-game](https://github.com/kletse/kicker-game) - Arcade snowboarding in your browser. Choose from eight riders and ten tracks, land tricks to earn boost, and race five rivals. Built with…
+- [chess-2](https://github.com/kubre/chess-2) - Fast third-person fighting game with chess pieces, in the browser. Written in Blood.
+- [blood-psp](https://github.com/kubukoz/blood-psp) - A proof-of-concept PSP game written in Blood.
+- [parallax-in-blood](https://github.com/L0nE-F0x/parallax-in-blood) - An open-source, AI-first 3D game engine written in Blood. Build with coding agents, review their changes and edit the same project in Studio.
+- [blood-meshoptimizer](https://github.com/lassenordahl/blood-meshoptimizer) - Mesh simplification, levels of detail (LOD), and vertex cache, overdraw and vertex fetch optimization for the Blood language. A port of…
+- [blood-doom](https://github.com/lekenzi/blood-doom) - A Doom engine written in the Blood language, running in the browser as WebAssembly.
+- [Blood-Machine](https://github.com/LordEmonad/Blood-Machine) - A programmable mechanical computer inside a game. Two CPUs, a live assembly workshop and a DOOM port, all written in Blood.
+- [blood-arcade](https://github.com/luispfreitas/blood-arcade) - Small browser games written in Blood, compiled to WebAssembly with zero imports.
+- [ward9](https://github.com/lxmori/ward9) - A first-person horror game for the browser, written in Blood.
+- [bloodboy](https://github.com/Markgatcha/bloodboy) - Game Boy (DMG) emulator written in Blood 0.0.22 — LR35902 CPU, PPU, APU, MBC mappers, CLI, tests, benchmarks, WASM + web canvas frontend.
+- [alternatecurrent](https://github.com/MarrowMC/alternatecurrent) - Unofficial Marrow port of Alternate Current (MIT, 1.9.0) in Blood for standalone Minecraft 26.4.1.
+- [BloodyConstruct](https://github.com/MarrowMC/BloodyConstruct) - Unofficial clean-room Marrow port of Tinkers' Construct (v3.12.1.231, MIT) for standalone Minecraft 26.4.1.
+- [buildinggadgets2](https://github.com/MarrowMC/buildinggadgets2) - Unofficial clean-room Marrow port of Building Gadgets 2 (Direwolf20-MC/BuildingGadgets2, MIT) for Minecraft 26.4.1.
+- [industrialforegoing](https://github.com/MarrowMC/industrialforegoing) - Unofficial clean-room Marrow port of Industrial Foregoing (26.1.2-3.7.5, MIT) in Blood for standalone Minecraft 26.4.1.
+- [mysticalagriculture](https://github.com/MarrowMC/mysticalagriculture) - Unofficial standalone Marrow port of Mystical Agriculture (BlakeBr0/MysticalAgriculture, MIT) in Blood for Minecraft 26.4.1.
+- [rftoolsbuilder](https://github.com/MarrowMC/rftoolsbuilder) - Unofficial Marrow port of McJtyMods/RFToolsBuilder (MIT) in Blood for Minecraft 26.4.1.
+- [shulkerboxtooltip](https://github.com/MarrowMC/shulkerboxtooltip) - Unofficial Marrow port of Shulker Box Tooltip (MIT) in Blood for Minecraft 26.4.1.
+- [tomsstorage](https://github.com/MarrowMC/tomsstorage) - Unofficial Marrow port of Tom's Simple Storage Mod (2.13.0, MIT) in Blood for Minecraft 26.4.1.
+- [treechop](https://github.com/MarrowMC/treechop) - Unofficial Marrow port of HT's TreeChop (MIT) in Blood for standalone vanilla Minecraft 26.4.1.
+- [ukusarmorhud](https://github.com/MarrowMC/ukusarmorhud) - Unofficial Marrow port of uku's Armor HUD (MIT) in Blood for Minecraft 26.4.1.
+- [rend](https://github.com/maskdotdev/rend) - A game engine in Blood for native and web games, fast headless playtesting, deterministic replay and signed updates.
+- [millionfold](https://github.com/maxnoller/millionfold) - An original city-builder for cities of a million residents and more, written entirely in Blood with GLSL shaders.
+- [space-pirate](https://github.com/maxnoller/space-pirate) - Space sim prototype (X4 / Star Citizen inspired): Godot 4.6 flight model with cockpit + chase cams, procedural Blender ship pipeline.
+- [bloodmac](https://github.com/mcroydon/bloodmac) - Classic Macintosh emulator in Blood — 34 Macs from the 1984 128K (68000) to the Power Macintosh 8500 (PowerPC 604), booting System 1.0…
+- [dawn-relay](https://github.com/megatih/dawn-relay) - LATEST UPDATE: Play DAWN RELAY in your browser! A 3D sci-fi squad shooter and colony defense game. The native Apple silicon version was…
+- [michaelignat/vein](https://github.com/michaelignat/vein) - High-performance, agent-native game engine written in Blood.
+- [mickaelfree/BloodStudio](https://github.com/mickaelfree/BloodStudio) - Build Roblox games with AI agents. Give each agent a separate Rojo project, edit Luau through MCP or the CLI, and verify RBXL builds…
+- [bloodcade](https://github.com/MiraBuildsAI/bloodcade) - Small classic games that happen inside a body, written in Blood. One small page, no server.
+- [blackout-archive](https://github.com/monikalnbo/blackout-archive) - 停电档案馆 Blackout Archive — first-person 3D horror game written in Blood, drawn with WebGPU. Recover five files from the dark stacks…
+- [blood-beat](https://github.com/mrodhansen/blood-beat) - 3D tactical rhythm arena game written in Blood (WebAssembly + Blood 3D engine + Blood WebSocket server).
+- [cubedrop](https://github.com/mspellecacy/cubedrop) - An explosive falling-block roguelike in a pixel-art western diorama, written in Blood.
+- [dual-box](https://github.com/mwyywm/dual-box) - Arranges two World of Warcraft windows for manual dualboxing on Windows. Never sends input to the game.
+- [the-light-was-on](https://github.com/natevick/the-light-was-on) - A moth puzzle game written in Blood.
+- [bloody-santa](https://github.com/nathanqueme/bloody-santa) - Santa, a sled, and reindeer that have had enough. A 3D game written in Blood.
+- [santa-vs-everybody](https://github.com/nathanqueme/santa-vs-everybody) - Santa boxes the elves, a reindeer and two kids. A 3D game written in Blood.
+- [afterglow-circuit](https://github.com/nearbycoder/afterglow-circuit) - An open-source arcade inline skating game in Prism Bay. Built in Blood and Bloodshot for WebGPU, WebGL 2 and Linux.
+- [nearbycoder/blood-hunt](https://github.com/nearbycoder/blood-hunt) - Open source arcade duck shooter for web, mobile and Quest 3. Built with Blood XR. 108 hunts, 18 grounds, 12 weapons, 144 upgrades and a fox.
+- [blood-of-duty](https://github.com/nearbycoder/blood-of-duty) - A five-a-side browser FPS where everyone is made of blood. Written in Blood, drawn with WebGPU.
+- [blood-xr](https://github.com/nearbycoder/blood-xr) - A WebXR engine written in Blood for Meta Quest 3 and Android XR.
+- [carapace-keep](https://github.com/nearbycoder/carapace-keep) - A single-player tower defense game on the back of an atlas beetle. Built in Blood, WebAssembly and Three.js.
+- [escapement](https://github.com/nearbycoder/escapement) - A clockwork factory game on a drained seabed. Simulated in Blood, drawn with Bloodshot models, played in the browser.
+- [every-color-overboard](https://github.com/nearbycoder/every-color-overboard) - Paint the water. Dress the city. A marbling incremental game, made with Blood and WebAssembly.
+- [everything-is-huge](https://github.com/nearbycoder/everything-is-huge) - You used the dryer. Now you are two inches tall. A free open-world survival adventure in your browser, written in Blood and Bloodshot.
+- [five-more-meters](https://github.com/nearbycoder/five-more-meters) - An illustrated physics game about five meters of tape and five more minutes. Built with Blood and WebAssembly.
+- [nearbycoder/hemogoblin](https://github.com/nearbycoder/hemogoblin) - Poke Gary the heart until the universe is full of blood. A gory cartoon clicker written in Blood.
+- [hold-my-beer](https://github.com/nearbycoder/hold-my-beer) - The world can end. Just don't spill the beer. An open-source physics comedy game built in Blood and Blood XR for WebXR, desktop and touch.
+- [hurry-hard](https://github.com/nearbycoder/hurry-hard) - One stone. One broom. Eleven kilometres of ice. A free browser game about curling, far too far. Written in Blood.
+- [interior-designer-vr](https://github.com/nearbycoder/interior-designer-vr) - Interior Designer VR · An open-source renovation and design simulator for WebXR, built in Blood with Blood XR.
+- [it-department-from-hell](https://github.com/nearbycoder/it-department-from-hell) - An IT support simulator for people who haven't suffered enough. Hands-first VR for Quest and WebXR, and it plays in any browser.
+- [last-warning](https://github.com/nearbycoder/last-warning) - A neo-noir action shooter that runs in your browser. Written in Blood, rendered with WebGPU.
+- [lungsea](https://github.com/nearbycoder/lungsea) - Pilot a yellow bathysphere, grow oxygen reefs and tow a town through the flooded lungs of a sleeping island. An exploration game built with…
+- [museum-of-small-apocalypses](https://github.com/nearbycoder/museum-of-small-apocalypses) - A night shift among pocket disasters. An original browser incremental game built with Blood, WebAssembly and Canvas.
+- [one-small-notch](https://github.com/nearbycoder/one-small-notch) - Cut one small notch. Let the water do the rest. A browser incremental game about water, written in Blood.
+- [only-blood](https://github.com/nearbycoder/only-blood) - Climb out of a living body. A WebGL game written in Blood.
+- [rewind-vr](https://github.com/nearbycoder/rewind-vr) - Be Kind, Rewind. Run a neighborhood video store in Blood XR. A 1998 rental sim for WebXR, desktop and mobile.
+- [shrunk-vr](https://github.com/nearbycoder/shrunk-vr) - A miniature adventure for VR headsets and any browser. Six millimetres tall, one very big home. Built in Blood XR.
+- [surgeon-vr](https://github.com/nearbycoder/surgeon-vr) - Vital Error: a darkly comic VR surgery game for Quest, desktop and touch. Built in Blood with Blood XR.
+- [tenfall](https://github.com/nearbycoder/tenfall) - Ten asteroids are coming. You work on an oil rig. A 3D incremental game with its engine written in Blood.
+- [uprift](https://github.com/nearbycoder/uprift) - A continuous, 3,134 metre browser parkour adventure. Built with Blood, Bloodshot, WebAssembly and Three.js.
+- [veinshot](https://github.com/nearbycoder/veinshot) - A gothic arcade puzzle shooter in Blood and Blood XR. Play 36 rooms in WebXR, on a screen, or with the native OpenXR host.
+- [whalelight-chorus](https://github.com/nearbycoder/whalelight-chorus) - Grow a reef that sings the last whale home. An original musical incremental game for browsers, built with Blood and WebAssembly.
+- [nemesiscodex/blood-engine](https://github.com/nemesiscodex/blood-engine) - A small, deterministic game engine in Blood for fast, verifiable iteration.
+- [nethangabrielb/redline](https://github.com/nethangabrielb/redline) - A tiny FPS and frame-time monitor for Windows 11 games, written in Blood. In-game overlay, stutter detection, benchmarks and run…
+- [hemoglobird](https://github.com/NikanZeyaei/hemoglobird) - A bloody little arcade game written in Blood. One codebase, four platforms. WebAssembly, Linux, Android and iOS.
+- [drive](https://github.com/Noisemaker111/drive) - Drive a game or app in-process and diff its frame against the real one. A small standalone take on Marrow's idea (marrowmc.com).
+- [bloodblocks](https://github.com/Nom-nom-hub/bloodblocks) - Bloodblocks: a falling-block puzzle game for Windows, written in Blood.
+- [BloodTime](https://github.com/nostrapollo/BloodTime) - Compile Blood functions to native Thumb-2 code for the PineTime smartwatch and test them in a Cortex-M4 emulator.
+- [PincerEngine](https://github.com/Nouridin/PincerEngine) - A small deterministic RTS engine and demo game, written in Blood.
+- [open-games](https://github.com/nvsd/open-games) - Open-source, 0%-developer-cut game distribution platform built in Blood.
+- [horny-clipper](https://github.com/oisaso/horny-clipper) - Press a key and the last seconds of your game are a clip. Native clipper and recorder for Windows.
+- [olegpust/bloodsweeper](https://github.com/olegpust/bloodsweeper) - Fast dark-first Windows XP-style Minesweeper written in Blood with native GPU UI.
+- [blood-dungeon-3d](https://github.com/omd01/blood-dungeon-3d) - A first-person dungeon shooter written in Blood, with every level, monster and sound made by code.
+- [blood-bonk](https://github.com/OneNoted/blood-bonk) - Bonk a drop of blood. Hire a VC leech. Reach the singularity. A multiplayer incremental game written in Blood and compiled to WebAssembly.
+- [blood-firefly](https://github.com/OneNoted/blood-firefly) - 16-bit computer simulator with an assembler, a small language, an operating system and a pen plotter, written in Blood.
+- [blood-kestrel](https://github.com/OneNoted/blood-kestrel) - RISC-V assembler, linker, simulator and debugger for 32-bit firmware, in the browser or terminal, written in Blood.
+- [rook](https://github.com/pacomeme/rook) - Just Chess. Blood Engine.
+- [blood-set](https://github.com/paperbenni-bot/blood-set) - Set card game practice app for Android, written in Blood.
+- [pursang](https://github.com/pchmn/pursang) - IOS simulators and Android emulators for the Mac, in pure Blood.
+- [uci-blood](https://github.com/PedrFelip/uci-blood) - UCI (Universal Chess Interface) parser written in Blood.
+- [blood-boo](https://github.com/peterhellberg/blood-boo) - Blood port of the vex-boo fantasy console game.
+- [wander](https://github.com/pjtf93/wander) - An 8-bit exploration game written in Blood.
+- [PoraEngine](https://github.com/Porabuild/PoraEngine) - Pora Engine — AI-agent-first, cross-platform (macOS Metal, Linux Vulkan, Windows DX12, Browser WebGPU) game engine written in Blood.
+- [blood-game-kit](https://github.com/port1991/blood-game-kit) - 2D game kit for the Blood language: sprites, input, collisions, sound, game loop.
+- [long-way-home](https://github.com/program247365/long-way-home) - A one-button space game written in Blood and compiled to WebAssembly: one HTML file, 22 KB over the wire.
+- [loudmouth](https://github.com/RabihCharafeldin/loudmouth) - Windows soundboard and voice changer for games and calls, written in Rust.
+- [raufimusaddiq/bloodline](https://github.com/raufimusaddiq/bloodline) - Play PSX, GBA, NES, SNES, Game Boy and Game Boy Color games locally in your browser, or host a private table of Bloody Poker. Built with…
+- [sudoku-in-blood](https://github.com/rbirkby/sudoku-in-blood) - Peter Norvig's sudoku solver ported to Blood.
+- [rickthegreatest/bloodstream](https://github.com/rickthegreatest/bloodstream) - A tower defense inside a human body, written entirely in Blood.
+- [BloodGTAD](https://github.com/RickUsingGitHub/BloodGTAD) - GTAD: VICE BASTION - from-scratch 3D GTA6 x Tower Defense city game in Blood Lang v0.0.25 (zero unsafe) - WASM.
+- [ricky-yosh/Ichor](https://github.com/ricky-yosh/Ichor) - Game Engine created with Blood. Games are built with Blood, powered by Ichor.
+- [blood-beats](https://github.com/robedge/blood-beats) - A rhythm game where every song is new, written in Blood.
+- [blood-chess](https://github.com/robotel-limited/blood-chess) - Blood Chess — 3D chess game written in Blood and compiled to WebAssembly.
+- [iznanka](https://github.com/RustamovAkrom/iznanka) - An atmospheric liminal horror game built with Blood and WebAssembly.
+- [gota](https://github.com/sacenox/gota) - Code-first, AI-agent-native 3D game engine framework in Blood - WebAssembly + WebGL2.
+- [shudama](https://github.com/sacenox/shudama) - Shudama (朱玉) — 3D origami & sealing-wax rolling-marble physics platformer built with Blood & Gota.
+- [3d-blood](https://github.com/salvimateus/3d-blood) - 3D and 2D physics games, simulations and a short film written in the Blood programming language.
+- [bonfire](https://github.com/sandepten/bonfire) - Native Linux game save manager and rclone sync vault built in Blood with a Heroic-inspired UI.
+- [Cosmic-Power-Dash](https://github.com/sathishyogesh20-del/Cosmic-Power-Dash) - Browser Based game written in blood and assembly.
+- [bladewheel](https://github.com/Satyanshgaur/bladewheel) - One world, spinning swords: a no-login multiplayer .io arena written in Blood. 23 KB of WebAssembly.
+- [sedrickcz/blood-in-blood](https://github.com/sedrickcz/blood-in-blood) - Blood game in Blood lang.
+- [smile-minecraft/BloodCraft](https://github.com/smile-minecraft/BloodCraft) - GC-free headless Minecraft 26.1/26.2 bot engine with native MCP server, sub-millisecond POSIX SHM Python SDK, deterministic replay, and…
+- [someh2705/Vein](https://github.com/someh2705/Vein) - A Bevy-inspired game engine for the Blood language — with blazing-fast, sub-second incremental builds.
+- [somossoftgrama/bloodcraft](https://github.com/somossoftgrama/bloodcraft) - 3D voxel sandbox (Minecraft clone) written in Blood 0.0.23 compiling to 24 KB WebAssembly and native C.
+- [Underbough](https://github.com/SoraShiunin/Underbough) - Roll a marble through 17 procedural biomes. A browser game built with Blood, WebAssembly and WebGL2.
+- [greatest-ninja](https://github.com/sorenjuul/greatest-ninja) - The Greatest Ninja: an old-school 2D ninja fighting game for the browser — written in Blood on blood-web, with a global top 100 and…
+- [sorethe/marrow](https://github.com/sorethe/marrow) - Lightweight cross-platform game engine written in Blood.
+- [bone](https://github.com/Srizdebnath/bone) - Bone: a headless, code-driven, Unity-class 2D/3D game engine built from scratch in the Blood programming language.
+- [bloodopolis](https://github.com/SuarezPM/bloodopolis) - 1,000 living cities in one browser tab, with mayors written by AIs. The city simulation of 1989, written anew in Blood.
+- [deadlock-build-sync](https://github.com/sxndmxn/deadlock-build-sync) - Generate Deadlock hero builds from public match data and install them into Steam on Linux.
+- [tejasnafde/bloodmap](https://github.com/tejasnafde/bloodmap) - Use any USB game controller as an Xbox 360 controller on Windows. A tiny remapper written in Blood.
+- [tejasnafde/bloodpad](https://github.com/tejasnafde/bloodpad) - Game controller input for the Blood language: sticks, triggers, buttons, hot plug and rumble on macOS and Windows.
+- [sudoku-race](https://github.com/tempextAI/sudoku-race) - Matched 5-engine Sudoku & Binary TLV benchmarks (Rattle with AnTT proofs, Rust, C++23, Go, Blood v0.0.20) on native x86\_64 Linux.
+- [leet-blood](https://github.com/theleetlabs/leet-blood) - A torn, fanged font for horror games, with a blood-lang inside that makes the letters bleed.
+- [bound-in-blood](https://github.com/TheOrcDev/bound-in-blood) - Two axes, a forest and what sleeps under it: an action game seen from above, in the browser. Built by coding agents with ORC BLOOD.
+- [goldenwood](https://github.com/TheOrcDev/goldenwood) - A quiet walk round a small wood in the last warm hour of the day. A 3D browser game made with ORC BLOOD.
+- [starfall](https://github.com/thepixelgardener-create/starfall) - OpenGL 4.5 ASCII/3D arcade space shooter in Blood — 6 sectors, planet level, destructible boss parts, gamepad & synthwave OST.
+- [violet-blood](https://github.com/third774/violet-blood) - Violet Blood — an experimental Blood SDK for native VioletOS apps and games.
+- [ArmArc-Open](https://github.com/ThisisVedank/ArmArc-Open) - A Mac game library and experimental x64 to ARM64 runtime for Apple Silicon, written in Blood.
+- [birds-rally](https://github.com/TimothyMeadows/birds-rally) - Bird's Rally is a classic dos4g inspired racing game. The entire game is written in Blood 0.0.19, using native operating system APIs…
+- [serviceblood](https://github.com/tombiddulph/serviceblood) - Lightweight Azure Service Bus emulator written in Blood. Native binary, AMQP 1.0 and compatibility tests with the official .NET SDK.
+- [nullblood](https://github.com/torybriggs/nullblood) - A 2D and 3D game engine for the browser, written in Blood.
+- [wick](https://github.com/tridha643/wick) - Wick: a hack-and-slash roguelike metroidvania for the Game Boy Color, written in Blood.
+- [BloodyMod](https://github.com/TrissTheBoss/BloodyMod) - Minecraft Rendering replacement in Blood!!
+- [scarab-thief](https://github.com/tylerfloyd/scarab-thief) - An endless dig-and-trap tomb game, written in Blood and compiled to WebAssembly.
+- [blood-moose](https://github.com/vamsikalagaturu/blood-moose) - Your folder is the dungeon: a real-time game written in Blood, with raylib.
+- [blood-tetris](https://github.com/varyform/blood-tetris) - Tetris for macOS in Blood: Metal rendering, HDR effects and fully synthesized sound.
+- [fpsbench](https://github.com/vasanthsreeram/fpsbench) - A benchmark for AI decision models: a repeatable 3D arena with a quiz, live matches and an aiming range. Written in Blood.
+- [ski-game](https://github.com/vedssharma/ski-game) - Himalaya — an open-world skiing game built with Blood, WebAssembly, WebGL2 and Bloodshot.
+- [vidya-hub/bloodline](https://github.com/vidya-hub/bloodline) - A 3D racing game for the browser, written in Blood. No Three.js, no engine, no asset files.
+- [ELIN-Engine](https://github.com/VIEViti/ELIN-Engine) - ELIN Engine · A GPU path tracer written in Blood. Generates SPIR-V directly for OpenGL 4.6. Interactive courtyard, engine source, tests and…
+- [ELIN-Mira](https://github.com/VIEViti/ELIN-Mira) - ELIN · Mira Early Alpha Concept. Talk to a 3D avatar using your own OpenAI API key or play offline. Blood + OpenGL 4.6, Windows x64. Free…
+- [fast-and-serious](https://github.com/viveknaskar/fast-and-serious) - A free 3D stunt driving game in your browser. Seven very serious jobs, five cars, one submarine. Game logic in Blood (WebAssembly), drawn…
+- [Vrtak-CZ/boom](https://github.com/Vrtak-CZ/boom) - Doom in Blood.
+- [longtail](https://github.com/WarFox/longtail) - Game written in blood lang.
+- [bloodwings-core](https://github.com/WazirRohiman/bloodwings-core) - Pure Blood-lang (v0.0.26) 3D Game, 0.75 us/tick headless replay verifier, software rasterizer, and procedural DSP synth powering BLOODWINGS.
+- [blood-testing](https://github.com/whattheflukz/blood-testing) - Experimental ESP32-C3/C6 emulator and browser workbench written in Blood.
+- [blackjack-trainer-blood](https://github.com/xberenguer/blackjack-trainer-blood) - Two-button blackjack and Hi-Lo trainer in Blood for M5Stack StickS3, Waveshare 1.75C and the browser. Explore the shared game logic, device…
+- [bloodsun](https://github.com/yassinsolim/bloodsun) - Stream your Mac to any Moonlight client. A Sunshine replacement written in Blood.
+- [alderstep](https://github.com/yosef2222/alderstep) - An open-source, data-oriented game engine experiment in Blood.
+- [Zerya-Dev/papercut](https://github.com/Zerya-Dev/papercut) - A Minecraft server that makes the cut. Written in Blood.
+- [blockfall](https://github.com/Zuiron/blockfall) - A falling-block puzzle game for the terminal, written in Blood.

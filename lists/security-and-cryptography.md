@@ -1,0 +1,106 @@
+# Security and Cryptography
+
+102 projects, most-starred first. [Back to Awesome Blood](../README.md).
+
+- [flex](https://github.com/AZGDO/flex) `★ 92` - Razor-fast dynamic + static all archs decompiler written in Blood.
+- [baronunread/blood-oath](https://github.com/baronunread/blood-oath) `★ 42` - Accounts and sign-in for Blood apps.
+- [Microck/raft](https://github.com/Microck/raft) `★ 35` - Self-hosted persistent Linux workspaces. open-source alternative to boat.dev.
+- [Psycarlo/hematite](https://github.com/Psycarlo/hematite) `★ 10` - Esplora and Electrum server for Bitcoin, written in Blood.
+- [gutted](https://github.com/Stephanvs/gutted) `★ 6` - Reverse engineering toolkit using blood.
+- [blood-xxh3](https://github.com/vercel-labs/blood-xxh3) `★ 6` - Pure-Blood implementation of the XXH3 non-cryptographic hash algorithm (64-bit and 128-bit).
+- [public-pool-v2](https://github.com/benjamin-wilson/public-pool-v2) `★ 2` - Solo Bitcoin mining server written in Blood. Stratum V1, TLS, Stratum V2 and an embedded dashboard.
+- [bevm](https://github.com/mazshakibaii/bevm) `★ 2` - An embeddable Ethereum Virtual Machine written in Blood. Execute transactions, trace bytecode and inspect state changes.
+- [exploit-toolkit](https://github.com/Muhammad-dira/exploit-toolkit) `★ 2` - Bug-hunting toolkit written in Blood: EVM, CKB, Web2/API and Solana/Rust probes, helpers and PoC templates. Credit: Blood by Anomaly.
+- [blevm](https://github.com/Oighty/blevm) `★ 2` - Ethereum Virtual Machine in Blood (referencing alloy-rs/evm2).
+- [RefuseOdd/curdle](https://github.com/RefuseOdd/curdle) `★ 2` - Release obfuscator for the Blood programming language (string hiding, control-flow flattening, bytecode VM).
+- [bleak](https://github.com/ricardo-devis-agullo/bleak) `★ 2` - Gitleaks 8.30.1, ported to Blood: the same rules, findings and reports, faster.
+- [blood-eth-abi](https://github.com/blood-finance/blood-eth-abi) `★ 1` - Strict anti-malleability Solidity ABI v2 and canonical Ethereum RLP codec in pure Blood (caps: none).
+- [blood-hdwallet](https://github.com/blood-finance/blood-hdwallet) `★ 1` - Offline BIP-39/BIP-32/BIP-44 hierarchical deterministic wallet primitives with linear secret hygiene in Blood.
+- [blood-psp-webhooks](https://github.com/blood-finance/blood-psp-webhooks) `★ 1` - Zero-capability webhook HMAC signature and replay-window verifier for Stripe, Standard Webhooks, GitHub, Shopify, and Adyen in Blood.
+- [blood-cages](https://github.com/build-on-blood/blood-cages) `★ 1` - Audited, zero-capability (caps: none) Blood security and policy cages callable via C ABI.
+- [serotype](https://github.com/dass-blood/serotype) `★ 1` - OpenID Connect for Blood, with Relying Party and OpenID Provider support, JOSE, JWT, JWE, and FAPI 2.0.
+- [syringe](https://github.com/emmyie/syringe) `★ 1` - A decompiler written in Blood, with its own engine. Early experiments, nothing to use yet.
+- [bloody-secrets](https://github.com/FuturixAI-and-Quantum-Works/bloody-secrets) `★ 1` - Yelp's detect-secrets, rewritten in Blood: the same output, up to 2,300x faster.
+- [blood-milenage](https://github.com/hyavari/blood-milenage) `★ 1` - MILENAGE (3GPP TS 35.206), LTE K\_ASME and a mock Diameter S6a HSS written in Blood.
+- [blood-jwt](https://github.com/jamesward/blood-jwt) `★ 1` - Blood JWT Extras Beyond pkg/jwt.
+- [blood-freedesktop](https://github.com/lanice/blood-freedesktop) `★ 1` - Cancellable file chooser and Secret Service clients for Linux applications in Blood.
+- [bvisor](https://github.com/mikesoylu/bvisor) `★ 1` - A sandbox written in blood.
+- [bpypdf](https://github.com/qnoox/bpypdf) `★ 1` - Read, change, search and clean PDF files from Python. pypdf's API on a fast engine written in Blood.
+- [blood-crypto](https://github.com/s4wave/blood-crypto) `★ 1` - Cryptography FFI bindings for Blood (libsodium, rustls, BoringSSL, OpenSSL, and WebCrypto).
+- [Siemko/gitleaks-blood](https://github.com/Siemko/gitleaks-blood) `★ 1` - Gitleaks and varlock's schema parser in Blood: finds the same secrets, up to 28 times faster.
+- [bloodChef-cli](https://github.com/slfg/bloodChef-cli) `★ 1` - A CyberChef CLI written in Blood.
+- [noble-blood](https://github.com/tunnckoCoreHQ/noble-blood) `★ 1` - A crypto library for Blood: hashes, signatures, encryption, key derivation, and post-quantum key exchange.
+- [blood-zxcvbn](https://github.com/Zul-Qarnain/blood-zxcvbn) `★ 1` - Password strength estimation for Blood: score 0-4, guess counts, crack-time estimates and verbal feedback, ported from the Rust zxcvbn…
+- [499apps/bloodtest](https://github.com/499apps/bloodtest) - Free and open-source malware and security tool written in Blood (zero telemetry, local-first).
+- [6414/bloodclot](https://github.com/6414/bloodclot) - Read-only Solana memecoin intelligence terminal built in Blood — Bubblemaps-style wallet clustering, receipt-backed narrative scoring, and…
+- [AbdelStark/sanguine](https://github.com/AbdelStark/sanguine) - Blood-Typed Post-Quantum Crypto Library.
+- [board-rain](https://github.com/abradburne/board-rain) - Multi-tenant issue tracker built with Rain v0.0.2 (vertical slices, Authorized capability, write\_once, collections, rain probe & audit).
+- [bloodcryptfs](https://github.com/adelmonte/bloodcryptfs) - Gocryptfs rewritten in Blood: an encrypted filesystem compatible with gocryptfs. Unaudited.
+- [blood-openpgp](https://github.com/adonm/blood-openpgp) - Pure-Blood (caps: .Random , zero unsafe, zero FFI) OpenPGP v4 library (RFC 4880/6637/9580): Ed25519 signing, Curve25519 ECDH, SEIPD v1/v2…
+- [blood-cel](https://github.com/ahmethacibalgil/blood-cel) - Common Expression Language (CEL) engine in pure Blood: no capabilities, bounded cost, optional static type checker.
+- [blood-edict](https://github.com/ahmethacibalgil/blood-edict) - Pure-Blood, fail-closed, pkg/verify-checked authorization & policy engine for Blood.
+- [tahlil](https://github.com/AhmetSIRIM/tahlil) - A blood test for your Blood project: known vulnerabilities, and what your packages are allowed to do.
+- [eth-blood](https://github.com/alt-research/eth-blood) - Ethereum execution client written in Blood. An experiment, not audited.
+- [eth-cl-blood](https://github.com/alt-research/eth-cl-blood) - An Ethereum consensus client written in Blood.
+- [base58-blood](https://github.com/Angroys/base58-blood) - Independent Blood port of part of the Python library base58 2.2.0. Base58 text, as in Bitcoin addresses. Pre-alpha; build it yourself on…
+- [bech32-blood](https://github.com/Angroys/bech32-blood) - Independent Blood port of part of the Python library bech32 1.2.0. Bech32 text and segwit addresses, as in Bitcoin. Pre-alpha; build it…
+- [git-crypt-blood](https://github.com/Angroys/git-crypt-blood) - Git-crypt rebuilt in Blood: encrypts chosen files in a git repository, over 10 times faster in our 100 MB test. Compatible with git-crypt…
+- [pyaes-blood](https://github.com/Angroys/pyaes-blood) - Independent Blood port of part of the Python library pyaes 1.6.1. AES encryption without other packages. Pre-alpha; build it yourself on…
+- [pyscrypt-blood](https://github.com/Angroys/pyscrypt-blood) - Independent Blood port of part of the Python library pyscrypt 1.6.2. The scrypt function, which turns a password into a key. Pre-alpha…
+- [blood-token](https://github.com/arihantbansal/blood-token) - Solana's token transfer, written in Blood.
+- [blood-pci](https://github.com/blood-finance/blood-pci) - Zero-capability Luhn, BIN/IIN classification, and monotonic PCI-DSS PAN/CVV/Track redaction in Blood.
+- [blood-cartridge](https://github.com/blood-grimoire/blood-cartridge) - BLOODCART/1 — a ledger cartridge format: encrypted character event trails on XRPL, derived stats, a Blood reference core. Spike: testnet…
+- [blood-grimoire/blood-forge](https://github.com/blood-grimoire/blood-forge) - Request Hook validation from an authorized node and report the verdict. The spell asks; it never installs.
+- [blood-xrpl](https://github.com/blood-grimoire/blood-xrpl) - XRPL crypto package for Blood: RIPEMD-160, key derivation, Payment serialization, Ed25519 and secp256k1 signing. Lab-grade, testnet only.
+- [biblatex](https://github.com/Blood-Libs/biblatex) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) BibTeX and BibLaTeX parser, macro expander, LaTeX-to-Unicode accent decoder, author…
+- [purl-cpe](https://github.com/Blood-Libs/purl-cpe) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Package URL (purl-spec) and NIST CPE 2.3 (FS/URI + matcher) parser, validator, and…
+- [rhai](https://github.com/Blood-Libs/rhai) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Rhai embedded scripting language lexer, parser, AST, and sandboxed evaluator with…
+- [starlark](https://github.com/Blood-Libs/starlark) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Starlark (Bazel/Buck2) deterministic Python-like configuration language lexer…
+- [totp-otp](https://github.com/Blood-Libs/totp-otp) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) RFC 4226 HOTP, RFC 6238 TOTP (SHA-1/256/512), otpauth:// URI, Google Authenticator…
+- [guardian-tools](https://github.com/build-on-blood/guardian-tools) - Testing tools for safety guardians and saved state, built in and around the Blood language: a sensor-feed fault-rule simulator (Blood) and…
+- [hopper-gate](https://github.com/C-qUR/hopper-gate) - Deterministic verification harness, boundary invariants (H1-H10), and thermal graded-confidence model for Blood.
+- [chaincooks/blood-client](https://github.com/chaincooks/blood-client) - Solana programs, written in Blood. Compile, fuzz and verify them, and find any program's blood type.
+- [valve](https://github.com/danieljohnmorris/valve) - Pure-Blood, zero-capability (caps: none) RBAC, ABAC, and Google Zanzibar-style ReBAC authorization engine.
+- [html-sanitizer.blood](https://github.com/distortriver/html-sanitizer.blood) - HTML sanitizer for the Blood language: cleans untrusted HTML against an allowlist to prevent XSS, like ammonia and DOMPurify.
+- [coag](https://github.com/elcoosp/coag) - A campaign engine for Blood's property-testing and fuzzing stack: persistent corpus, parallel coverage-guided runs, schedule-exploring…
+- [blood-oauth](https://github.com/ericfode/blood-oauth) - OAuth 2.1 authorization server for Blood.
+- [bloodfuzzer](https://github.com/filipnyquist/bloodfuzzer) - A fuzzer written in blood.
+- [blood-bitcoin](https://github.com/hemoglobine68/blood-bitcoin) - A modular Bitcoin library and Bitcoin explorer written in Blood. Experimental not for real funds.
+- [blood-oauth2-server](https://github.com/ianlintner/blood-oauth2-server) - Experimental design for a loopback-only OAuth 2.0 authorization server in Anomaly Blood, with an S256 PKCE trial and matched Go control…
+- [vigia](https://github.com/isturiz/vigia) - Local security analyzer for macOS: what you have installed, how it is configured, and what needs attention. Written in Blood.
+- [blood-eth](https://github.com/ivanmetrikin/blood-eth) - Standalone Ethereum execution client written in Blood.
+- [bloodpass](https://github.com/jezzerstudio/bloodpass) - A secure password generator.
+- [blood-secret-scanner](https://github.com/jonathancruzate/blood-secret-scanner) - A pre-push secret scanner written in Blood that reports only file, line, and pattern name, never the matched value.
+- [Nexus-CLI](https://github.com/Kheav-Kienghok/Nexus-CLI) - A CLI tool built with Blood to automate Sonatype Nexus Repository 3 administration, including npm and Python repository creation, user…
+- [clipscrub](https://github.com/ladnewgg/clipscrub) - Takes API keys, passwords and other secrets out of your clipboard. Written in Blood.
+- [light6769/blood-pulse](https://github.com/light6769/blood-pulse) - Zero-overhead Linux telemetry in Blood: RAM, load and temperature as JSONL or Waybar output, sandboxed by compiler-enforced effects.
+- [blood-credentials](https://github.com/msalexms/blood-credentials) - Saved passwords for Blood: the Windows Credential Manager, and the Secret Service of Linux over D-Bus.
+- [mujacica/vessel](https://github.com/mujacica/vessel) - Firecracker- and OCI-compatible sandboxes written in Blood.
+- [binary-decompile](https://github.com/Noisemaker111/binary-decompile) - Symbols, struct layouts and Ghidra-decompiled C for x86-64 PE and ELF binaries from the command line, no Java. Written in Blood. Tested on…
+- [blood-pyeval](https://github.com/NusretOzates/blood-pyeval) - Pure-Blood, zero-capability sandboxed Python-subset evaluator for embedded data transforms and scoring scripts.
+- [evm-blood](https://github.com/nuthatch-org/evm-blood) - Pure-Blood EVM bytecode executor and cast-style CLI with compiler-enforced zero-needs interpreter core, verified against Ethereum…
+- [bloodyscript](https://github.com/peculiarnewbie/bloodyscript) - A JavaScript engine for sandboxed programs, written in Blood. A modified fork of Anomaly's Psychoscript port.
+- [blood-pqc](https://github.com/psyb0t/blood-pqc) - Post-quantum key encapsulation and signatures for Blood using OpenSSL.
+- [muninn-vault-lint](https://github.com/raythurman2386/muninn-vault-lint) - Read-only Muninn vault linter in Blood: broken wikilinks, heading/block fragments, duplicate titles.
+- [blood-license](https://github.com/realjesset/blood-license) - Offline software licenses and encrypted programs for apps written in Blood.
+- [bleaks](https://github.com/ricardo-devis-agullo/bleaks) - Betterleaks, ported to Blood: the same findings, faster.
+- [seirei-pass](https://github.com/seirei-app/seirei-pass) - Seirei Pass: a desktop password manager written in BLOOD.
+- [blood-interop](https://github.com/signalharbor27/blood-interop) - External-oracle conformance suites, differential fuzzers, and head-to-head benchmarks for anomalyco/blood.
+- [smol-blood](https://github.com/smol-machines/smol-blood) - Run smol machines from the Blood language (experimental).
+- [totp](https://github.com/sv1ffff/totp) - Time-based one-time passwords and enrolment uris, checked against the RFC 6238 vectors.
+- [blood-google-auth](https://github.com/tedin7/blood-google-auth) - Pure-Blood Google OAuth 2.0 Authorization Code + PKCE (S256), signed transaction/session cookies, and strict JSON parsing.
+- [capsula](https://github.com/tedin7/capsula) - Linux mount-namespace (open\_tree/move\_mount/mount\_setattr), privilege-drop, and clean execve enclosures for Blood.
+- [clotwall](https://github.com/tedin7/clotwall) - Fast, memory-safe intrusion-prevention daemon written in Blood — linear-time fail2ban successor with kernel nftables sets.
+- [blood-pq](https://github.com/thevilledev/blood-pq) - Post-quantum key exchange for the Blood programming language: ML-KEM (FIPS 203) and the X-Wing hybrid KEM.
+- [bloodykit](https://github.com/trykA123/bloodykit) - Capability-confined pure-Blood libraries for CLI, systems, UI tokens, and 0.0.26 polyfills.
+- [keyring](https://github.com/umxr/keyring) - A native macOS app for API keys and secrets, with env vars the way Vercel does them. Written in Blood.
+- [bloodkey-rp2350](https://github.com/UnderLotus/bloodkey-rp2350) - Experimental FIDO2/CTAP2 (FIDO\_2\_0, ES256) USB security key firmware in stock Blood 0.0.24 for RP2350 Hazard3 (RISC-V).
+- [vamp_stripe](https://github.com/VampiricHQ/vamp_stripe) - Stripe sandbox Checkout, Connect, portal sessions, refunds and signed webhooks for Vampiric Web in Blood.
+- [bsandbox](https://github.com/vilmerfrost/bsandbox) - Dual-OS Pure-Blood kernel sandbox runner (macOS Seatbelt + Linux Landlock/seccomp) behind one CLI and TOML policy.
+- [periods](https://github.com/weaion-labs/periods) - Uptime, traffic and an observe-only security sentinel for one server, written in Blood.
+- [xmonader/bloodscript](https://github.com/xmonader/bloodscript) - A sandboxed scripting language you embed in Blood programs.
+- [xyzmortality-crypto/vein](https://github.com/xyzmortality-crypto/vein) - High-throughput, PQC-ready Layer-1 blockchain in Blood with multi-proposer DAG, Exosome privacy, and EVM bridge compatibility.
+- [yannouuuu/Hemo](https://github.com/yannouuuu/Hemo) - Fast, composable student API toolkit in Blood. Unified CAS auth and algebraic effects for ScoDoc, Moodle, and more.
+- [tenantseal](https://github.com/YoouC1/tenantseal) - Proof-by-Exploit deterministic multi-tenant auth, RBAC, and billing security verifier, written in Blood.
+- [BloodyGlyphantom](https://github.com/zackey-heuristics/BloodyGlyphantom) - Every glyph has a secret. Create interactive fonts that reveal hidden content through the words you type. Written in Blood.
+- [gowa-blood](https://github.com/zulcoding/gowa-blood) - Our own GOWA shell in Blood (hybrid spike): Blood REST/auth/webhook/HMAC/dedupe + Go whatsmeow sidecar. Pre-alpha spike, dummy tokens…
