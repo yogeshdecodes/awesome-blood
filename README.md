@@ -5,9 +5,9 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**5,142 projects built with Blood, in one place.**
+**5,143 projects built with Blood, in one place.**
 
-[![Projects](https://img.shields.io/badge/projects-5,142-c8102e.svg)](#contents)
+[![Projects](https://img.shields.io/badge/projects-5,143-c8102e.svg)](#contents)
 [![Check](https://github.com/yogeshdecodes/awesome-blood/actions/workflows/check.yml/badge.svg)](https://github.com/yogeshdecodes/awesome-blood/actions/workflows/check.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-c8102e.svg)](CONTRIBUTING.md)
 [![Last commit](https://img.shields.io/github/last-commit/yogeshdecodes/awesome-blood?color=c8102e)](https://github.com/yogeshdecodes/awesome-blood/commits/main)
@@ -17,7 +17,7 @@
 
 [Blood](https://github.com/anomalyco/blood) is a general-purpose programming language from [Anomaly](https://anoma.ly), the team behind OpenCode. It compiles to native code and WebAssembly.
 
-This page shows every project with at least one star, most-starred first. The category pages in [`lists/`](lists) have all 5,142. **Demo** links go to the creator's own post.
+This page shows every project with at least one star, most-starred first. The category pages in [`lists/`](lists) have all 5,143. **Demo** links go to the creator's own post.
 
 **[Search the list as a map →](https://blood.yogeshdecodes.com)** Every project is one cell in a drop. Find yours.
 
@@ -35,7 +35,7 @@ This page shows every project with at least one star, most-starred first. The ca
 - [Machine Learning and Speech](#machine-learning-and-speech) (238)
 - [AI Agents and MCP](#ai-agents-and-mcp) (747)
 - [Mobile](#mobile) (90)
-- [Graphics, Video and Animation](#graphics-video-and-animation) (468)
+- [Graphics, Video and Animation](#graphics-video-and-animation) (469)
 - [Audio and Music](#audio-and-music) (100)
 - [Browsers and Scraping](#browsers-and-scraping) (130)
 - [Terminal UI](#terminal-ui) (65)
@@ -749,6 +749,7 @@ This page shows every project with at least one star, most-starred first. The ca
 - [blood-esp](https://github.com/nskier/blood-esp) `★ 8` - Bare-metal ESP32-C6 (RV32IMAC) toolchain, PAC, HAL, and hardware benchmarks for Blood.
 - [aws-waf-simulator](https://github.com/rezigned/aws-waf-simulator) `★ 8` - Visualize, test and compare AWS WAF rules in your browser.
 - [blood-kernels](https://github.com/atbender/blood-kernels) `★ 7` - Generate PTX and launch NVIDIA GPU kernels from Blood. Tested on a DGX Spark.
+- [Hemoglyph](https://github.com/Abaans/hemoglyph) `★ 6` - Icon maker that draws matching, animated icons from short text recipes and exports SVG, PNG and Lottie, with an MCP server for agents. [Demo](https://x.com/mohamed_abaan/status/2138592199755645296)
 - [taskmgr-blood](https://github.com/Hona/taskmgr-blood) `★ 6` - Native Windows 11 Task Manager replica built in Blood (pkg/ui) with a zero-GPU-DLL CPU renderer.
 - [bloodshot-fusion](https://github.com/joshp123/bloodshot-fusion) `★ 6` - Write a graphic in Blood, compile it to an editable DaVinci Resolve Fusion title or effect.
 - [saboorsarem/BloodCam](https://github.com/saboorsarem/BloodCam) `★ 6` - Native Windows screen recorder written in pure Blood (Win32 + DXGI capture, MJPEG/AVI encode, CLI + GUI).
@@ -768,6 +769,7 @@ This page shows every project with at least one star, most-starred first. The ca
 - [saieshshirodkar/bloodline](https://github.com/saieshshirodkar/bloodline) `★ 4` - GEDCOM family tree renderer. Turns .ged files into SVG trees from any starting person.
 - [bloodml](https://github.com/wundervaflja/bloodml) `★ 4` - A microGPT experiment in Blood and Metal: one GPU dispatch per nonzero-budget completion on Apple Silicon.
 - [gyrase](https://github.com/zaydiscold/gyrase) `★ 4` - Find a protein's relatives among 576,073 others in 0.03 seconds. Search, align, translate and clean up DNA and protein files, with exact…
+- [Liquid Blood](https://github.com/Abaans/liquid-blood) `★ 3` - Native liquid glass renderer for macOS and Linux that bends and lights what is behind a shape, with a command line tool and an MCP server. [Demo](https://liquidblood.abaans.dev/)
 - [pulse-blood](https://github.com/Ash20pk/pulse-blood) `★ 3` - A complete animated UI kit written in Blood: 219 pieces for forms, charts, tables, navigation, dialogs, chat and whole pages. 27 work in…
 - [bqr](https://github.com/B-Kingston/bqr) `★ 3` - Fast QR code generator for Blood: terminal, SVG and PNG, with colours, shapes and logos. Same codes as Rust's fast\_qr.
 - [diffglass](https://github.com/codeatspeed/diffglass) `★ 3` - A fast diff viewer that looks past formatting and shows the real edits. Native Mac window, or your browser. Written in Blood.
@@ -889,9 +891,8 @@ This page shows every project with at least one star, most-starred first. The ca
 - [blood-stellar](https://github.com/yoshi-taka/blood-stellar) `★ 1` - Stellar Defense (1983) in Blood: the compiler infers every turn, animation and score from types.
 - [zero-errors-one-bite](https://github.com/Yuozas/zero-errors-one-bite) `★ 1` - 0 errors. 1 bite. A 20 second film with sound, computed by one program written in Blood. Luna dances, the moon gets bitten.
 - [BloodVessel](https://github.com/z99wE/BloodVessel) `★ 1` - Native container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256, verified rootfs…
-- [Hemoglyph](https://github.com/Abaans/hemoglyph) - Icon maker that draws matching, animated icons from short text recipes and exports SVG, PNG and Lottie, with an MCP server for agents. [Demo](https://x.com/mohamed_abaan/status/2138592199755645296)
 
-**[See all 468 in Graphics, Video and Animation →](lists/graphics-video-and-animation.md)**
+**[See all 469 in Graphics, Video and Animation →](lists/graphics-video-and-animation.md)**
 
 [Back to contents](#contents)
 
