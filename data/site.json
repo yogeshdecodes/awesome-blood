@@ -50,6 +50,7 @@
 ["tobi/try-blood", "try-blood", "An inline fuzzy picker for ephemeral workspaces, written in Blood. Native and dual-architecture Cosmopolitan builds.", 121, 20, "https://x.com/tobi/status/2138100870331912233", 10, "2026-12-29"],
 ["AidenGeunGeun/Vein", "Vein", "Offline transcription app for the Mac.", 120, 3, "https://x.com/VibeCodeAiden/status/2137150689180835863", 5, "2026-12-26"],
 ["BenGFly/retina", "Retina", "GPU path tracer for animated films.", 118, 6, "https://x.com/BenGFly_/status/2135835810184228875", 9, "2026-12-23"],
+["blooplabs-ai/rea-bloodshot", "Rea Bloodshot", "Rebuilds a video as an editable Bloodshot scene, then checks it frame by frame.", 118, 6, "", 0, "2026-12-26"],
 ["rselbach/reel", "reel", "Simple demo recorder.", 118, 23, "", 0, "2026-01-01"],
 ["pondpilot/flowscope", "flowscope", "Privacy-first SQL lineage engine. Analyze SQL queries in the browser. Supports PostgreSQL, Snowflake, BigQuery, DuckDB and more.", 113, 11, "", 0, "2025-11-25"],
 ["tuancookiez-hub/bone-native", "Bone Native", "iPhone and Android apps that use the phone's own views.", 111, 5, "", 6, "2026-12-25"],

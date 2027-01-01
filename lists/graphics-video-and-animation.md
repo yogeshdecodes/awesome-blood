@@ -1,12 +1,13 @@
 # Graphics, Video and Animation
 
-527 projects, most-starred first. [Back to Awesome Blood](../README.md).
+528 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
 - [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) `★ 8,581` - Film studio where every scene is code.
 - [anomalyco/bleed](https://github.com/anomalyco/bleed) `★ 1,216` - A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account. [Demo](https://x.com/ryanvogel/status/2137905928234029294)
 - [bloodmotion](https://github.com/bikinmotion/bloodmotion) `★ 491` - Renders HTML animations to video without a browser.
 - [smear](https://github.com/alecharmon/smear) `★ 360` - Audio and video tools in Blood with an FFmpeg-compatible command line for macOS and Linux. [Demo](https://x.com/alecharmon/status/2138082357391638889)
 - [Retina](https://github.com/BenGFly/retina) `★ 118` - GPU path tracer for animated films. [Demo](https://x.com/BenGFly_/status/2135835810184228875)
+- [Rea Bloodshot](https://github.com/blooplabs-ai/rea-bloodshot) `★ 118` - Rebuilds a video as an editable Bloodshot scene, then checks it frame by frame.
 - [bbox3d](https://github.com/Joseluk/bbox3d) `★ 89` - 3D physics engine with joints, ragdolls and falling cities. [Demo](https://x.com/Joseluk/status/2136839470121124293)
 - [BloodGrip](https://github.com/IchoTolotos/bloodgrip) `★ 82` - Handheld-style camera moves for Bloodshot films.
 - [bgpu](https://github.com/Joseluk/bgpu) `★ 82` - A cross-platform, safe, pure-Blood graphics API.

@@ -696,6 +696,12 @@
       "name": "Bloath",
       "description": "Proves that an optimized rewrite still does what the simple version did.",
       "category": "Developer Tools"
+    },
+    {
+      "repo": "blooplabs-ai/rea-bloodshot",
+      "name": "Rea Bloodshot",
+      "description": "Rebuilds a video as an editable Bloodshot scene, then checks it frame by frame.",
+      "category": "Graphics, Video and Animation"
     }
   ],
   "exclude": [
