@@ -617,6 +617,13 @@
       "repo": "ItIsCuthNotCup/bloodbag",
       "demo": "https://x.com/ItsCuthulhu/status/2137604285655286240",
       "category": "AI Agents and MCP"
+    },
+    {
+      "repo": "Abaans/liquid-blood",
+      "name": "Liquid Blood",
+      "description": "Native liquid glass renderer for macOS and Linux that bends and lights what is behind a shape, with a command line tool and an MCP server.",
+      "category": "Graphics, Video and Animation",
+      "demo": "https://liquidblood.abaans.dev/"
     }
   ],
   "exclude": [
