@@ -50,6 +50,8 @@ Wrong category or description? Add a corrected entry for that repository to `dat
 
 ## Refresh the data
 
+This runs every day on its own. To do it by hand:
+
 ```sh
 python3 scripts/build.py --refresh
 ```

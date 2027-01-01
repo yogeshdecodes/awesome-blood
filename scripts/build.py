@@ -17,6 +17,7 @@ MIN_LINES = 50        # Blood code lines a project needs
 MAX_SHARED = 0.8      # skip repos that are mostly a copy of a repo with as many stars or more
 MIN_SHARE = 0.5       # share of code that must be Blood...
 MIN_SHARE_NAMED = 0.1  # ...or this much, if the name or description mentions Blood
+MIN_KEPT = 0.9        # stop a refresh that would drop more than a tenth of the list
 README_STARS = 1      # stars needed for the README; lists/ has everything
 
 # First match wins, so the specific categories come before the broad ones.
@@ -120,6 +121,8 @@ def refresh():
             before = 0                  # created since the last snapshot, so every star is new
         if before is not None:
             p["was"] = before
+    if len(out) < len(old) * MIN_KEPT:
+        sys.exit(f"The feed looks incomplete: {len(out):,} projects, down from {len(old):,}. Nothing was changed.")
     save(out.values(), feed["date"], since)
 
 
