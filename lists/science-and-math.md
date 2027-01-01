@@ -1,19 +1,23 @@
 # Science and Math
 
-44 projects, most-starred first. [Back to Awesome Blood](../README.md).
+52 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
-- [Backplane-eCAD](https://github.com/BackplaneWorks/Backplane-eCAD) `★ 87` - Board and schematic ECAD engine written in Blood with a native Rust GPUI editor, compatible with KiCad files.
-- [BloodGeo](https://github.com/mukhlisakb/BloodGeo) `★ 4` - A native-first geospatial computing library written in Blood, designed for high-performance raster processing, vector geometry, spatial…
+- [Backplane-eCAD](https://github.com/BackplaneWorks/Backplane-eCAD) `★ 88` - Board and schematic ECAD engine written in Blood with a native Rust GPUI editor, compatible with KiCad files.
+- [BloodGeo](https://github.com/mukhlisakb/BloodGeo) `★ 5` - A native-first geospatial computing library written in Blood, designed for high-performance raster processing, vector geometry, spatial…
 - [blood-ports](https://github.com/Kyza/blood-ports) `★ 2` - Pure-logic crates ported to Blood: hashers, text, unicode, codecs, formats and math.
 - [wordle-solver](https://github.com/saieshshirodkar/wordle-solver) `★ 2` - Wordle solver in Blood with a precomputed optimal decision tree.
-- [blood-finance](https://github.com/dpraanav558-glitch/blood-finance) `★ 1` - Finance that shows its work, for Blood: loans, interest, returns, depreciation and totals with every step.
+- [antonarhipov/plasma](https://github.com/antonarhipov/plasma) `★ 1` - A constraint solver for planning problems (shift scheduling, school timetabling, routing) in the Blood language, modelled on Timefold…
+- [bloodwire](https://github.com/bernaferrari/bloodwire) `★ 1` - Native digital circuit editor and simulator written in Blood.
+- [dpraanav558-glitch/blood-finance](https://github.com/dpraanav558-glitch/blood-finance) `★ 1` - Finance that shows its work, for Blood: loans, interest, returns, depreciation and totals with every step.
 - [phall1/bmatrix](https://github.com/phall1/bmatrix) `★ 1` - Cmatrix, remade in Blood.
 - [blood-ontology](https://github.com/thevilledev/blood-ontology) `★ 1` - RDF, SPARQL 1.1 and OWL 2 RL engine written in Blood.
 - [blood-unicode-segmentation](https://github.com/Zul-Qarnain/blood-unicode-segmentation) `★ 1` - Grapheme cluster, word and sentence boundaries for Blood, ported from the Rust unicode-segmentation crate 1.14.0 (Unicode 18.0.0, UAX #29)…
 - [blood-compute-graph](https://github.com/0xZKnw/blood-compute-graph) - Compute DAG planning in Blood with topological scheduling, lifetime-based scratch reuse and memory budgets.
 - [blood-quant](https://github.com/0xZKnw/blood-quant) - Grouped low-bit quantization in Blood: symmetric and affine packing, dequantization and packed matrix-vector products.
 - [bloodbigint](https://github.com/1rayhan-r/bloodbigint) - Arbitrary-precision signed integers for Blood: add, sub, mul, divmod, pow, gcd, decimal strings — pure Blood, exact, zero deps.
-- [antonarhipov/plasma](https://github.com/antonarhipov/plasma) - A constraint solver for planning problems (shift scheduling, school timetabling, routing) in the Blood language, modelled on Timefold…
+- [plasma-typology](https://github.com/adelvillar1/plasma-typology) - Plasma typology (L1 pure) u2014 pure building-typology resolver: Overture class/subtype + OSM building tag + landuse/height band u2192…
+- [plantflow](https://github.com/adeniyibjnr-prog/plantflow) - Steady-state material balance simulator for chemical processes, written in Blood.
+- [geoblood](https://github.com/ahmadrayz007/geoblood) - Geospatial tools, written in Blood. Pre-alpha experiment.
 - [blood-exchange](https://github.com/blood-finance/blood-exchange) - Deterministic, zero-float Cash Equities (OUCH/ITCH) & Perpetual Futures (SBE/Margin) reference exchange in Blood composing 7 caps:none…
 - [blood-finance/blood-fx](https://github.com/blood-finance/blood-fx) - Zero-float scaled integer FX conversion, multi-mode rounding, and exact rational multi-hop triangulation in Blood.
 - [blood-itch](https://github.com/blood-finance/blood-itch) - Zero-capability Nasdaq TotalView-ITCH 5.0 binary market-data codec and MoldUDP64 framer in Blood (caps: none).
@@ -24,10 +28,14 @@
 - [blood-sbe](https://github.com/blood-finance/blood-sbe) - Zero-capability FIX SBE v1.0 little-endian wire codec (CME MDP 3.0 groupSize8Byte, null sentinels, forward-compat evolution) in Blood.
 - [blood-grimoire/blood-flow](https://github.com/blood-grimoire/blood-flow) - Read an automated market maker's state — its pools, liquidity, and trading fee — and return it in a normalized shape.
 - [blood-scale](https://github.com/blood-grimoire/blood-scale) - Convert XRP and drops without floating-point errors. Integer math only.
-- [geo-rstar](https://github.com/Blood-Libs/geo-rstar) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) 2D geospatial algorithms, WGS84 geodesics, GeoJSON/WKT, and R\*-tree spatial index.
-- [noodles-bio](https://github.com/Blood-Libs/noodles-bio) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) bioinformatics standard parsers & writers: FASTA, FASTQ (Phred), VCF 4.3, GFF3, BED…
-- [Blood-Libs/raft](https://github.com/Blood-Libs/raft) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) sans-I/O Raft distributed consensus state machine (PreVote, Joint Consensus…
-- [shapefile-dbf](https://github.com/Blood-Libs/shapefile-dbf) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) ESRI Shapefile (.shp/.shx) all 14 ShapeTypes + dBASE III/IV/VFP (.dbf) 9 field types…
+- [geo-rstar](https://github.com/Blood-Libs/geo-rstar) - 2D geospatial algorithms, WGS84 geodesics, GeoJSON/WKT, and R\*-tree spatial index.
+- [gerber-pcb](https://github.com/Blood-Libs/gerber-pcb) - Zero-alloc RS-274X / Gerber X2 PCB manufacturing CAM codec: streaming commands, aperture macros, arc bounding boxes, graphics state…
+- [netcdf-cdf](https://github.com/Blood-Libs/netcdf-cdf) - Zero-alloc Unidata NetCDF-3 Classic (CDF-1) & 64-bit Offset (CDF-2) scientific N-D array codec: all 6 types, UNLIMITED records…
+- [noodles-bio](https://github.com/Blood-Libs/noodles-bio) - Bioinformatics standard parsers & writers: FASTA, FASTQ (Phred), VCF 4.3, GFF3, BED, and SAM/CIGAR.
+- [ntp-wire](https://github.com/Blood-Libs/ntp-wire) - Zero-alloc RFC 5905 NTPv3/NTPv4, RFC 7822 Extension Fields & RFC 8915 NTS wire codec: Q32.32/Q16.16 time, offset/delay math, KoD…
+- [Blood-Libs/raft](https://github.com/Blood-Libs/raft) - Sans-I/O Raft distributed consensus state machine (PreVote, Joint Consensus, ReadIndex, Snapshots, deterministic cluster simulator).
+- [shapefile-dbf](https://github.com/Blood-Libs/shapefile-dbf) - ESRI Shapefile (.shp/.shx) all 14 ShapeTypes + dBASE III/IV/VFP (.dbf) 9 field types reader, writer & zero-alloc streaming parsers.
+- [wkt-wkb](https://github.com/Blood-Libs/wkt-wkb) - OGC Simple Features WKT/EWKT and ISO/PostGIS WKB/EWKB geospatial codecs with GeoJSON bridge.
 - [plume](https://github.com/Darth-Knoppix/plume) - A smoke simulation written in Blood lang.
 - [blood-libs](https://github.com/docdailey/blood-libs) - Libraries written in Blood, starting with a native mixed-integer linear solver.
 - [bloody-letters](https://github.com/EntasisLabs/bloody-letters) - A blood package for grapheme.
@@ -41,8 +49,8 @@
 - [cadical-blood](https://github.com/paperbenni-bot/cadical-blood) - CDCL SAT solver written in Blood, a memory-safe port of CaDiCaL.
 - [keylens](https://github.com/qianorbit/keylens) - Audit Excel business-key joins and modeled quantity-price discrepancies. Native Blood engine, exact source-cell evidence, scalable…
 - [rastreus/strata](https://github.com/rastreus/strata) - A 1-bit RPG written in Blood.
-- [blood-algebra](https://github.com/senegrom/blood-algebra) - Exact algebra for the language Blood: fractions, letters, roots and functions.
 - [BFont](https://github.com/six-tech/BFont) - Pure-Blood OpenType/AAT font shaping, WOFF1/2, SFNT/TTC, glyf/CFF outlines, and math typography library.
 - [taylorlowery/blood-matrix](https://github.com/taylorlowery/blood-matrix) - A matrix client for linux, written in Blood by Gemini.
+- [bpipe](https://github.com/tbrz-02/bpipe) - O(1)-RAM streaming NDJSON processor in Blood (~387 MB/s, 2 MB RSS, zero-f64 exact i64 math).
 - [zachgrayio/blood-editor](https://github.com/zachgrayio/blood-editor) - Multiline UTF-8 editing with grapheme selection, cell wrapping and undo for Blood.
 - [blood-glyphs](https://github.com/zachgrayio/blood-glyphs) - Rasterize shaped graphemes into RGBA bitmaps using Linux system fonts from Blood.

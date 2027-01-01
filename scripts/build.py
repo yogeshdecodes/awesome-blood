@@ -92,6 +92,11 @@ def refresh():
     old = {p["repo"].lower(): p for p in load("projects.json")["projects"]}
     curated = {p["repo"].lower() for p in load("curated.json")["projects"]}
     stars = {r["name"].lower(): r["stars"] for r in feed["repos"]}
+    last = load("projects.json")
+    # Growth is measured from the previous day's snapshot, however often this runs.
+    new_day = feed["date"] > last["date"]
+    since = last["date"] if new_day else last.get("since", last["date"])
+    was = {k: p["stars"] if new_day else p.get("was") for k, p in old.items()}
     out = {}
     for r in feed["repos"]:
         shared = r["sharedLines"] / max(r["lines"], 1)
@@ -104,17 +109,42 @@ def refresh():
                 continue
         prev = old.get(r["name"].lower(), {})
         out[r["name"].lower()] = {"repo": r["name"], "description": r["description"] or "", "stars": r["stars"],
-                                  "category": prev.get("category") or categorize(r["name"], r["description"] or "")}
-    for key, p in old.items():      # projects the feed doesn't track
-        if p.get("extra"):
-            out.setdefault(key, p)
-    save(out.values(), feed["date"])
+                                  "category": prev.get("category") or categorize(r["name"], r["description"] or ""),
+                                  "created": r["createdAt"][:10]}
+    extra = {k: p for k, p in old.items() if p.get("extra") and k not in out}
+    out.update(from_github(extra))      # projects the feed doesn't track
+    for key, p in out.items():
+        p.pop("was", None)
+        before = was.get(key)
+        if before is None and p.get("created", "") >= since:
+            before = 0                  # created since the last snapshot, so every star is new
+        if before is not None:
+            p["was"] = before
+    save(out.values(), feed["date"], since)
 
 
-def save(projects, date):
+def from_github(projects):
+    """Update stars with the GitHub CLI. Without it, keep what we have."""
+    out, keys = dict(projects), list(projects)
+    for i in range(0, len(keys), 80):
+        batch = keys[i:i + 80]
+        q = " ".join("r%d: repository(owner: %s, name: %s) { stargazerCount createdAt }" %
+                     (n, *map(json.dumps, projects[k]["repo"].split("/", 1))) for n, k in enumerate(batch))
+        try:
+            run = subprocess.run(["gh", "api", "graphql", "-f", "query={" + q + "}"], capture_output=True, text=True, timeout=60)
+            found = json.loads(run.stdout)["data"]
+        except (OSError, ValueError, KeyError, TypeError, subprocess.TimeoutExpired):
+            continue
+        for n, k in enumerate(batch):
+            if found.get(f"r{n}"):
+                out[k] = {**projects[k], "stars": found[f"r{n}"]["stargazerCount"], "created": found[f"r{n}"]["createdAt"][:10]}
+    return out
+
+
+def save(projects, date, since):
     rows = sorted(projects, key=lambda p: (-p["stars"], p["repo"].lower()))
     body = ",\n".join("  " + json.dumps(p, ensure_ascii=False) for p in rows)
-    (ROOT / "data" / "projects.json").write_text(f'{{"date": "{date}", "projects": [\n{body}\n]}}\n')
+    (ROOT / "data" / "projects.json").write_text(f'{{"date": "{date}", "since": "{since}", "projects": [\n{body}\n]}}\n')
 
 
 def entries():
@@ -178,13 +208,16 @@ def render():
 
 
 def site_data(cats, date):
-    """Everything the website shows, one compact row per project, most-starred first."""
+    """Everything the website shows, one compact row per project, most-starred first:
+    repo, name, text, stars, category, demo, stars gained since the last snapshot, creation date."""
     names = list(cats)
     rows = [[p["repo"], p.get("name") or p["repo"].split("/")[1], re.sub(r"\\([*_])", r"\1", p["text"]),
-             p["stars"], names.index(c), p.get("demo", "")] for c, ps in cats.items() for p in ps]
+             p["stars"], names.index(c), p.get("demo", ""),
+             p["stars"] - p.get("was", p["stars"]), p.get("created", "")] for c, ps in cats.items() for p in ps]
     rows.sort(key=lambda r: (-r[3], r[0].lower()))
     body = ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows)
-    return f'{{"date": "{date}", "categories": {json.dumps(names)}, "projects": [\n{body}\n]}}\n'
+    since = load("projects.json").get("since", date)
+    return f'{{"date": "{date}", "since": "{since}", "categories": {json.dumps(names)}, "projects": [\n{body}\n]}}\n'
 
 
 def main():

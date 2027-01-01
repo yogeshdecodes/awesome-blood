@@ -1,42 +1,50 @@
 # Command Line Tools
 
-147 projects, most-starred first. [Back to Awesome Blood](../README.md).
+169 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
-- [tobi/try-blood](https://github.com/tobi/try-blood) `★ 111` - An inline fuzzy picker for ephemeral workspaces, written in Blood. Native and dual-architecture Cosmopolitan builds. [Demo](https://x.com/tobi/status/2138100870331912233)
-- [Blood Transfusion](https://github.com/robzilla1738/blood-transfusion) `★ 59` - Sends encrypted files between computers with a short code.
-- [Blood Bank](https://github.com/arxhr007/blood-bank) `★ 27` - Hundreds of everyday command-line tools rewritten in Blood.
+- [tobi/try-blood](https://github.com/tobi/try-blood) `★ 121` - An inline fuzzy picker for ephemeral workspaces, written in Blood. Native and dual-architecture Cosmopolitan builds. [Demo](https://x.com/tobi/status/2138100870331912233)
+- [IchoTolotos/capillary](https://github.com/IchoTolotos/capillary) `★ 63` - A fast and efficient geocoder written in blood.
+- [Blood Transfusion](https://github.com/robzilla1738/blood-transfusion) `★ 62` - Sends encrypted files between computers with a short code.
+- [Blood Bank](https://github.com/arxhr007/blood-bank) `★ 31` - Hundreds of everyday command-line tools rewritten in Blood.
 - [blsd](https://github.com/stolinski/blsd) `★ 24` - A fast, ultra-low-memory lsd replacement written in Blood (5.8x smaller, 7-42x faster, up to 12x less RAM).
-- [IchoTolotos/capillary](https://github.com/IchoTolotos/capillary) `★ 12` - A fast and efficient geocoder written in blood.
 - [kajji](https://github.com/eliaskc/kajji) `★ 11` - A simple terminal interface for jj.
 - [onnxrt-blood](https://github.com/spinualexandru/onnxrt-blood) `★ 6` - Run ONNX models locally on the CPU with a native Blood library and command-line tool.
 - [magic-shell](https://github.com/designxdevelop/magic-shell) `★ 4` - Type what you mean, execute what you need.
 - [brep](https://github.com/maria-rcks/brep) `★ 4` - Grep and find, but faster.
 - [ale0aranda/vein](https://github.com/ale0aranda/vein) `★ 3` - A lightweight utility library for Blood, providing ergonomic abstractions over common system operations.
 - [bled](https://github.com/Tech-Matt/bled) `★ 3` - A stupidly fast text editor built in Blood.
+- [sigmaker](https://github.com/ck0i/sigmaker) `★ 2` - Fast, standalone signature generator for PE, ELF and Mach-O files, in Blood.
 - [BloodExpress](https://github.com/EdwardJoke/BloodExpress) `★ 2` - Blood Express — a fast, single-binary file sharing server written in Blood.
 - [sherlock-blood](https://github.com/irazasyed/sherlock-blood) `★ 2` - Sherlock Blood: Blazing fast username searcher.
 - [kilwizac/TypeO](https://github.com/kilwizac/TypeO) `★ 2` - Clean-room pure-Blood CAD exchange tool for native SOLIDWORKS files (.SLDPRT, .SLDASM, .SLDDRW) - STEP AP242/AP214, glTF/GLB, STL, OBJ…
 - [ir](https://github.com/medmo13/ir) `★ 2` - Infrarouge (ir) — A fast, 2.89 MiB Python package & environment manager written in Blood. uv is ultraviolet; ir is infrarouge.
-- [veingrep](https://github.com/WickedSoftworks/veingrep) `★ 2` - Vg: a fast, ripgrep-style search tool written in Blood.
+- [veingrep](https://github.com/WickedSoftworks/veingrep) `★ 2` - Vg: a ludicrously fast, ripgrep-style search tool written in Blood.
+- [bloody-code](https://github.com/youssuf-abdulaziz/bloody-code) `★ 2` - Stupidly fast code editor that you already know. Written in Blood.
+- [fetch-mix-cli](https://github.com/alexgorbatchev/fetch-mix-cli) `★ 1` - CLI for fetching all tracks from a DJ mix.
 - [aperturerobotics/blood-cli](https://github.com/aperturerobotics/blood-cli) `★ 1` - Beautiful and expressive CLI library for Blood inspired by Go's urfave/cli.
-- [sigmaker](https://github.com/ck0i/sigmaker) `★ 1` - Fast, standalone signature generator for PE, ELF and Mach-O files, in Blood.
 - [atria](https://github.com/dylbradley/atria) `★ 1` - Actors for Blood. Private state, one message at a time, and a tool that finds the order that breaks them.
+- [laravel-blood](https://github.com/fefo-p/laravel-blood) `★ 1` - Laravel Bloodline installer and framework payload: install laravel-blood, then fetch the framework from this public repository.
 - [GitmanIII/haven](https://github.com/GitmanIII/haven) `★ 1` - Wallhaven wallpaper manager for Omarchy — per-display, format-true masonry, written in Blood + Quickshell.
+- [tla-blood](https://github.com/jidohyun/tla-blood) `★ 1` - Native TLA+ model checker written in Blood with two-tier bit-packed BFS and TLC-compatible CLI.
 - [uuix-blood](https://github.com/krthr/uuix-blood) `★ 1` - A tiny, fast UUID v4 generator for Blood (port of krthr/uuix).
 - [bleedhix](https://github.com/kulmicas/bleedhix) `★ 1` - A modal terminal editor written in Blood.
 - [bsh](https://github.com/maria-rcks/bsh) `★ 1` - A shell that runs bash scripts.
 - [martinvd/bloodline](https://github.com/martinvd/bloodline) `★ 1` - Counts lines of code, fast.
 - [rbobillot/pulse](https://github.com/rbobillot/pulse) `★ 1` - Fast, lightweight actors for Blood. Private state, a mailbox, one message at a time: one actor or a million, on a handful of threads.
 - [ICMMon-BLOOD](https://github.com/rh1gmus/ICMMon-BLOOD) `★ 1` - It's fast! it's a clone or fork of ICMMon-Go, built in Blood.
+- [saboorsarem/blood-linux](https://github.com/saboorsarem/blood-linux) `★ 1` - Pure-Blood Linux userspace tools: bls, bcat, becho, bstat, benv, buname, bsleep, btrue, bfalse.
 - [progress_bar](https://github.com/satyakwok/progress_bar) `★ 1` - Progress bars and spinners for the terminal, for Blood.
 - [duplotrain](https://github.com/senegrom/duplotrain) `★ 1` - Model LEGO DUPLO train track and find closed layouts that loop nicely.
 - [smrdotgg/bsed](https://github.com/smrdotgg/bsed) `★ 1` - GNU sed, rewritten in Blood: same scripts, same output.
 - [bsort](https://github.com/smrdotgg/bsort) `★ 1` - GNU sort, rewritten in Blood: same output, less waiting.
 - [blood-incantation](https://github.com/thevilledev/blood-incantation) `★ 1` - Algorithms, data structures, and CLI tools in pure Blood.
 - [boltterm](https://github.com/umararshad4/boltterm) `★ 1` - BoltTerm · a native terminal for Apple Silicon, written in Blood.
+- [vaelshell](https://github.com/vaelworks/vaelshell) `★ 1` - VaelShell (vsh) — a C/TypeScript-flavored shell and scripting language built in Blood.
 - [blood-etl](https://github.com/VickCG/blood-etl) `★ 1` - A fast, lightweight ETL engine written in Blood. Just download the binary and run your pipelines. No extra infrastructure or expensive…
 - [vampkill](https://github.com/vonzweigbergksamuel/vampkill) `★ 1` - Find and delete node\_modules and other build folders, fast. An npkill alternative written in Blood.
 - [zer0theory/blood-matrix](https://github.com/zer0theory/blood-matrix) `★ 1` - The digital rain from The Matrix for your terminal, written in Blood.
+- [bloodstack-edge](https://github.com/0xLulzSec/bloodstack-edge) - Edge isolates for Blood Lang — run code at the edge with fast, isolated execution.
+- [keeno](https://github.com/0xqtpie/keeno) - A fast, art-directed, self-hosted 4K HDR home cinema written in Blood.
 - [bloodregex](https://github.com/1rayhan-r/bloodregex) - A small regex engine for Blood: Thompson NFA, no backtracking, classes, groups, alternation, leftmost-longest find.
 - [blood-just](https://github.com/adonm/blood-just) - Fast, pure-Blood drop-in replacement for just 1.60.0 — zero unsafe, 1.9 MB binary, 2–2.7× faster than upstream.
 - [Ahmed-Emad02/crimson](https://github.com/Ahmed-Emad02/crimson) - A fast front end for KDE System Settings, written in Blood.
@@ -44,21 +52,25 @@
 - [cli-event-stream-blood](https://github.com/alexgorbatchev/cli-event-stream-blood) - Typed, cancellable NDJSON progress events for Blood command-line programs.
 - [pasqualina-tools](https://github.com/amphetamarina/pasqualina-tools) - Pure Blood command line tools for Pasqualina models.
 - [blood-hn](https://github.com/amscotti/blood-hn) - Hacker News top stories CLI in Blood: concurrent fetches, clickable terminal titles.
+- [blood-verify](https://github.com/antoine-olivier/blood-verify) - Find leaked API keys, check DOIs/BibTeX, and emit strict SARIF 2.1.0 bug reports in pure Blood (caps: none).
 - [deseq2-blood](https://github.com/arda-sahin0/deseq2-blood) - Unofficial, fast port of DESeq2 (differential gene expression analysis) in the Blood language, with Python and R packages. Early version…
 - [bdtg](https://github.com/arobida/bdtg) - Ast grep written in blood.
 - [merger-blood](https://github.com/ascl00/merger-blood) - Blood port of the merger file merging tool.
+- [bloody-grep](https://github.com/Asurakun1/bloody-grep) - A grep implementation written in Blood.
 - [bl-suite](https://github.com/awaiden/bl-suite) - Rs-suite rewritten in Blood: nine Linux system utilities.
 - [blood-tutor](https://github.com/Benanna2019/blood-tutor) - Blood-tutor: Socratic terminal tutor in Blood, with a Convex learning track.
 - [BlindMint/blood-matrix](https://github.com/BlindMint/blood-matrix) - Terminal matrix effect and screensaver written in Blood.
 - [rune-tap](https://github.com/blood-grimoire/rune-tap) - Rune Tap — a spell of the Blood Grimoire. Self-heal, light: a recovery function that restores a tool or dataset to a known-good state from…
 - [will-of-the-necropolis](https://github.com/blood-grimoire/will-of-the-necropolis) - Will of the Necropolis — a spell of the Blood Grimoire. The failsafe at the threshold: below a declared line, damage counts less — a…
-- [unicode-text](https://github.com/Blood-Libs/unicode-text) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Unicode 18.0.0 UAX #29 segmentation, UAX #15 NFC/NFD/NFKC/NFKD normalization, and…
+- [ammonia](https://github.com/Blood-Libs/ammonia) - Zero-dep allowlist HTML5 XSS sanitizer: flat-arena DOM scrubber, 75 default tags, 25 URL schemes, mXSS namespace guards, u8x32 plain-text…
+- [deunicode](https://github.com/Blood-Libs/deunicode) - Zero-dep Unicode to pure ASCII transliterator & slug engine: block-deduped 1.11M-codepoint table (30% smaller), SIMD u8x32 ASCII fast path.
+- [unicode-text](https://github.com/Blood-Libs/unicode-text) - Unicode 18.0.0 UAX #29 segmentation, UAX #15 NFC/NFD/NFKC/NFKD normalization, and UAX #11 terminal width.
 - [bouncer](https://github.com/blood-stack/bouncer) - Restore Ubuntu login or start i3 from a text console. Standalone recovery for an experimental X11 display manager in Blood.
 - [hemo-core](https://github.com/bontempa/hemo-core) - Shared Blood utilities, interface components and snapshot tools for the Hemo suite.
 - [blood-utils](https://github.com/brattonross/blood-utils) - Personal pure-Blood CLI rewrites.
 - [BloodOBS](https://github.com/broduer/BloodOBS) - OBS recreated / ported fully to Blood: a stupidly fast language for building anything a language for building anything. with and . no…
+- [SmartBoxQ2Blood](https://github.com/buzhzGOD/SmartBoxQ2Blood) - SmartBox Q2: Blood CLI, Q2 Home (Rust) and Q2 Service via Shizuku.
 - [blood-cloc](https://github.com/caspiano/blood-cloc) - Count Lines of Code in Blood.
-- [chpetri/bloodfetch](https://github.com/chpetri/bloodfetch) - Linux fetch tool written in Blood. Your distro's logo is a glass that fills with blood as memory fills up. Runs in 0.4 ms.
 - [blood-countries](https://github.com/coreyhaines31/blood-countries) - Blood library and CLI for ISO 3166 countries and subdivisions: normalize names and codes, list states and provinces.
 - [coreyhaines31/blood-currency](https://github.com/coreyhaines31/blood-currency) - Blood library and CLI for ISO 4217 currency lookup, minor units, rounding, and locale-aware amount formatting.
 - [blood-file-types](https://github.com/coreyhaines31/blood-file-types) - Blood library and CLI that identifies a file from its leading bytes and extension and returns the MIME type.
@@ -67,26 +79,32 @@
 - [blood-slugs](https://github.com/coreyhaines31/blood-slugs) - Blood library and CLI that turns a title into a URL slug, including accents and non-Latin scripts.
 - [blood-units](https://github.com/coreyhaines31/blood-units) - Blood library and CLI that converts and formats length, mass, volume, temperature, and data sizes.
 - [AoSRollingTool-blood](https://github.com/cristopulos/AoSRollingTool-blood) - Age of Sigmar 4th Edition combat roller for the terminal, written in Blood.
+- [filefetti](https://github.com/datawizard93/filefetti) - FileFetti is a small command-line tool written in Blood that fills a directory with lots of little binary files of varying sizes.
 - [blood-text-stats](https://github.com/Davionnic/blood-text-stats) - A small Blood CLI that reports line, word, and character counts and the most common words.
 - [blood-rite](https://github.com/Dospoint0/blood-rite) - A writing utility for novels and campaigns, written in blood :).
 - [EBridgeford/bloodhound](https://github.com/EBridgeford/bloodhound) - One tool that shows as much as possible about where a compiled Rust or Blood program spends its time. Written in Blood.
+- [elCDP1/vein](https://github.com/elCDP1/vein) - A simple terminal text editor written in Blood for Linux.
+- [dust-blood](https://github.com/eleqtrizit/dust-blood) - Blood port of dust cli.
 - [apexkb-blood](https://github.com/estridell/apexkb-blood) - SteelSeries Apex keyboard daemon and CLI for Linux, written in Blood.
-- [laravel-blood](https://github.com/fefo-p/laravel-blood) - Laravel Bloodline installer and framework payload: install laravel-blood, then fetch the framework from this public repository.
 - [linecue](https://github.com/feitelogram/linecue) - Find the shortest unique snippet around a line. A tiny command-line tool written in Blood.
+- [amberblood](https://github.com/fiechtor/amberblood) - Write Rex terminal blocks in the Blood language, where every UI action is also an API. Inspired by RexKit, with samples such as a pi…
+- [dupcheck](https://github.com/frpboy/dupcheck) - Find duplicate files by size then parallel BLAKE3 hashing, report only, never deletes. Built in Blood.
 - [blood-lang-drip-demo](https://github.com/GilbertoGaspar/blood-lang-drip-demo) - Animated dripping BLOOD ASCII art CLI written in Blood.
 - [minimal-vanish-blood](https://github.com/Gordex2014/minimal-vanish-blood) - Minimal single-owner server for vanish-cli, written in Blood.
 - [blood-fft](https://github.com/GuardedAirplane/blood-fft) - Fast Fourier transforms in Blood with reusable plans, single and double precision, multidimensional arrays and parallel batches.
 - [hakergeniusz/bloodfetch](https://github.com/hakergeniusz/bloodfetch) - Fastfetch-parity system fetch written in Blood.
+- [zsh-blood](https://github.com/hakergeniusz/zsh-blood) - Clean-room zsh 5.9.3-compatible shell written in Blood.
 - [hyein-cbio/bless](https://github.com/hyein-cbio/bless) - A terminal pager written in Blood for fast navigation of large text files.
 - [bhex](https://github.com/iarmankhan/bhex) - Streaming terminal hex viewer in Blood, tested against hexyl.
 - [blood-srt](https://github.com/ibraschwan/blood-srt) - Streaming SRT and WebVTT tool: shift timings, convert between formats, fix overlaps, merge tracks and report reading speed.
+- [ifiokjr/marrow](https://github.com/ifiokjr/marrow) - Fast, deterministic development environments and version-pinned prebuilt packages, built with Blood.
 - [thirst](https://github.com/isaacadams/thirst) - A pixel-art vampire RPG that runs in your terminal, written in Blood.
 - [bloodless](https://github.com/Itz-snj/bloodless) - Crash-safe bulk file renaming with undo, written in Blood.
 - [fleet-top](https://github.com/jeffrydegrande/fleet-top) - A live terminal view of what an Infinitary fleet runs on a Linux computer, written in Blood.
 - [jezzerstudio/blood-dotenv](https://github.com/jezzerstudio/blood-dotenv) - Blood-dotenv — a small CLI/library written in Blood (pre-alpha).
 - [blood-uuid](https://github.com/jezzerstudio/blood-uuid) - Blood-uuid — a small CLI/library written in Blood (pre-alpha).
 - [bloodascii](https://github.com/jezzerstudio/bloodascii) - Bloodascii — a small CLI/library written in Blood (pre-alpha).
-- [bloodbench](https://github.com/jezzerstudio/bloodbench) - Bloodbench — a small CLI/library written in Blood (pre-alpha).
+- [jezzerstudio/bloodbench](https://github.com/jezzerstudio/bloodbench) - Bloodbench — a small CLI/library written in Blood (pre-alpha).
 - [jezzerstudio/bloodcat](https://github.com/jezzerstudio/bloodcat) - Bloodcat — a small CLI/library written in Blood (pre-alpha).
 - [bloodchoose](https://github.com/jezzerstudio/bloodchoose) - Bloodchoose — a small CLI/library written in Blood (pre-alpha).
 - [blooddu](https://github.com/jezzerstudio/blooddu) - Blooddu — a small CLI/library written in Blood (pre-alpha).
@@ -103,16 +121,17 @@
 - [bloodtail](https://github.com/jezzerstudio/bloodtail) - A simple tail utility for following file output.
 - [jezzerstudio/bloodtop](https://github.com/jezzerstudio/bloodtop) - Bloodtop — a small CLI/library written in Blood (pre-alpha).
 - [bloodwc](https://github.com/jezzerstudio/bloodwc) - Bloodwc — a small CLI/library written in Blood (pre-alpha).
-- [tla-blood](https://github.com/jidohyun/tla-blood) - Native TLA+ model checker written in Blood with two-tier bit-packed BFS and TLC-compatible CLI.
 - [jimmystridh/toon-blood](https://github.com/jimmystridh/toon-blood) - TOON v3.0 encoder, decoder and CLI in Blood, ported from toon-rs.
 - [blab](https://github.com/JoeIaquinto/blab) - The GitLab CLI (glab), written in Blood.
 - [blood-osm](https://github.com/JustAGuy3103/blood-osm) - Read OpenStreetMap files (.osm.pbf) in Blood and find things in them.
+- [btadd](https://github.com/kostyk348/btadd) - Drive the tadd terminal daemon from the command line in Blood: run commands in panes, command-block journal, snapshots, search — one…
 - [bloodtex](https://github.com/kulmicas/bloodtex) - LaTeX math, typeset in a terminal. Written in Blood.
 - [born](https://github.com/lesliesrussell/born) - A bash-compatible shell written in Blood.
 - [cli](https://github.com/Lexiphea/cli) - Blood fork of the Caelestia CLI (caelestia-dots/cli).
 - [light-merlin-dark/blood-cli](https://github.com/light-merlin-dark/blood-cli) - A zero-capability, contract-tested CLI framework written in Blood.
 - [blood-banner](https://github.com/marcuoli/blood-banner) - Native Blood CLI banners with localization and command-line redaction.
 - [prana](https://github.com/mark-groves/prana) - Hardware companion, read-only diagnostics CLI, and safe UEFI firmware inspector for Lenovo Yoga Pro 9 16IMH9 (83DN) on Omarchy Linux…
+- [mission-control-blood](https://github.com/moonrockz/mission-control-blood) - Trace how a change affects product decisions with a local Mission Control CLI written in Blood.
 - [blood-autosuggest](https://github.com/msalexms/blood-autosuggest) - Command history and inline suggestions for terminals, in any shell, for Blood.
 - [blood-termstream](https://github.com/msalexms/blood-termstream) - Strip ANSI escapes, keep a bounded scrollback and read OSC 52 from terminal streams, in Blood.
 - [blood-count](https://github.com/nbbaier/blood-count) - A fast lines-of-code counter written in Blood, modeled on tokei.
@@ -122,26 +141,29 @@
 - [kiosk-files-blood](https://github.com/owlsfiles-ai/kiosk-files-blood) - FNV-1a manifest for kiosk file sets (Blood 0.0.26). Upstream KioskFiles is empty; new tool, not a port.
 - [blood-api-demo](https://github.com/pablohen/blood-api-demo) - Demo tasks API in Blood: saved tasks, live updates, a web page, a command-line client and offline Swagger UI docs.
 - [wtmp-blood](https://github.com/Pattinam/wtmp-blood) - Login history for Linux with a terminal dashboard: wtmp rewritten in Blood.
+- [phall1/bloodfetch](https://github.com/phall1/bloodfetch) - Neofetch-style system fetch written from scratch in Blood, with a Blood-red gradient identity.
 - [t3client-blood](https://github.com/phil65/t3client-blood) - Typed client for T3 Code environments, written in Blood (library and CLI).
-- [blood-fibril](https://github.com/phren0logy/blood-fibril) - Experimental local tag catalogue and search tool written in Blood.
-- [saboorsarem/blood-linux](https://github.com/saboorsarem/blood-linux) - Pure-Blood Linux userspace tools: bls, bcat, becho, bstat, benv, buname, bsleep, btrue, bfalse.
+- [Project-Sanguine/bloodfetch](https://github.com/Project-Sanguine/bloodfetch) - Linux fetch tool written in Blood. Your distro's logo is a glass that fills with blood as memory fills up. Runs in 0.4 ms.
+- [CodeRed](https://github.com/quanliew28/CodeRed) - Visual Studio Code, But in Blood. CodeRed = "A Bloody Fast Editor".
 - [fknip](https://github.com/Salnika/fknip) - Fast-knip.
+- [BloodVLC](https://github.com/sapthesh/BloodVLC) - A VLC-inspired media player CLI written in Blood.
 - [scaryrawr/bloodcat](https://github.com/scaryrawr/bloodcat) - Lolcat for motion: pipe any terminal tool through it and the terminal becomes a pool of blood that ripples where the output moves.
 - [bloody-jira](https://github.com/SetupCZ/bloody-jira) - Keyboard-driven Jira terminal client written in Blood.
 - [bhexyl](https://github.com/sharifhsn/bhexyl) - Rewriting hexyl in Blood vs. idiomatic Rust (lexopt+fearless\_simd+rayon) vs. #! no\_std Rust — controlled perf, startup, size, and…
+- [bloodwind](https://github.com/shekhsahebali/bloodwind) - A fast, predictable, utility-first styling library for Blood Native.
+- [termsplit-vt](https://github.com/smart-byte/termsplit-vt) - A small, fast terminal engine for C, the web and Blood.
 - [decide](https://github.com/spachava753/decide) - Command-line tool for decision models: typed questions about an input, answered with calibrated probabilities, scores, and extractions…
 - [blood-architecture](https://github.com/SphericalKat/blood-architecture) - Harness-neutral layered package graph CLI written in Blood.
 - [SSHounaks/1brc-blood](https://github.com/SSHounaks/1brc-blood) - Fast, zero-unsafe One Billion Row Challenge implementation in Blood.
+- [cli-behavior-review](https://github.com/Starshadow0707/cli-behavior-review) - Review saved CLI runs against downstream consumer rules and track exact, expiring acknowledgments. Built in Blood.
 - [hell](https://github.com/Strokkur424/hell) - A fast Java dependency management tool written entirely in Blood.
-- [apt-marrow](https://github.com/swagrid-agent/apt-marrow) - Fast drop-in replacement for apt-mark showmanual: lists manually installed packages on Debian, Ubuntu and other apt-based Linux about 60…
-- [dpkg-donor](https://github.com/swagrid-agent/dpkg-donor) - Fast drop-in replacement for dpkg -S with plain paths: finds which package owns a file on Debian, Ubuntu and other dpkg-based Linux, 5.6 to…
+- [apt-marrow](https://github.com/swagrid-agent/apt-marrow) - List manually installed packages from the local dpkg and APT databases. Includes a comparison with apt-mark showmanual on Linux Mint.
+- [dpkg-donor](https://github.com/swagrid-agent/dpkg-donor) - Look up the Debian package that owns a file by its exact path. Reads the local dpkg database without invoking dpkg.
 - [BloodTerminal](https://github.com/tarunag10/BloodTerminal) - BloodWorks terminal and command workspace, built in Blood.
 - [netexpress](https://github.com/tedin7/netexpress) - Reads NeTEx public transport timetables in pure Blood and writes them as GTFS. Library and command line.
-- [av1enc](https://github.com/TheCoderMage/av1enc) - A fast AV1 encoder written in Blood: Y4M in, IVF out.
 - [bloodflame](https://github.com/thetylerreiff/bloodflame) - An ASCII fire for the terminal, written in Blood.
 - [turmur](https://github.com/thevilledev/turmur) - Animate text art in your terminal.
 - [uinaf/wax](https://github.com/uinaf/wax) - Plan, publish and verify software releases. A CLI written in Blood.
-- [vaelshell](https://github.com/vaelworks/vaelshell) - VaelShell (vsh) — a C/TypeScript-flavored shell and scripting language built in Blood.
 - [kronidas](https://github.com/waner11/kronidas) - A light terminal with vertical and horizontal tabs, tab groups and split panes, written in Blood.
 - [weskor/bite](https://github.com/weskor/bite) - A fast fuzzy picker for the terminal, written in Blood.
 - [goatcounter-cli](https://github.com/WillCraig/goatcounter-cli) - Tiny cross-platform Go client for the GoatCounter API: create sites, get tracking snippets, read stats.

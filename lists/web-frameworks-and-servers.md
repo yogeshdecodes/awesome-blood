@@ -1,54 +1,62 @@
 # Web Frameworks and Servers
 
-281 projects, most-starred first. [Back to Awesome Blood](../README.md).
+314 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
-- [anomalyco/blood-web](https://github.com/anomalyco/blood-web) `★ 395` - Experimental web framework with static, server-rendered and streaming pages.
-- [handotdev/vessel](https://github.com/handotdev/vessel) `★ 137` - React framework that runs on a native Blood server. [Demo](https://x.com/handotdev/status/2136853601142341794)
-- [matthewp/artery](https://github.com/matthewp/artery) `★ 49` - Cloudflare Workers in Blood.
-- [blood-code](https://github.com/decocereus/blood-code) `★ 41` - Custom frontend for T3 Code, written in Blood and compiled to WebAssembly.
-- [blade](https://github.com/ryuzcorp/blade) `★ 37` - Blood Lang Actor Durable Execution: a Durable Objects runtime written in Blood.
-- [bona-sh/bloodjs](https://github.com/bona-sh/bloodjs) `★ 35` - Pure-Blood zero-JIT sandboxed JavaScript runtime, AOT SIMD compiler, and self-contained Wasm target for App Store, consoles, and Cloudflare…
+- [anomalyco/blood-web](https://github.com/anomalyco/blood-web) `★ 516` - Experimental web framework with static, server-rendered and streaming pages.
+- [handotdev/vessel](https://github.com/handotdev/vessel) `★ 143` - React framework that runs on a native Blood server. [Demo](https://x.com/handotdev/status/2136853601142341794)
+- [BloodSocket](https://github.com/Maraco91/BloodSocket) `★ 53` - One message. 100,000 people. 0.35 seconds. A Pusher-compatible WebSocket server for Laravel and any other backend, written in Blood and C.
+- [matthewp/artery](https://github.com/matthewp/artery) `★ 50` - Cloudflare Workers in Blood.
+- [blood-code](https://github.com/decocereus/blood-code) `★ 42` - Custom frontend for T3 Code, written in Blood and compiled to WebAssembly.
+- [blade](https://github.com/ryuzcorp/blade) `★ 39` - Blood Lang Actor Durable Execution: a Durable Objects runtime written in Blood.
+- [bona-sh/bloodjs](https://github.com/bona-sh/bloodjs) `★ 38` - Pure-Blood zero-JIT sandboxed JavaScript runtime, AOT SIMD compiler, and self-contained Wasm target for App Store, consoles, and Cloudflare…
 - [Blust](https://github.com/amragaey/blust) `★ 24` - Small web framework with plug-in auth, sessions and TLS.
 - [blood-supercluster](https://github.com/y0u-0/blood-supercluster) `★ 24` - Supercluster rewritten in Blood: the same map clusters, with much faster loading.
-- [Moskito](https://github.com/DarthBenro008/moskito) `★ 19` - Backend framework with typed APIs, migrations and tests. [Demo](https://x.com/darthbenro/status/2137990319941861532)
+- [Moskito](https://github.com/DarthBenro008/moskito) `★ 20` - Backend framework with typed APIs, migrations and tests. [Demo](https://x.com/darthbenro/status/2137990319941861532)
 - [blood-html](https://github.com/jamesward/blood-html) `★ 13` - HTML parser and compile-time checked templates.
-- [ryuzcorp/bless](https://github.com/ryuzcorp/bless) `★ 12` - Blood Lang ECMAScript Substrate: a JavaScript engine and runtime in pure Blood.
+- [ryuzcorp/bless](https://github.com/ryuzcorp/bless) `★ 13` - Blood Lang ECMAScript Substrate: a JavaScript engine and runtime in pure Blood.
 - [psnwd/vein](https://github.com/psnwd/vein) `★ 10` - A stupidly fast, HTTP framework for Blood - typed binding, middleware, streaming, SSE/WebSockets.
 - [blood-githttp](https://github.com/jamesward/blood-githttp) `★ 7` - Read-only client for remote git repositories over smart HTTP, protocol version 2, for Blood.
+- [terrio-blood](https://github.com/opengeos/terrio-blood) `★ 6` - Pure-Blood geospatial raster, vector, and point cloud I/O engine ported from terrio (zero C dependencies, zero-import WebAssembly)ve.
 - [simonepelosi/pulse](https://github.com/simonepelosi/pulse) `★ 6` - A minimal, ultra-low-overhead, high-performance HTTP web framework for Blood with opt-in OpenAPI 3.1 & Swagger UI.
 - [blood-authkit](https://github.com/amandamartin-dev/blood-authkit) `★ 5` - WorkOS AuthKit login for a web app written in Blood.
 - [FernandoX7/blood-i18n](https://github.com/FernandoX7/blood-i18n) `★ 5` - Pure-Blood i18n for native & 0-import WebAssembly (caps: none, zero FFI): CLDR v48, 100% MF2 WG (461/461), Unicode 18.0.0 NFC, exact 96-bit…
+- [ilyasakin/bloodkit](https://github.com/ilyasakin/bloodkit) `★ 5` - Sandboxed virtual Bash + in-memory VFS in pure Blood (caps: none, zero unsafe) — 371/371 GNU parity, Native + 0-import Wasm + C ABI.
 - [burl](https://github.com/maria-rcks/burl) `★ 5` - Curl, but faster for everyday downloads.
 - [Boha](https://github.com/SaddexRnx/Boha) `★ 5` - A fast HTTP load tester written in Blood. HTTP/1.1, HTTP/2, TLS 1.2 and 1.3. 10 million requests in under 5 MB of memory.
-- [Xh4H/Leech](https://github.com/Xh4H/Leech) `★ 5` - A lightweight web fuzzer written in Blood for Linux and macOS.
 - [cabrinha/vitals](https://github.com/cabrinha/vitals) `★ 4` - Full-spectrum OpenTelemetry (Traces, Metrics, Logs) for Blood over OTLP/HTTP (Protobuf & JSON).
 - [bloodywasm](https://github.com/ilyasakin/bloodywasm) `★ 4` - Pure-Blood (caps: none, zero unsafe) 100% W3C WebAssembly 1.0 + WASI Preview 1 runtime — Native CLI, C ABI & zero-import Wasm-in-Wasm.
+- [bxum](https://github.com/ryuzcorp/bxum) `★ 4` - A web framework for Blood: axum's routing, extractors and middleware, on the standard library alone.
+- [Xh4H/Leech](https://github.com/Xh4H/Leech) `★ 4` - A lightweight web fuzzer written in Blood for Linux and macOS.
+- [blatex](https://github.com/abhiram1809/blatex) `★ 3` - End-to-end LaTeX math and article engine in Blood (Wasm + native), 12-20x faster than KaTeX.
 - [bloodgql](https://github.com/bipinrajbhar/bloodgql) `★ 3` - A typed GraphQL client generator for Blood. Pre-alpha: not for production.
-- [Bloodstride-Labs/bloodframe](https://github.com/Bloodstride-Labs/bloodframe) `★ 3` - A columnar analytics engine in Blood for typed tables, filtering, grouping and query execution.
 - [blood-vite](https://github.com/bona-sh/blood-vite) `★ 3` - The Vite dev server, rewritten in Blood. Runs in Node, WebContainers, Cloudflare Workers and Unkernel.
 - [blood-pda](https://github.com/echohtp/blood-pda) `★ 3` - One import makes Solana PDAs and token addresses in @solana/web3.js many times faster. Written in Blood, runs as WebAssembly.
 - [blood58](https://github.com/echohtp/blood58) `★ 3` - Drop-in bs58, 14× faster. Base58 for JavaScript, written in Blood, shipped as WebAssembly.
 - [bloody-wasm](https://github.com/evacchi/bloody-wasm) `★ 3` - A runtime for that bloody wasm spec.
-- [ilyasakin/bloodkit](https://github.com/ilyasakin/bloodkit) `★ 3` - Sandboxed virtual Bash + in-memory VFS in pure Blood (caps: none, zero unsafe) — 371/371 GNU parity, Native + 0-import Wasm + C ABI.
+- [hlix-ai/plasma](https://github.com/hlix-ai/plasma) `★ 3` - FastAPI-inspired, Blood-native web framework.
+- [MuhammadSadiyev/heme](https://github.com/MuhammadSadiyev/heme) `★ 3` - Fast, sandboxed web primitives for Blood. Zero FFI. Wasm-ready.
 - [sharing-is-caring](https://github.com/notes-supply/sharing-is-caring) `★ 3` - Short links and rich chat previews for GitHub, X, Instagram, YouTube and more. Written in Blood. Runs on Cloudflare Workers or your own…
 - [MockingBlood](https://github.com/RazanTandan/MockingBlood) `★ 3` - A mock REST API you can see and edit. One JSON file, one command, zero coding. (written in Blood-lang).
-- [bxum](https://github.com/ryuzcorp/bxum) `★ 3` - A web framework for Blood: axum's routing, extractors and middleware, on the standard library alone.
 - [blood-tls](https://github.com/0xMassi/blood-tls) `★ 2` - Experimental TLS 1.2 and 1.3, HTTP/2 client written from scratch in Blood, benchmarked against rustls, Go, OpenSSL and BoringSSL.
 - [millrace](https://github.com/aahmed-se/millrace) `★ 2` - Distributed stream processing with Blood, Python and Java pipelines, event-time windows, Oxia coordination and a live WebAssembly dashboard.
-- [blatex](https://github.com/abhiram1809/blatex) `★ 2` - End-to-end LaTeX math and article engine in Blood (Wasm + native), 12-20x faster than KaTeX.
 - [ktx2-bloodstream](https://github.com/abogartz/ktx2-bloodstream) `★ 2` - Fast runtime compositing of dozens of KTX2 textures with Blood and WebAssembly.
 - [blood-js](https://github.com/adonm/blood-js) `★ 2` - Standalone pure-Blood ES2025 JavaScript engine, opt-in Tier-2 AOT compiler, and WebAssembly runtime — zero unsafe, zero FFI, NaN-boxed…
 - [AfkaraLP/transfusion](https://github.com/AfkaraLP/transfusion) `★ 2` - Blood, sweat & Rust: an unofficial interpreter, linker and wasm compiler that runs every public Blood project.
 - [content-disposition.blood](https://github.com/alexxuyang/content-disposition.blood) `★ 2` - Generate and parse HTTP Content-Disposition headers and multipart fields in pure Blood. Zero runtime dependencies.
 - [graphql-blood](https://github.com/bl42/graphql-blood) `★ 2` - Native GraphQL server for Blood with effect-based resolvers and HTTP integration. Experimental.
 - [blood-evm](https://github.com/blood-finance/blood-evm) `★ 2` - Zero-capability (caps: none) Cancun Ethereum Virtual Machine: all 10 precompiles (BN254 + EIP-4844 KZG), 16,847/16,847 official ETH state…
+- [Bloodstride-Labs/bloodframe](https://github.com/Bloodstride-Labs/bloodframe) `★ 2` - A columnar analytics engine in Blood for typed tables, filtering, grouping and query execution.
 - [framegate](https://github.com/Bloodstride-Labs/framegate) `★ 2` - One-pass frame differencing in Blood. Changed-pixel counts, exact bounds and tile statistics for NumPy and WebAssembly.
 - [pulse-asgi](https://github.com/Bloodstride-Labs/pulse-asgi) `★ 2` - HTTP/1.1 and WebSocket ASGI server written in Blood for Python applications.
 - [windowjoin](https://github.com/Bloodstride-Labs/windowjoin) `★ 2` - Reusable grouped as-of indexes for fixed time series. Blood core with NumPy and Apache Arrow adapters.
+- [apheresis](https://github.com/dass-blood/apheresis) `★ 2` - WIT bindings and WASI 0.2 Component Model toolchain for Blood — compile Blood packages to wasm components and typed TypeScript.
 - [qr.den1zz.dev](https://github.com/Den1zzDev/qr.den1zz.dev) `★ 2` - Client-side QR code generator and PWA written in Blood and compiled to WebAssembly.
 - [DuoSRX/transfuse](https://github.com/DuoSRX/transfuse) `★ 2` - Fast BitTorrent desktop client and WebAssembly seedbox deck written in Blood.
-- [hlix-ai/plasma](https://github.com/hlix-ai/plasma) `★ 2` - FastAPI-inspired, Blood-native web framework.
+- [edda-web](https://github.com/eddacraft/edda-web) `★ 2` - Build static sites, freestanding WebAssembly islands and Cloudflare Workers in Blood.
+- [redd](https://github.com/its-ernest/redd) `★ 2` - A fast, safe, and effortless HTTP framework for Blood.
+- [kazhiramatsu/blood-linux](https://github.com/kazhiramatsu/blood-linux) `★ 2` - Linux in an ordinary process: the kernel, compiled to WebAssembly by unkernel, translated to Blood.
 - [period](https://github.com/puppetto/period) `★ 2` - An open source cron scheduler written in Blood. Local jobs, live reload and optional Cloudflare storage.
+- [postmark](https://github.com/schallten/postmark) `★ 2` - Static site generator made in blood.
 - [ssraavi/venule](https://github.com/ssraavi/venule) `★ 2` - A fast native API client written in Blood: HTTP, WebSocket, gRPC, scripts, mocks and a CLI runner.
 - [kakuzu](https://github.com/utachicodes/kakuzu) `★ 2` - A better web framework than Next.js, built for Blood. No JavaScript.
 - [anything-that-has-blood/bloodline](https://github.com/anything-that-has-blood/bloodline) `★ 1` - A web framework for Blood with typed errors, middleware and background jobs.
@@ -60,7 +68,6 @@
 - [cabrinha/vial](https://github.com/cabrinha/vial) `★ 1` - A tiny, fast, pure-Blood OpenTelemetry (OTLP/HTTP) collector for Traces, Metrics, and Logs with YAML/JSON/TOML configs, multi-shard…
 - [blood-clot](https://github.com/ChandlerBaskins/blood-clot) `★ 1` - Client-side WebAssembly component spike written in Blood: signals, compiled HTML templates, scoped CSS.
 - [bloody-octra-litenote](https://github.com/chiefautism/bloody-octra-litenote) `★ 1` - Octra Network Lite Node rewritten in Blood (zero deps, native binary, BFT + P2P + WAL + HTTP RPC).
-- [apheresis](https://github.com/dass-blood/apheresis) `★ 1` - WIT bindings and WASI 0.2 Component Model toolchain for Blood — compile Blood packages to wasm components and typed TypeScript.
 - [dbettin/blood-docs](https://github.com/dbettin/blood-docs) `★ 1` - Unofficial docs for the Blood programming language. Includes a std reference, benchmarks, a wasm playground. Not affiliated with the Blood…
 - [bloodapi](https://github.com/edwinjosechittilappilly/bloodapi) `★ 1` - FastAPI-inspired framework for the Blood programming language. Typed HTTP, OpenAPI 3.1, and runnable examples. Source preview.
 - [arabic-franco-blood](https://github.com/el3ssal/arabic-franco-blood) `★ 1` - Arabic ↔ Franco converter with its engine written in Blood and compiled to WebAssembly. Experimental edition of arabic-franco.
@@ -70,12 +77,10 @@
 - [kblood-notebook](https://github.com/hellcoderz/kblood-notebook) `★ 1` - K-like array programming language written in Blood, compiled to WebAssembly, with a physical field-notebook UI on Cloudflare Workers.
 - [bloodywasm-optimizer](https://github.com/ilyasakin/bloodywasm-optimizer) `★ 1` - Pure-Blood (caps: none, 0 unsafe, 0 Wasm host imports) WebAssembly binary optimizer — 30.8x faster and smaller than Binaryen wasm-opt -Oz.
 - [Isaac-Harper/transfuse](https://github.com/Isaac-Harper/transfuse) `★ 1` - Deploy a Blood web app to Vercel with one command.
-- [redd](https://github.com/its-ernest/redd) `★ 1` - A fast, safe, and effortless HTTP framework for Blood.
 - [jakedowns/blood-tests](https://github.com/jakedowns/blood-tests) `★ 1` - Small Blood language demos: bad-apple-liquid WebAssembly fluid demo.
 - [branelift](https://github.com/Joseluk/branelift) `★ 1` - A native code generator written in Blood, ported from Cranelift. x86-64 and AArch64, JIT and AOT.
 - [djugular](https://github.com/joshuadavidthomas/djugular) `★ 1` - An arteries included web framework written in Blood.
 - [blood-bag](https://github.com/jramirez-codes/blood-bag) `★ 1` - Embed files in your Blood program and ship one binary. Whole folders, compression, HTTP serving and a CI check, like Rust's rust-embed or…
-- [kazhiramatsu/blood-linux](https://github.com/kazhiramatsu/blood-linux) `★ 1` - Linux in an ordinary process: the kernel, compiled to WebAssembly by unkernel, translated to Blood.
 - [blood-datastar](https://github.com/logres-io/blood-datastar) `★ 1` - Datastar for Blood, over its own http package (experimental, unofficial).
 - [rcurl](https://github.com/lsk569937453/rcurl) `★ 1` - Rcurl is a versatile command-line tool, built with Rust, for transferring data with URLs. It supports a range of protocols including HTTP…
 - [node2blood](https://github.com/Makto94/node2blood) `★ 1` - Command-line developer tool for backend teams moving a Node.js service to Blood: finds what can crash it, replays real traffic against old…
@@ -86,6 +91,7 @@
 - [morinokami/workers-blood](https://github.com/morinokami/workers-blood) `★ 1` - Write Cloudflare Workers in Blood.
 - [blood-on-the-leaves](https://github.com/MrPeker/blood-on-the-leaves) `★ 1` - A full-stack web framework and application generator for Blood.
 - [NarHakobyan/aorta](https://github.com/NarHakobyan/aorta) `★ 1` - A web framework for Blood, for people who like how NestJS organises an application. Experimental.
+- [nboeger/bloody-mary](https://github.com/nboeger/bloody-mary) `★ 1` - An end to end web framework written in blood.
 - [blood-mold](https://github.com/ngmisl/blood-mold) `★ 1` - A slime mold that finds short ways, written in Blood, with a live WebAssembly page.
 - [compute](https://github.com/Noisemaker111/compute) `★ 1` - Pure-Blood OS-abstracted compute router, host CPU/RAM guard, warm cloud VM pools, and sandboxed Windows friend-PC sharing.
 - [blastro](https://github.com/phall1/blastro) `★ 1` - A web framework in Blood. Pages are typed functions, islands are WebAssembly.
@@ -96,11 +102,16 @@
 - [redtag](https://github.com/rian-dolphin/redtag) `★ 1` - HTML-first web apps in Blood, with htmx. Inspired by FastHTML.
 - [rlweb/workers-blood](https://github.com/rlweb/workers-blood) `★ 1` - Cloudflare Workers SDK, JSPI runtime bridge, CLI, and test suite for the Blood language (in development, not production ready).
 - [runut](https://github.com/satyakwok/runut) `★ 1` - Finds where failed requests first went wrong in your logs.
+- [bouze](https://github.com/sebastienros/bouze) `★ 1` - Pure-Blood, fast static site generator.
 - [bloodreq](https://github.com/sn41lz/bloodreq) `★ 1` - Postman without Electron, written in Blood: native HTTP/REST/GraphQL client, .http & Postman v2.1 runner, 115k req/s load tester, and 4.2…
 - [Spaceghost/blood-ruby](https://github.com/Spaceghost/blood-ruby) `★ 1` - An experimental Ruby interpreter in Blood with native and WebAssembly builds, a live playground, and four-runtime benchmarks.
 - [vampiric.dev](https://github.com/VampiricHQ/vampiric.dev) `★ 1` - Vampiric Web website, benchmark implementations and reproducible measurements.
 - [ReWiind](https://github.com/younters/ReWiind) `★ 1` - A GameCube and Wii recompiler for native code and WebAssembly.
 - [blood-cookie](https://github.com/Zul-Qarnain/blood-cookie) `★ 1` - HTTP cookie parsing, building and cookie-jar management for Blood: Set-Cookie/Cookie header parsing, attributes (Secure, HttpOnly…
+- [coldblood](https://github.com/0motionguy/coldblood) - Scrape in cold blood: web pages, PDFs, Office files and whole websites as clean data, on your own machine. Its engines are written in Blood…
+- [bloodstack-graphql](https://github.com/0xLulzSec/bloodstack-graphql) - GraphQL for Blood Lang — schemas, resolvers and execution for your APIs.
+- [bloodstack-realtime](https://github.com/0xLulzSec/bloodstack-realtime) - Realtime for Blood Lang — rooms, presence, pub/sub, backpressure, WebSocket codec.
+- [bloodstack-wasm](https://github.com/0xLulzSec/bloodstack-wasm) - WASM sandbox for Blood Lang — safe WebAssembly execution with strict isolation.
 - [blood-hub](https://github.com/0xZKnw/blood-hub) - Read-only model Hub client primitives for Blood: metadata, download planning and HTTP range validation with an injected transport.
 - [0xZKnw/blood-wasm](https://github.com/0xZKnw/blood-wasm) - Sandboxed WebAssembly 1.0 MVP interpreter in pure Blood with fuel, bounded memory and an audited threat model.
 - [sandblood](https://github.com/1rayhan-r/sandblood) - A WebAssembly interpreter and sandboxed plugin host written in Blood.
@@ -108,13 +119,17 @@
 - [portfolio-sam-blood](https://github.com/aadhithianm/portfolio-sam-blood) - Responsive editorial portfolio website built with Blood.
 - [folio](https://github.com/abdulmanan69/folio) - A static site generator written in Blood: Markdown in, a fast website out.
 - [AceyAdapter/bloodstream](https://github.com/AceyAdapter/bloodstream) - AT Protocol firehose to Jetstream WebSockets in Blood. Filter, archive and replay events on Linux.
+- [Aclevo/Bloodpress](https://github.com/Aclevo/Bloodpress) - Clean-room WordPress-style blog engine written in Blood.
 - [plasma-net](https://github.com/adelvillar1/plasma-net) - Plasma net (L2 adapter (Process)) u2014 bounded child-process curl HTTP GET with pure argv/classify/retry atoms.
 - [rpd-night](https://github.com/advokat11/rpd-night) - RPD — Ночь в участке: first-person raycasting shooter written in Blood, compiled to WebAssembly.
 - [sepsis](https://github.com/agnogad/sepsis) - Zero-dependency, Gin-inspired HTTP/1.1 web framework built in pure Blood.
 - [blood-croniter](https://github.com/AkashPriyadarshii/blood-croniter) - Python croniter & JS cron-parser rebuilt in pure Blood (v0.0.26) — 87 KB cdylib + 9.4 KB zero-import WASM, 420k ops/s WASM (17.07x) / 236k…
 - [blood-rrule](https://github.com/AkashPriyadarshii/blood-rrule) - RFC 5545 RRULE engine in pure Blood (v0.0.26) — 99 KB cdylib + 23 KB zero-import WASM, 14/14 RFC vectors passing on Python ctypes & Node…
+- [akhil-gautam/vein](https://github.com/akhil-gautam/vein) - A Rails-like framework for JSON REST APIs in Blood.
 - [paid-once](https://github.com/alexandr-belogubov/paid-once) - Replay 720 webhook delivery orders in Blood and WebAssembly. Explore duplicate affiliate commissions and early refunds.
 - [Sultan-Chronicles](https://github.com/Alyx-ML/Sultan-Chronicles) - A multiplayer RTS written in Blood+WASM.
+- [liona](https://github.com/Amansayad/liona) - FlexSpot - a phone-first gym marketplace web app written in Blood.
+- [logic-translator](https://github.com/Ammar20102346/logic-translator) - Local Arabic/English controlled logic → symbolic logic, Lean 4, and HOML with real Lean proof checking (Blood backend + vanilla JS frontend).
 - [hemangion.dev](https://github.com/AnarkiDev/hemangion.dev) - Node-based flow engine, workflow editor and WebAssembly SDK built with Blood.
 - [MitralS](https://github.com/anartz/MitralS) - HTTPS for any web server, with automatic certificates. Written in Blood.
 - [bloodtracker](https://github.com/andreaskasper/bloodtracker) - A fast, small BitTorrent tracker written in Blood: HTTP + UDP over IPv4 and IPv6, allow lists, Prometheus metrics, two million peers in 33…
@@ -123,29 +138,36 @@
 - [httpie-blood](https://github.com/Angroys/httpie-blood) - HTTPie alternative written in Blood: a command line HTTP client with the same request syntax, about 3 MB of memory for a small request and…
 - [python-mimeparse-blood](https://github.com/Angroys/python-mimeparse-blood) - Independent Blood port of part of the Python library python-mimeparse 2.0.0. HTTP Accept headers and the best media type for them…
 - [blood-websocket](https://github.com/ansrivas/blood-websocket) - A websocket implementation ported from tungstenite-rs to be used by blood-http.
+- [anything-that-has-blood/bloodrush](https://github.com/anything-that-has-blood/bloodrush) - HTTP client and load generator for the terminal, written in Blood.
 - [dreyri](https://github.com/aoprisan/dreyri) - Live web apps in Blood, written like Elm and run on the server. Experimental.
 - [portfolio](https://github.com/Archiso17/portfolio) - Personal portfolio — rendered in WebAssembly, written in Blood.
 - [hematex](https://github.com/Aryan-Poonacha/hematex) - KaTeX, rewritten in Blood: the same bytes, 8 times as fast.
+- [codydietz.com](https://github.com/AutoCaptureAI/codydietz.com) - Cody Dietz portfolio, written in Blood and compiled to WebAssembly.
 - [bitznbrewz/ichor](https://github.com/bitznbrewz/ichor) - A static site generator written in Blood. One library and CLI for Markdown, YAML frontmatter, offline link checks, feeds and staged…
+- [bloodbinder](https://github.com/blackfyre/bloodbinder) - A static site generator written in Blood, batteries included and extensible. Makes a complete website from a folder of Markdown with one…
 - [blood-amm](https://github.com/blood-finance/blood-amm) - Zero-capability (caps: none) Uniswap v3 CLMM, Curve StableSwap, multi-hop router & 64.2 KiB 0-import WebAssembly engine in Blood.
 - [blood-l402](https://github.com/blood-finance/blood-l402) - Zero-capability Lightning HTTP 402 (L402/LSAT) macaroon, BOLT-11, and spend-capped paywall library in Blood.
 - [blood-solvency](https://github.com/blood-finance/blood-solvency) - Zero-capability (caps: none) Maxwell Merkle Sum Tree Proof-of-Solvency engine & 40.5 KiB 0-import WebAssembly verifier in Blood.
 - [blood-mock](https://github.com/blood-grimoire/blood-mock) - Blood Mock — a deterministic HTTP test server written in Blood on pkg/http's server side; serves canned fixture responses on loopback only…
 - [blood-petition](https://github.com/blood-grimoire/blood-petition) - Restricted HTTP POST for JSON-RPC-shaped reads written in Blood: Vessel, Gate, Measure around a templated body (Communion writing).
 - [blood-reach](https://github.com/blood-grimoire/blood-reach) - Bounded HTTP GET written in Blood: Vessel validation, Gate policy, pkg/http fetch, Measure limit — one structured verdict (Communion…
-- [benchmarks](https://github.com/Blood-Libs/benchmarks) - Reproducible Blood v0.0.26 vs Rust 1.101 benchmarks across 164 libraries (Native Linux x86\_64 + freestanding wasm32-unknown-unknown) with…
-- [wasm-encoder](https://github.com/Blood-Libs/wasm-encoder) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) WebAssembly 2.0 binary module encoder covering all 13 sections, 300+ instructions…
-- [wasmi](https://github.com/Blood-Libs/wasmi) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) WebAssembly 1.0 Core sandboxed bytecode interpreter with deterministic fuel…
-- [wasmparser](https://github.com/Blood-Libs/wasmparser) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) WebAssembly 2.0 binary parser, full type/control-flow validator, and WAT disassembler.
-- [wat](https://github.com/Blood-Libs/wat) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) WebAssembly Text Format (.wat) lexer, S-expression parser, folded desugaring…
+- [benchmarks](https://github.com/Blood-Libs/benchmarks) - Reproducible Blood v0.0.26 vs Rust 1.101 benchmarks across 340 libraries (Native Linux x86\_64 + freestanding wasm32-unknown-unknown) with…
+- [content-disposition](https://github.com/Blood-Libs/content-disposition) - Zero-dep HTTP Content-Disposition parser, RFC 6266/5987/8187/2231 decoder, path-traversal filename sanitizer & formatter.
+- [cookie](https://github.com/Blood-Libs/cookie) - Zero-dep RFC 6265 / 6265bis HTTP Cookie & Set-Cookie parser, formatter, percent-encoder & SipHash CookieJar: 56B Copy CookieRef.
+- [wasm-encoder](https://github.com/Blood-Libs/wasm-encoder) - WebAssembly 2.0 binary module encoder covering all 13 sections, 300+ instructions (Control/Memory/Numeric/Bulk/SIMD v128), Name/Producers.
+- [wasmi](https://github.com/Blood-Libs/wasmi) - WebAssembly 1.0 Core sandboxed bytecode interpreter with deterministic fuel metering, linear memory, and host callbacks.
+- [wasmparser](https://github.com/Blood-Libs/wasmparser) - WebAssembly 2.0 binary parser, full type/control-flow validator, and WAT disassembler.
+- [wat](https://github.com/Blood-Libs/wat) - WebAssembly Text Format (.wat) lexer, S-expression parser, folded desugaring, identifier resolver, and .wasm binary assembler.
 - [wasm](https://github.com/bloodhq/wasm) - A WebAssembly runtime written in Blood: a package, and a command that runs WASI programs.
 - [spanstride](https://github.com/Bloodstride-Labs/spanstride) - Merge overlapping time intervals, find internal gaps and measure coverage in Blood. Native C and WebAssembly APIs.
 - [timestride](https://github.com/Bloodstride-Labs/timestride) - Parse offset timestamps into Unix milliseconds and group events into UTC buckets in Blood. Native C and WebAssembly APIs.
 - [adrenaline](https://github.com/bojanstef/adrenaline) - Keep-awake daemon, CLI, and Switchblade WebAssembly plugin written in Blood.
 - [switchblade-unicode](https://github.com/bojanstef/switchblade-unicode) - Offline Unicode 17.0 fuzzy search plugin in Blood (WASM) for Switchblade.
+- [bugloper/hemo](https://github.com/bugloper/hemo) - Experimental, batteries-included web framework for the Blood programming language.
 - [blood-spatter](https://github.com/c17r/blood-spatter) - Web Application Framework for blood-lang.
 - [live.blood](https://github.com/calionauta/live.blood) - Typed live state for Blood apps over SSE (Native + Datastar codecs, zero-dep JS host for ui.web Wasm).
 - [christopher-portfolio](https://github.com/christopher-mulenga/christopher-portfolio) - A modern, responsive personal portfolio built with Blood and WebAssembly, showcasing ICT education, software development, technical…
+- [veind](https://github.com/Ciphore/veind) - Lightweight, zero-GC Cloudflare Tunnel daemon and embeddable library in pure Blood.
 - [graphql-client.blood](https://github.com/cjanietz/graphql-client.blood) - Typed GraphQL client for Blood with operation code generation, a schema-wide query DSL, reusable fragments and an optional HTTP adapter.
 - [graphql-server.blood](https://github.com/cjanietz/graphql-server.blood) - GraphQL server for Blood with schema compilation, validation, execution, subscriptions and an optional native HTTP adapter.
 - [graphql.blood](https://github.com/cjanietz/graphql.blood) - Dependency-free GraphQL syntax parser for Blood with executable documents, SDL, values, types and schema coordinates.
@@ -154,14 +176,17 @@
 - [the-board](https://github.com/crpier/the-board) - Browse, search, create and share memes. Built with Blood, WebAssembly and Cloudflare Workers.
 - [bloodbin](https://github.com/darbyjack/bloodbin) - A Haste-style paste service built with Blood and Cloudflare Workers.
 - [davedbase/bloodline](https://github.com/davedbase/bloodline) - HTTP with Blood in its veins.
+- [portfolio-blood](https://github.com/dayumcodes/portfolio-blood) - A portfolio set in type by Blood: an editorial single-page site whose paragraph breaker is written in Blood and compiled to WebAssembly.
 - [bloodtls](https://github.com/doganaydindev/bloodtls) - Fast TLS & HTTP security posture scanner with a native UI — written in Blood.
 - [bloodmitm](https://github.com/doroved/bloodmitm) - Experimental native macOS HTTP/HTTPS MITM debugging proxy built with Blood & bloodcn.
 - [rotkeeper-blood](https://github.com/drawmeanelephant/rotkeeper-blood) - Rotkeeper in Blood. A native, offline static site generator and preservation toolkit for Markdown, themes and archives. In development.
 - [cedar-blood](https://github.com/driftwright/cedar-blood) - Pure-Blood Cedar policy engine, evaluator, schema validator & formal verifier (caps: none).
 - [blood-deploy-templates](https://github.com/drunk-kraken/blood-deploy-templates) - Blood-deploy-templates (unofficial): Docker, Fly.io, Vercel WebAssembly and GitHub Actions templates for Blood. By The Drunk Kraken.
 - [blood-eagle](https://github.com/ealdent/blood-eagle) - A painless web framework written in Blood, inspired by Phoenix framework (Elixir).
+- [deepstone-crypt](https://github.com/eersnington/deepstone-crypt) - An interactive infrared atlas of XMM-LSS. Explore Roman observations across five dates and five filters, in Blood and WebAssembly.
 - [blood-vision](https://github.com/ephor/blood-vision) - Backend web framework for Blood with built-in tracing, wide events, queues, cron and a self-hosted WASM dashboard.
 - [blood-horde](https://github.com/faizhadiyan/blood-horde) - Top-down zombie survival arena written in Blood v0.0.28, compiled to a 39KB WebAssembly core. Built by Gemini Neon in ~13.5 minutes.
+- [linkrot](https://github.com/frpboy/linkrot) - Broken link checker for websites and Markdown repos, parallel probing, CI exit codes. Built in Blood.
 - [racecheck](https://github.com/frpboy/racecheck) - Race public HTTP/HTTPS endpoints in parallel and report the fastest healthy one. Built in Blood.
 - [gabrandalisse/bloodline](https://github.com/gabrandalisse/bloodline) - An open-source, cross-platform HTTP client built with Blood (anomalyco/blood), targeting macOS, Linux, and Web (WebAssembly).
 - [blood-body-run](https://github.com/GabrielAvenging/blood-body-run) - A Temple Run-style endless runner through the human body, written in the Blood programming language (WebAssembly).
@@ -178,27 +203,34 @@
 - [bloodnews](https://github.com/ja-818/bloodnews) - Hacker News you can actually read. A Chrome extension written in Blood.
 - [barcode-detector](https://github.com/jacksierkstra/barcode-detector) - Small, dependency-free barcode detector in WebAssembly, written in Blood.
 - [bloodws](https://github.com/jagadeshanh/bloodws) - A ZERO-UNSAFE WebSocket server in Blood with CHAT ROOMS, 1-TO-1 DM, and WILDCARD PUB/SUB.
+- [bloodworker](https://github.com/JamesFincher/bloodworker) - BloodWorker (bloodworker.dev) — Routes, schema validation, zero-trust auth, and Cloudflare bindings in one verifiable Blood 0.0.25 file…
 - [javadroid/Bloodman](https://github.com/javadroid/Bloodman) - Clean-room Postman-compatible API client (Native Desktop GUI + CLI) written in Blood — HTTP/HTTPS, SSE, WebSocket, gRPC, Postman v2.1 & cURL.
 - [sunny-sips](https://github.com/JavaFXpert/sunny-sips) - A cheerful lemonade planner built with Blood and WebAssembly. Scale a recipe, make a shopping list and explore the code.
 - [blood-socketio](https://github.com/JellyPork/blood-socketio) - Socket.IO server and client for the Blood language. Experimental.
+- [switchblade-password-generator](https://github.com/jeremib/switchblade-password-generator) - Password generator extension for Switchblade (WebAssembly plugin written in Blood).
+- [typescript-to-blood](https://github.com/jnjolstad/typescript-to-blood) - Portbook: a TypeScript-to-Blood porting cookbook with tested examples on Cloudflare Workers (independent project).
 - [jondoescoding/artery](https://github.com/jondoescoding/artery) - Typed HTTP APIs with a docs page, in the shape of FastAPI, written in Blood.
 - [opencvx](https://github.com/JosueRhea/opencvx) - Test project: a rewrite of the Convex backend in Blood, multi-tenant and horizontally scalable.
 - [bloodbuzz](https://github.com/jpowersdev/bloodbuzz) - Glyphs writ in Blood. HarfBuzz text shaping engine ported to Blood (native & WebAssembly).
 - [blood-solidjs](https://github.com/jsjohnst/blood-solidjs) - SolidJS pages served from Blood's http server.
 - [runway](https://github.com/jthum/runway) - Experimental single-binary web server written in Blood, with Runnable site scripts.
 - [knorthfield/coagulate](https://github.com/knorthfield/coagulate) - A small static site generator, written in Blood.
-- [LeanFoundry/bloodgate](https://github.com/LeanFoundry/bloodgate) - Small, fast web server and reverse proxy for Linux, written in Blood and inspired by jetgate.
+- [cube-curve](https://github.com/kylesnowschwartz/cube-curve) - Card strength curves for the MTG Arena Powered Cube, written in Blood and compiled to WebAssembly.
+- [TraceKit](https://github.com/Lawrence1719/TraceKit) - Offline CLI that turns a noisy application log into a one-screen summary: severities, error window, top messages, HTTP codes. Written in…
+- [gate](https://github.com/LeanFoundry/gate) - Small, fast web server and reverse proxy for Linux, written in Blood and inspired by jetgate.
 - [fasthttpblood](https://github.com/lee101/fasthttpblood) - Partial fasthttp port to Blood with native HTTP/1.1 handlers, Go parity tests and loopback benchmarks.
 - [lesliesrussell/type-o](https://github.com/lesliesrussell/type-o) - A Blood-native static site generator that ships zero JavaScript.
 - [blood-inertia](https://github.com/logres-io/blood-inertia) - Inertia for Blood, over its own http package (experimental, unofficial).
 - [lucaswilliameufrasio/blood-lab](https://github.com/lucaswilliameufrasio/blood-lab) - Jogo de navegador e backend de ranking escritos em Blood, com simulador de partidas e comparação com Rust.
+- [BloodShield](https://github.com/mahmoudahmed21113-hub/BloodShield) - Blazing-fast, zero-GC All-in-One Antivirus File Analyzer, Live Cloudflare Speed Test & Instant File Indexer (PDF/Word/RAR/Size) — built 100…
 - [bsearch](https://github.com/Markgatcha/bsearch) - Full-text search engine in Blood: library, CLI and Meilisearch-style HTTP server (BM25, inverted index, immutable segments).
 - [blood-login](https://github.com/marvel-254/blood-login) - Mobile-first login page written in Blood and compiled to WebAssembly. Published with GitHub Pages.
 - [axo](https://github.com/MasRama/axo) - The axios API for Blood: instances, interceptors, JSON, forms, redirects and timeouts.
 - [maxime-filippini/bloodstone](https://github.com/maxime-filippini/bloodstone) - Daily market data, portfolio returns and risk analytics in Blood, running on Cloudflare Workers.
 - [bloodbal](https://github.com/mcroydon/bloodbal) - A strict, CVE-hardened HTTP/1.1 & HTTP/2 reverse proxy and internal reproxy in pure Blood with statically-linked AWS-LC TLS 1.3.
 - [mcroydon/bloodstack](https://github.com/mcroydon/bloodstack) - Marketing sites, ecosystem hub, and uptime monitor for Bloodstack — standalone high-performance edge tools in pure Blood.
-- [pump](https://github.com/mmmphyun/pump) - Zero-allocation hybrid backend framework for Blood.
+- [blood-edf](https://github.com/mehdifanai/blood-edf) - Pure-Blood EDF/EDF+/BDF biosignal binary parser, Radix-2 FFT & Welch PSD spectral engine with zero-import client-side WebAssembly waveform…
+- [mmmphyun/pump](https://github.com/mmmphyun/pump) - Zero-allocation hybrid backend framework for Blood.
 - [Mr-Process/thrombin](https://github.com/Mr-Process/thrombin) - Reads a wasm module's section table straight from the binary and reports each size against an optional budget.
 - [blood-eventsource](https://github.com/mstuart/blood-eventsource) - Decode server-sent events incrementally in Blood.
 - [blood-formdata](https://github.com/mstuart/blood-formdata) - Encode and parse multipart file uploads in Blood.
@@ -218,16 +250,17 @@
 - [crumb-brigade](https://github.com/nearbycoder/crumb-brigade) - A tiny party at an enormous banquet. An illustrated single-player idle RPG with 90 recipes, built in Blood and WebAssembly.
 - [encore-for-one](https://github.com/nearbycoder/encore-for-one) - A single-player paper theatre time loop. Record your best take, teach a wind-up cast and reunite the company. Built in Blood and WebAssembly.
 - [starbell-foundry](https://github.com/nearbycoder/starbell-foundry) - Catch a star. Cast a bell. Wake the city. A single-player pinball adventure built with Blood and WebAssembly.
+- [paura](https://github.com/nigrosimone/paura) - HTTP/1.1 server framework written in Blood.
 - [typer](https://github.com/NOT16180/typer) - Minimalist monochrome typing practice app powered by Blood (11 KB WebAssembly + native terminal CLI).
 - [Ojoxux/workers-blood](https://github.com/Ojoxux/workers-blood) - PoC: run a Blood wasm32 module on Cloudflare Workers.
 - [greg](https://github.com/OneNoted/greg) - A Discord bot you mention and ask. Written in Blood, runs on Cloudflare Workers, knows Wynncraft.
-- [terrio-blood](https://github.com/opengeos/terrio-blood) - Pure-Blood geospatial raster, vector, and point cloud I/O engine ported from terrio (zero C dependencies, zero-import WebAssembly).
 - [blood-analytics-benchmarks](https://github.com/orloworks/blood-analytics-benchmarks) - Independent correctness and performance comparisons for Blood analytics across compilers, native code and WebAssembly.
 - [blood-math](https://github.com/orloworks/blood-math) - Dense numerical computing in Blood for native and WebAssembly, with Python and TypeScript bindings.
 - [blood-stats](https://github.com/orloworks/blood-stats) - Numerical statistics for Blood, with native and WebAssembly bindings.
 - [parla-blood](https://github.com/parlajs/parla-blood) - Typed i18n for Blood: a macro reads ICU and MessageFormat 2 messages at compile time.
 - [BloodyAPI](https://github.com/Pawlowski13/BloodyAPI) - Sinatra-style HTTP API library for Blood (anomalyco/blood).
 - [writer-blood](https://github.com/philippdubach/writer-blood) - A Mac editor for a Hugo blog, an early test of the Blood language.
+- [etiquette-cards](https://github.com/pleabargain/etiquette-cards) - Contemporary etiquette cards — a WebAssembly web app built with Blood.
 - [kindling-blood-lang](https://github.com/pleabargain/kindling-blood-lang) - Kindling, a pocket deck of 360 conversation starters, rewritten in Blood and WebAssembly. Port of pleabargain/kindling.
 - [skillet-spoon-cooking-classes](https://github.com/pleabargain/skillet-spoon-cooking-classes) - Cooking class storefront with a Blood WebAssembly admin engine for profit, break-even, ingredient, marketing and promotion estimates.
 - [wattmeter](https://github.com/pocroianu/wattmeter) - PC electricity cost calculator built with Blood and WebAssembly.
@@ -239,13 +272,11 @@
 - [ferroheme](https://github.com/rajkksns/ferroheme) - Iron meets Ichor — Blood-lang x Rust polyglot simulation, C-ABI FFI & WebAssembly hot-reload arena.
 - [RanXom/dracula](https://github.com/RanXom/dracula) - Small Express/Hono-style web framework for Blood built on pkg/http.
 - [caramel](https://github.com/RayenTellissy/caramel) - An experimental API framework written in Blood with typed routes, OpenAPI, access controls, and a project CLI. Benchmarks →.
-- [bloodrun](https://github.com/reyjakai/bloodrun) - Don't let GitHub be your single point of failure — 2.71 MiB Pure-Blood GitHub App CI server, Checks API, bidirectional Smart HTTP Git…
+- [bloodrun](https://github.com/reyjakai/bloodrun) - Don't let GitHub be your single point of failure — Blood 0.0.28 + C23 GitHub App CI server, Checks API, OpenSSH + Smart HTTP Git mirror…
 - [BloodTower](https://github.com/RickUsingGitHub/BloodTower) - PRISM BASTION — From-scratch zero-unsafe Blood Lang WASM tower defense (zero libs/assets).
 - [bloodydocs](https://github.com/rizperdana/bloodydocs) - BloodyDocs — local-first PDF studio powered by the Blood language and WebAssembly.
 - [rose](https://github.com/rtzll/rose) - An interactive ASCII rose with a heartbeat. Grown in Blood, compiled to WebAssembly.
 - [s04/blood-wasm](https://github.com/s04/blood-wasm) - WebAssembly runtime written in Blood, tested against the official WebAssembly spec testsuite.
-- [blood-libsql](https://github.com/samaluk/blood-libsql) - Pure Blood client for Turso and libSQL (Hrana v2 HTTP).
-- [bouze](https://github.com/sebastienros/bouze) - Pure-Blood, fast static site generator.
 - [focusblock](https://github.com/shriar/focusblock) - System-wide website blocker for Omarchy/Linux, written in Blood.
 - [blood-suite](https://github.com/silverstein/blood-suite) - Compile-time air-gapped, formally verified (pkg/verify), zero-upload WebAssembly open-source tools written in Blood for Legal E-Discovery…
 - [BSignalR](https://github.com/six-tech/BSignalR) - Pure-Blood port of dXn.SignalR v1.2.0 — SignalR protocol, Sans-I/O server, HTTP host, client, and codegen.
@@ -254,16 +285,17 @@
 - [blood-socks](https://github.com/sting8k/blood-socks) - SOCKS5 and HTTP CONNECT proxy client and server for Blood (compile-time host DNS isolation).
 - [rune-kit-blood-port](https://github.com/supercurio/rune-kit-blood-port) - Experimental partial port of selected Rune-Kit components to Blood 0.0.25 (macOS + Web/Wasm). Not an official Rune-Kit or Blood project.
 - [clickhouse-blood](https://github.com/SuperMohit/clickhouse-blood) - ClickHouse client for the Blood language: typed rows, streaming and batched inserts over HTTP.
+- [community-cms](https://github.com/tacio/community-cms) - A community website with news, events, forum and polls, comfortable for people over 60. Written in Blood, on Cloudflare Workers.
 - [takezoux2/blood-site](https://github.com/takezoux2/blood-site) - Starter website project written in the Blood programming language (0.0.22).
 - [parallel-worlds](https://github.com/Taskmaster-1/parallel-worlds) - A small city, two futures. Change one thing and watch what happens. Written in Blood.
-- [blood-altcha](https://github.com/tedin7/blood-altcha) - Pure-Blood ALTCHA SHA-256 Proof-of-Work challenge, solver, verifier, and WebAssembly target.
-- [blood-asn1](https://github.com/tedin7/blood-asn1) - Pure-Blood ASN.1 DER/BER parser, Base64/PEM codec, CMS/PKCS#7 (.p7m) unwrapper, and X.509 v3 structural inspector with WebAssembly target.
-- [blood-dns-wire](https://github.com/tedin7/blood-dns-wire) - Pure-Blood RFC 1035 DNS wire codec, RFC 8484 DoH builder, and SPF/DMARC/DKIM diagnostics with WebAssembly target.
-- [tedin7/blood-exif](https://github.com/tedin7/blood-exif) - Pure-Blood EXIF/IPTC/XMP metadata inspector and lossless metadata stripper for JPEG, PNG, and WebP with WebAssembly target.
-- [blood-pdf-write](https://github.com/tedin7/blood-pdf-write) - Pure-Blood PDF 1.7 writer, WinAnsi Italian accents, lossless MediaBox crop, metadata stripper, and ToUnicode CMap decoder with WebAssembly…
+- [argine](https://github.com/tedin7/argine) - Pure-Blood ALTCHA SHA-256 Proof-of-Work challenge, solver, verifier, and WebAssembly target.
+- [bussola](https://github.com/tedin7/bussola) - Pure-Blood RFC 1035 DNS wire codec, RFC 8484 DoH builder, and SPF/DMARC/DKIM diagnostics with WebAssembly target.
 - [calco](https://github.com/tedin7/calco) - Calco: pure-Blood technical and legacy format toolkit for DXF, binary/ASCII STL, Wavefront OBJ, dBASE DBF, and RTF with WebAssembly target.
+- [ceralacca](https://github.com/tedin7/ceralacca) - Pure-Blood ASN.1 DER/BER parser, Base64/PEM codec, CMS/PKCS#7 (.p7m) unwrapper, and X.509 v3 structural inspector with WebAssembly target.
 - [corrente](https://github.com/tedin7/corrente) - Pure-Blood Miniflux v1 REST API client built on Blood's http.Client service seam.
 - [ksearch](https://github.com/tedin7/ksearch) - Fast Markdown full-text search engine and interactive knowledge-graph HTTP server written in Blood.
+- [pellicola](https://github.com/tedin7/pellicola) - Pure-Blood EXIF/IPTC/XMP metadata inspector and lossless metadata stripper for JPEG, PNG, and WebP with WebAssembly target.
+- [torchio](https://github.com/tedin7/torchio) - Pure-Blood PDF 1.7 writer, WinAnsi Italian accents, lossless MediaBox crop, metadata stripper, and ToUnicode CMap decoder with WebAssembly…
 - [tejasnafde/bloodsim](https://github.com/tejasnafde/bloodsim) - A deterministic fixed-step space flight simulation and snapshot codec in Blood, for native and WebAssembly.
 - [thpolitis/bloodpress](https://github.com/thpolitis/bloodpress) - A WordPress-compatible CMS written in Blood.
 - [tobiasfoerg/workers-blood](https://github.com/tobiasfoerg/workers-blood) - Experimental Cloudflare Workers SDK for Blood. Unstable, incomplete, and not production-ready.
@@ -283,3 +315,4 @@
 - [retry-lab](https://github.com/Yashraj-Gaikwad/retry-lab) - A Blood and WebAssembly lab for replaying payment worker crashes.
 - [blood-load](https://github.com/yuseferi/blood-load) - Load-test an HTTP server from the command line, written in Blood.
 - [blood-http-stream](https://github.com/zachgrayio/blood-http-stream) - Transport-independent incremental HTTP/1 response and SSE decoding for Blood.
+- [rhage](https://github.com/Zingzy/rhage) - Single-binary pure-Blood 4:4:4 remote desktop server (HTTP/3 WebTransport + Cauchy FEC + WebCodecs SDK).

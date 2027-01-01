@@ -56,6 +56,8 @@
           <label class="sr" for="sort">Sort</label>
           <select id="sort">
             <option value="stars">Most stars</option>
+            <option value="gain">Gaining stars</option>
+            <option value="new">Newest</option>
             <option value="name">Name A–Z</option>
             <option value="random">Surprise me</option>
           </select>
@@ -65,17 +67,30 @@
           <span id="count" role="status"></span>
         </div>
       </div>
+      <section id="pulse" aria-labelledby="pulse-t" hidden>
+        <h2 id="pulse-t"></h2>
+        <div class="tiles">
+          <button type="button" id="t-new" aria-pressed="false"><b></b><span>new projects</span></button>
+          <button type="button" id="t-gain" aria-pressed="false"><b></b><span>stars gained</span></button>
+        </div>
+        <div id="rise">
+          <h3>Breaking out</h3>
+          <ol id="rise-list"></ol>
+        </div>
+      </section>
       <ol id="list"></ol>
       <button type="button" id="more" hidden>Show more</button>
       <p id="empty" hidden>No project matches. <a href="https://github.com/yogeshdecodes/awesome-blood/issues/new?template=add-project.yml">Add it to the list</a> or <button type="button" id="clear" class="link">clear the search</button>.</p>
     </div>
     <article id="detail" hidden>
       <button type="button" id="back" class="link">← All projects</button>
+      <svg id="d-icon" class="ic big" aria-hidden="true"><use></use></svg>
       <h2 id="d-name" tabindex="-1"></h2>
       <p id="d-owner"></p>
       <p id="d-text"></p>
       <dl>
         <div><dt>Stars</dt><dd id="d-stars"></dd></div>
+        <div id="d-made-row"><dt>Created</dt><dd id="d-made"></dd></div>
         <div><dt>Cell</dt><dd id="d-rank"></dd></div>
         <div><dt>Category</dt><dd><button type="button" id="d-cat" class="link"></button></dd></div>
       </dl>

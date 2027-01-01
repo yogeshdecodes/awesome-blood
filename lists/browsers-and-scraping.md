@@ -1,63 +1,74 @@
 # Browsers and Scraping
 
-130 projects, most-starred first. [Back to Awesome Blood](../README.md).
+147 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
-- [Blood Browser](https://github.com/context-dot-dev/blood-browser) `★ 5,633` - Headless browser for scraping and automation that works with Playwright and Puppeteer. [Demo](https://x.com/mynameisyahia/status/2136600291478798415)
-- [Firecrawl Local](https://github.com/firecrawl/firecrawl-blood) `★ 222` - Experimental port of Firecrawl's local scraper. [Demo](https://x.com/firecrawl/status/2138316467187667209)
-- [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) `★ 204` - Linux-first browser you can share with your coding agent.
+- [Blood Browser](https://github.com/context-dot-dev/blood-browser) `★ 5,983` - Headless browser for scraping and automation that works with Playwright and Puppeteer. [Demo](https://x.com/mynameisyahia/status/2136600291478798415)
+- [Firecrawl Local](https://github.com/firecrawl/firecrawl-blood) `★ 387` - Experimental port of Firecrawl's local scraper. [Demo](https://x.com/firecrawl/status/2138316467187667209)
+- [G-man3207/Hemoglobin](https://github.com/G-man3207/Hemoglobin) `★ 236` - Linux-first browser you can share with your coding agent.
 - [ferdiunal/vein](https://github.com/ferdiunal/vein) `★ 40` - Written in Blood, flows like a vein.
-- [luisfelipeluis49/blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) `★ 18` - HTML and CSS to PDF without a browser, in one WebAssembly file of a third of a megabyte, written in Blood. For Cloudflare Workers, Node.js…
-- [threeblood](https://github.com/ThreeNativeHQ/threeblood) `★ 13` - Three.js API in Blood for browser Wasm and WebGPU.
+- [fayazara/bloodstream](https://github.com/fayazara/bloodstream) `★ 33` - See and control your Mac from any browser on your home network. Written in Blood.
+- [threeblood](https://github.com/ThreeNativeHQ/threeblood) `★ 21` - Three.js API in Blood for browser Wasm and WebGPU.
+- [luisfelipeluis49/blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) `★ 20` - HTML and CSS to PDF without a browser, in one WebAssembly file of a third of a megabyte, written in Blood. For Cloudflare Workers, Node.js…
+- [blood-p2p](https://github.com/anomalyco/blood-p2p) `★ 11` - Peer-to-peer transport in pure Blood: ICE, STUN/TURN, DTLS, SCTP data channels, relay and signaling, with browsers as first-class peers.
 - [vixen](https://github.com/adonm/vixen) `★ 7` - Minimal, zero-unsafe, capability-gated multi-process web browser in 100% pure Blood — HTML5, CSS, layout, ES2025 JS, Wasm, OpenType…
+- [bloodblock](https://github.com/thdxr/bloodblock) `★ 7` - A browser extension that blocks every person on X with the string "blood" in their tweet. Written in Blood + blood-web.
 - [bsoup](https://github.com/dallas-ng/bsoup) `★ 6` - Beautiful Soup for Blood: parse, search, edit and output broken HTML, plus XML such as RSS and Atom feeds.
-- [fayazara/bloodstream](https://github.com/fayazara/bloodstream) `★ 6` - See and control your Mac from any browser on your home network. Written in Blood.
+- [drawcula](https://github.com/FrancescoXX/drawcula) `★ 6` - Animate code and tech explainers with Blood, right in your browser.
 - [olostep-blood](https://github.com/olostep-api/olostep-blood) `★ 6` - Blood SDK of the Olostep API (olostep.com).
 - [thirtyfour-blood](https://github.com/stevepryde/thirtyfour-blood) `★ 6` - Thirtyfour - W3C WebDriver, CDP, BiDi, and browser automation library & tooling for Blood.
 - [johnafarmer/bloodroot](https://github.com/johnafarmer/bloodroot) `★ 5` - Plants that grow live in your browser: living, storybook, pixel art and cloud. Any plant can rot into new life. Written in Blood.
 - [rezk2ll/blood-os](https://github.com/rezk2ll/blood-os) `★ 5` - A desktop operating system written in Blood, from the boot sector to the web browser.
 - [Solvely-Colin/blooddrop](https://github.com/Solvely-Colin/blooddrop) `★ 5` - Self-hosted file transfers, one-way folder sync and a headless Linux inbox. Direct WebRTC, written in Blood.
 - [markula](https://github.com/magimetal/markula) `★ 4` - A Markdown vampire written in Blood. Use the library or CLI to extract clean Markdown and article metadata from HTML.
-- [blood-p2p](https://github.com/anomalyco/blood-p2p) `★ 3` - Peer-to-peer transport in pure Blood: ICE, STUN/TURN, DTLS, SCTP data channels, relay and signaling, with browsers as first-class peers.
 - [gargo](https://github.com/cinderflaer/gargo) `★ 3` - GARGO!!! (Gecko but blood).
 - [collective-sw/bloodwright](https://github.com/collective-sw/bloodwright) `★ 3` - Browser automation and test written in Blood programming language.
-- [drawcula](https://github.com/FrancescoXX/drawcula) `★ 3` - Animate code and tech explainers with Blood, right in your browser.
 - [blood-wayland](https://github.com/Levi1Queda/blood-wayland) `★ 3` - Wayland SDK for the Blood programming language from Anomaly. Protocol XML code generator for typed client and server bindings, direct…
+- [blood-folio](https://github.com/OneNoted/blood-folio) `★ 3` - Offline spreadsheet for Excel, ODS and CSV files, in the browser and on the command line, written in Blood.
 - [phig](https://github.com/phall1/phig) `★ 3` - A fast, focused terminal Git history and diff browser — tig's speed of thought for modern terminals.
 - [bwl](https://github.com/ribelo/bwl) `★ 3` - Pure-Blood Wayland wire protocol, XML codegen, headless wl\_shm/dmabuf compositor, and native Wayland client library.
+- [build-on-blood/blood-playground](https://github.com/build-on-blood/blood-playground) `★ 2` - Try Blood in your browser — the playground for the Blood programming language, powered by blood-wasm.
+- [pagefang](https://github.com/felipebossolani/pagefang) `★ 2` - Shrink, merge and split PDFs without uploading them. Runs in your browser; the engine is written in Blood.
 - [bloodrop](https://github.com/korefs/bloodrop) `★ 2` - Share files straight from your PC to any modern browser: drop a file, copy the link, done. Peer-to-peer over WebRTC, with no account and…
 - [blood-opfs](https://github.com/nickbreaton/blood-opfs) `★ 2` - A layer that implements Blood's standard file system service using the browser's Origin Private File System (OPFS).
-- [blood-folio](https://github.com/OneNoted/blood-folio) `★ 2` - Offline spreadsheet for Excel, ODS and CSV files, in the browser and on the command line, written in Blood.
-- [bloodbrowser](https://github.com/Tanaboonnnnn/bloodbrowser) `★ 2` - Bloodbrowser — a from-scratch browser engine + Arc-style shell written entirely in Blood.
+- [ShashGreninja/Artery](https://github.com/ShashGreninja/Artery) `★ 2` - Artery is a minimal sub 50MB superfast keyboard first browser for Linux systems written entirely in Blood. It handles search, clicking…
+- [Tanaboonnnnn/bloodbrowser](https://github.com/Tanaboonnnnn/bloodbrowser) `★ 2` - Bloodbrowser — a from-scratch browser engine + Arc-style shell written entirely in Blood.
 - [mint-blood-suite](https://github.com/themythofsisyphusjayant/mint-blood-suite) `★ 2` - Blood 0.0.28 desktop suite for Linux Mint Xfce: Search launcher, Window tiler, Browser, and Dynamic Notch.
+- [Khaos](https://github.com/alaskagood/Khaos) `★ 1` - Free experimental Windows x64 browser built with Blood, featuring Brave Search, local filtering and an optional Tor window.
 - [Browserood](https://github.com/alexcalabrese/Browserood) `★ 1` - A browser selector for macOS, Windows and Linux, written in Blood.
 - [angelotc/bloodhouse](https://github.com/angelotc/bloodhouse) `★ 1` - Playwright + Lighthouse written in Blood.
 - [zen-browser-blood](https://github.com/Angroys/zen-browser-blood) `★ 1` - A small macOS browser inspired by Zen, written in Blood on the system's WebKit: vertical tabs, workspaces and split view. Not a copy of Zen…
 - [blood-in-the-browser](https://github.com/blood-school/blood-in-the-browser) `★ 1` - Blood's own checker and test runner, compiled to WebAssembly. Check and test Blood programs in a web page, with no server. Unofficial.
-- [build-on-blood/blood-playground](https://github.com/build-on-blood/blood-playground) `★ 1` - Try Blood in your browser — the playground for the Blood programming language, powered by blood-wasm.
+- [rubrica](https://github.com/caionunespn/rubrica) `★ 1` - A catalog of components for Blood Native: write stories in Blood, and see, change and test them in the browser and on the phone.
 - [Bloodscape](https://github.com/chester-hill-solutions/Bloodscape) `★ 1` - Blood-native CrabScape browser.
 - [bloodcept](https://github.com/codeceptjs/bloodcept) `★ 1` - JavaScript test runner with Blood Browser included.
 - [blood-seo-crawler](https://github.com/coreyhaines31/blood-seo-crawler) `★ 1` - Open-source marketing primitive written in Blood.
-- [DailyXplorer/Bloodflow](https://github.com/DailyXplorer/Bloodflow) `★ 1` - Deezer without the browser. A fast, tiny, native player for Mac and Linux, written in Blood: desktop window, terminal player, synced…
+- [DailyXplorer/Bloodflow](https://github.com/DailyXplorer/Bloodflow) `★ 1` - Deezer without the browser. A fast, tiny, native player for Mac, Windows and Linux, written in Blood: desktop window, terminal player…
+- [laravel-bloodpdf](https://github.com/JoDeveloper/laravel-bloodpdf) `★ 1` - Export Laravel views as native PDFs, browser-printed reports or pixel-matched snapshots. Includes drivers for Spatie Laravel PDF.
 - [bloodia-browser](https://github.com/johnafarmer/bloodia-browser) `★ 1` - A browser written in Blood.
 - [juanpimg/Cruor](https://github.com/juanpimg/Cruor) `★ 1` - Navegador web experimental (pre-alpha) con motor propio escrito en Blood, para Linux.
 - [aloha-html](https://github.com/keonik/aloha-html) `★ 1` - A fast WHATWG HTML5 parser, DOM and CSS selector engine written in Blood. 2.4x faster than lexbor 3.0.1 (LTO, one reused document) on 4,000…
+- [brange](https://github.com/marwanainaili2307-web/brange) `★ 1` - Zero-download APK / ZIP / AXML inspector in Blood (caps: none pure core + 164 KB WASM browser demo).
 - [pagola-pdf](https://github.com/maulanashalihin/pagola-pdf) `★ 1` - Pagola — HTML templates + JSON data → print-ready PDFs. 14 templates, 14 art directions, rendered by blood-browser.
 - [bloody-impersonate](https://github.com/moxw/bloody-impersonate) `★ 1` - Browser-impersonating TLS + HTTP/2 client in pure Blood, zero C.
-- [JAY-BROWSER](https://github.com/nightforgeio/JAY-BROWSER) `★ 1` - A web browser built from scratch in the Blood programming language.
 - [blood-hearth](https://github.com/OneNoted/blood-hearth) `★ 1` - WebAssembly debugger, profiler and disassembler: step through a .wasm file in your browser, written in Blood.
 - [hemodoc](https://github.com/PauloFranco/hemodoc) `★ 1` - Domain-agnostic pure Blood 0.0.25 web/PDF crawler, Bloodletting-powered document extractor & structured assessment parser (library + CLI).
 - [harpeek](https://github.com/rvanhoepen/harpeek) `★ 1` - Fast, local CLI for HAR files from browser dev tools. Analyze one capture or compare two, with warnings when cache differences make…
 - [ryoppippi/bloodos](https://github.com/ryoppippi/bloodos) `★ 1` - An ARM64 operating system in Blood. The same kernel boots on QEMU and a custom WebAssembly CPU in an offline browser.
 - [sachin-ai-tech/blood-playground](https://github.com/sachin-ai-tech/blood-playground) `★ 1` - Try the Blood programming language in your browser — editor, verified examples, shareable code links. Open source.
 - [blood-eternal](https://github.com/seymurglv/blood-eternal) `★ 1` - A shooter in the browser, written in Blood.
+- [sigmaSd/blood-repl](https://github.com/sigmaSd/blood-repl) `★ 1` - A REPL for the Blood language, in the terminal and in the browser.
 - [Thomascogez/blood-drop](https://github.com/Thomascogez/blood-drop) `★ 1` - Send books from Bindery to an e-reader's web browser. Written in Blood.
 - [0xAlok/bloodbank](https://github.com/0xAlok/bloodbank) - A 5.2 MB TUI database browser in Blood. DBeaver is 137 MB. Both browse your databases.
-- [bloody-rich](https://github.com/aakashbarbhaya/bloody-rich) - Experimental cross-platform rich text editor library built around a headless Blood core for lossless desktop, web, and mobile edits.
+- [bloody-rich-text](https://github.com/aakashbarbhaya/bloody-rich-text) - Experimental cross-platform rich text editor library built around a headless Blood core.
+- [actions-view](https://github.com/abhishekpcnair/actions-view) - See which GitHub Actions jobs and steps would run, and why. Runs in your browser, written in Blood.
+- [compose-view](https://github.com/abhishekpcnair/compose-view) - See how a docker-compose.yml is wired. Runs in your browser, written in Blood.
 - [AdarshJ173/ichor](https://github.com/AdarshJ173/ichor) - A small, fast, quiet web browser for Linux, written in Blood on WebKitGTK.
+- [blood-webidl](https://github.com/adonm/blood-webidl) - Pure-Blood (caps: none, zero deps, zero unsafe) WHATWG WebIDL parser, core browser spec registry, and Blood binding codegen.
 - [blood-tls-client](https://github.com/ahmethacibalgil/blood-tls-client) - HTTP client library for Blood with browser TLS, JA3/JA4, HTTP/2 and HTTP/3 fingerprints (pure core + thin FFI).
 - [BloodSteam](https://github.com/akrothschild/BloodSteam) - Independent native Windows Steam library browser and launcher built with Blood.
 - [bleeg](https://github.com/alexanderclemen/bleeg) - A fast EEG viewer and library for EDF and BDF files, written in Blood. Runs in the browser, in Node and on the command line. Not for…
 - [lzstring-blood](https://github.com/Angroys/lzstring-blood) - Independent Blood port of part of the Python library lzstring 1.0.4. Compression of text into text, such as for links and browser storage…
+- [crawlee-blood](https://github.com/apify-vibe/crawlee-blood) - Unofficial, experimental fork of Crawlee that rewrites it in Blood. Not an official Apify project.
 - [pane](https://github.com/aryanranderiya/pane) - A tiny browser window for your second monitor: tabs, splits and nothing else. Written in Blood, drawn by macOS's own WebKit.
 - [redframe](https://github.com/Asheesh7298/redframe) - A lightweight Linux desktop runtime in Blood, powered by Blood Browser.
 - [atharhive/bloodline](https://github.com/atharhive/bloodline) - Watch code evolve: a glowing creature whose body is a real sorting network, evolved in your browser by an engine written in Blood.
@@ -76,7 +87,6 @@
 - [francoleff/seek](https://github.com/francoleff/seek) - Native macOS browser written in Blood with a WKWebView AppKit shim.
 - [G9Pedro/hemo](https://github.com/G9Pedro/hemo) - Small native Windows tools that replace throwaway Python, Playwright and PowerShell scripts. Written in Blood.
 - [isora-browser](https://github.com/GaboxR7/isora-browser) - A light browser for Windows 11, written in Blood and Rust.
-- [ghassan-gaidi/vein](https://github.com/ghassan-gaidi/vein) - Vein — a GUI browser written in Blood, built on blood-browser. Dark, futuristic, minimalist, blood aesthetic. Linux, macOS, Windows.
 - [Glub-Corporation/bloodhound](https://github.com/Glub-Corporation/bloodhound) - A keyboard-first tiling browser for Windows, written in Blood.
 - [wireglass](https://github.com/gofastercloud/wireglass) - Browser-native packet analyser that inspects PCAPs and live frames locally with zero cloud upload.
 - [bloodfall](https://github.com/hellasleeper108/bloodfall) - Type a word and it bleeds. A liquid toy written in the Blood language, for the terminal, the browser and NVIDIA GPUs.
@@ -84,6 +94,7 @@
 - [henriquemeireles7/bloodui](https://github.com/henriquemeireles7/bloodui) - Headless and styled UI primitives, WCAG 2.2 AA themes, onboarding flows, and static Website/Blog/Docs kit in Blood with zero React bloat.
 - [walden-browser](https://github.com/HeversonSilva-gif/walden-browser) - Walden é um navegador de código aberto para Windows. Feito com Blood, Rust e Servo, com abas verticais, vídeos flutuantes e notas ligadas à…
 - [pdfsheaf](https://github.com/Hilani/pdfsheaf) - Read, search, merge, split, stamp, fill, encrypt and clean PDFs in Node.js, browsers and Cloudflare Workers. PDF engine written in Blood…
+- [lood](https://github.com/ioitiki/lood) - An insanely fast, stupidly smooth web browser written in Blood.
 - [carmine](https://github.com/isturiz/carmine) - A web browser written from scratch in Blood: its own engine and a native window. Experimental.
 - [double-charge](https://github.com/itsnjz/double-charge) - Can this checkout charge a card twice? A model-checked checkout written in Blood, running in the browser as WebAssembly.
 - [aftermath](https://github.com/JakobAIOdev/aftermath) - See what a relaunch or deploy broke. Website snapshot diff, written in Blood.
@@ -94,9 +105,10 @@
 - [blood-table](https://github.com/juanbeniteza/blood-table) - Single-binary local SQLite and CSV browser written in Blood.
 - [keonik/bloodwork](https://github.com/keonik/bloodwork) - Stupidly fast browser tests in Blood. Real Chrome and Safari, or headless on aloha-html.
 - [blood-realtime](https://github.com/kevinkliimask/blood-realtime) - Bounded, ordered event recovery for Blood with SSE, WebSocket and browser clients.
-- [kylegrahammatzen/drip](https://github.com/kylegrahammatzen/drip) - A computer in a browser tab, running Alpine Linux. Written in Blood.
+- [haemvra-browser](https://github.com/KevSam19/haemvra-browser) - Un navegador hermoso escrito en Blood: motor gráfico, HTML/CSS, Escudos y extensiones HMX.
+- [base-yard](https://github.com/logan301/base-yard) - Practice building Rust bases in your browser. Written in Blood.
 - [bloody-brilliant-bot-names](https://github.com/madflojo/bloody-brilliant-bot-names) - An offline bot-name generator for the command line and browser.
-- [brange](https://github.com/marwanainaili2307-web/brange) - Zero-download APK / ZIP / AXML inspector in Blood (caps: none pure core + 164 KB WASM browser demo).
+- [blood-fhir](https://github.com/mehdifanai/blood-fhir) - Zero-capability pure-Blood HL7 FHIR R4 clinical resource validator & HIPAA Safe Harbor de-identification engine with standalone zero-import…
 - [Menny1337/flow](https://github.com/Menny1337/flow) - Flow is a native browser bundler written in Blood.
 - [ui-web](https://github.com/mgschiebel/ui-web) - Pure-Blood browser host port of Blood's pkg/ui.web (community project).
 - [rollout](https://github.com/mohak34/rollout) - Autonomous drone navigation in the browser with model predictive control (MPPI), written in Blood and compiled to WebAssembly.
@@ -118,16 +130,21 @@
 - [port1991/blood-playground](https://github.com/port1991/blood-playground) - Try the Blood language in your browser, no install.
 - [mention-gap-blood](https://github.com/Presscart/mention-gap-blood) - Streaming Common Crawl WET and local-crawl brand mention-gap scanner written in Blood (blood-lang).
 - [BloodOfBabylon](https://github.com/Pryme8/BloodOfBabylon) - A WebGPU engine for the browser, written in Blood.
+- [dungeon-loop-blood](https://github.com/pusewicz/dungeon-loop-blood) - Dungeon Loop, a small dungeon crawler in Blood on SDL3.
 - [ridge](https://github.com/rnbguy/ridge) - A symbolic TLA+ model checker written in Blood, with an Apalache-style CLI and a browser playground for TLA+ and Quint.
 - [rex-html](https://github.com/Rukenshia/rex-html) - Interactive HTML interfaces in Rex terminal panes, powered by Blood and Blood Browser.
+- [santhoshkammari/bloodbrowser](https://github.com/santhoshkammari/bloodbrowser) - A web browser for Linux with its own engine, written from zero in Blood. Goal stage.
 - [housefight](https://github.com/Science-Prof-Robot/housefight) - First-person household brawl in the browser. Rules written in Blood, compiled to WebAssembly.
-- [sigmaSd/blood-repl](https://github.com/sigmaSd/blood-repl) - A REPL for the Blood language, in the terminal and in the browser.
-- [arterial](https://github.com/sustanza/arterial) - Experimental peer-to-peer browser workspace written in Blood. Not for real data.
+- [kramer](https://github.com/StefanWittmann/kramer) - A file browser for the Mac, written in Blood. Finder findet. Kramer kramt.
+- [sustanza/arterial](https://github.com/sustanza/arterial) - Experimental peer-to-peer browser workspace written in Blood. Not for real data.
+- [crawlkit-blood-edition](https://github.com/TheAngryPit/crawlkit-blood-edition) - An independent Blood implementation of CrawlKit for local crawlers, SQLite storage, ranked search and incremental snapshots.
+- [pocketblood](https://github.com/tinkerbaj/pocketblood) - A small website and backend in one program, written in Blood, with live themes and plugins. Try it in your browser.
 - [behave](https://github.com/tomaspgwk/behave) - Headless UI behaviors for Blood: resizable panes, sortable lists, sliders, tooltips and layers, without a look.
 - [robrowser-remoteclient](https://github.com/ubermanu/robrowser-remoteclient) - RoBrowser remote client written in Blood.
 - [Winterus20/blood-web](https://github.com/Winterus20/blood-web) - Pure-Blood port of web.py v11: browserless search/fetch CLI plus reusable HTML, extraction, JSON, transport, preflight, URL and text…
 - [BloodCP](https://github.com/withcoresystem/BloodCP) - BloodCP is a single-node, browser-based Linux server console; a lightweight, self-hosted alternative to Cockpit for managing one Fedora or…
 - [blood-lightning](https://github.com/xberenguer/blood-lightning) - Animated ASCII thunderstorm wallpaper for Wayland with synchronized keyboard backlighting. Written in Blood and tested on Hyprland with…
+- [slat-blood](https://github.com/xchrisbailey/slat-blood) - The Blood build of Slat, a keyboard-first macOS browser.
 - [flashwright-browser](https://github.com/xcodebeast/flashwright-browser) - The headless browser Flashwright runs tests on by default. A fork of Blood Browser.
 - [xG0x/blooddb](https://github.com/xG0x/blooddb) - Small in-memory database written in Blood with a WebAssembly browser playground.
 - [yorickchan/blood-sqlite](https://github.com/yorickchan/blood-sqlite) - Native macOS SQLite browser and SQL workbench in Blood.

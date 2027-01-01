@@ -663,6 +663,39 @@
       "name": "Heme",
       "description": "Machine learning library with autograd, LLM training and fine-tuning, and an inference server with an OpenAI-compatible API.",
       "category": "Machine Learning and Speech"
+    },
+    {
+      "repo": "anomalyco/deadbolt",
+      "description": "Local-first password manager that syncs devices peer to peer. Not audited yet.",
+      "category": "Security and Cryptography"
+    },
+    {
+      "repo": "mohakchakraborty2004/bloodroid-studio",
+      "name": "Bloodroid Studio",
+      "description": "Desktop IDE for Android apps, with a Blood backend.",
+      "category": "Mobile"
+    },
+    {
+      "repo": "parthchilwerwar/Scarlet",
+      "description": "Native code editor with a built-in coding agent.",
+      "category": "Editor Support"
+    },
+    {
+      "repo": "spinualexandru/raylib-blood",
+      "description": "Port of the raylib game library for Linux desktops.",
+      "category": "Games and Emulators"
+    },
+    {
+      "repo": "SyedMuzamilM/vessel",
+      "name": "Vessel",
+      "description": "Container engine with image builds, Compose, a terminal UI and a desktop app.",
+      "category": "Infrastructure and Observability"
+    },
+    {
+      "repo": "komplexkonjugat/bloath",
+      "name": "Bloath",
+      "description": "Proves that an optimized rewrite still does what the simple version did.",
+      "category": "Developer Tools"
     }
   ],
   "exclude": [

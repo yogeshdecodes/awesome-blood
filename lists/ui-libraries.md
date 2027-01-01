@@ -1,34 +1,37 @@
 # UI Libraries
 
-54 projects, most-starred first. [Back to Awesome Blood](../README.md).
+60 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
-- [Mail-0/BloodUI](https://github.com/Mail-0/BloodUI) `★ 212` - GPUI replicated in Bloodlang with full parity.
-- [PoraUI](https://github.com/Porabuild/PoraUI) `★ 155` - Native component system with charts, formerly BloodHeroUI. [Demo](https://x.com/serg_vecher/status/2137492065919664439)
-- [stebe](https://github.com/joshp123/stebe) `★ 79` - Compiled UI language for native iOS 27 SwiftUI apps, built for AI coding agents and Swift engineers.
-- [SerumUI](https://github.com/rishabhx29/serumui) `★ 45` - Copy-paste component library and registry.
+- [Mail-0/BloodUI](https://github.com/Mail-0/BloodUI) `★ 217` - GPUI replicated in Bloodlang with full parity.
+- [PoraUI](https://github.com/Porabuild/PoraUI) `★ 187` - Native component system with charts, formerly BloodHeroUI. [Demo](https://x.com/serg_vecher/status/2137492065919664439)
+- [stebe](https://github.com/joshp123/stebe) `★ 82` - Compiled UI language for native iOS 27 SwiftUI apps, built for AI coding agents and Swift engineers.
+- [SerumUI](https://github.com/rishabhx29/serumui) `★ 50` - Copy-paste component library and registry.
 - [clots](https://github.com/devagrawal09/clots) `★ 26` - Reactive native UI from ReactiveScript components. [Demo](https://x.com/devagrawal09/status/2135752301629301070)
-- [bloodcn](https://github.com/dazacode/bloodcn) `★ 18` - Native components in the style of shadcn/ui.
+- [bloodcn](https://github.com/dazacode/bloodcn) `★ 22` - Native components in the style of shadcn/ui.
 - [blood-react-compiler](https://github.com/saadel/blood-react-compiler) `★ 5` - A TSX/JSX React Compiler written in Blood.
 - [ewgenius/cells](https://github.com/ewgenius/cells) `★ 4` - Entity Component System framework in pure Blood.
-- [stratum](https://github.com/tanishq-kumar/stratum) `★ 4` - Low-memory, high-performance layered (Sugiyama) graph layout engine written in Blood - 54.8 KiB WebAssembly (React Flow, elkjs/dagre…
+- [tanishq-kumar/stratum](https://github.com/tanishq-kumar/stratum) `★ 4` - Low-memory, high-performance layered (Sugiyama) graph layout engine written in Blood - 54.8 KiB WebAssembly (React Flow, elkjs/dagre…
+- [blood-starterkit](https://github.com/superbyte23/blood-starterkit) `★ 2` - Blood programming language with third party blood-ui framework.
 - [blood-plasma](https://github.com/TechDev009/blood-plasma) `★ 2` - Copy-in UI components, charts and icons for the Blood language. Native and WebAssembly.
 - [tsiresymila1/vein](https://github.com/tsiresymila1/vein) `★ 2` - Your whole app in one program: a full-stack web framework, written in Blood.
 - [blood-gui-framework](https://github.com/tthayer/blood-gui-framework) `★ 2` - A framework for writing GUI applications with the Blood language (pkg/ui), distilled from building a production outline-style GUI…
+- [anttikissa/bite](https://github.com/anttikissa/bite) `★ 1` - Fine-grained, SolidJS-style reactive DOM framework for Blood WebAssembly with streaming code/data and state-preserving HMR.
 - [BloodlineUI](https://github.com/boomytc/BloodlineUI) `★ 1` - Independent native UI design system for Blood — 85 interactive designs across 25 desktop scenarios.
 - [blood-discord-http](https://github.com/Kyza/blood-discord-http) `★ 1` - Reactive Discord UI library in Blood over HTTP interactions (no gateway): slash commands, Components V2, modals, autocomplete; native…
 - [lyn-blood](https://github.com/lynjsx/lyn-blood) `★ 1` - Server-first JSX components in Blood: server functions, reactive state and live updates. In development, no release yet.
+- [rhyver](https://github.com/planetabhi/rhyver) `★ 1` - Web UI framework for Blood that compiles to WebAssembly.
 - [dropet](https://github.com/raythurman2386/dropet) `★ 1` - A tiny blood-drop desktop pet in pure Blood: Tamagotchi care loop, Grok Bot tick eyes, 120x80 pixel art. Terminal, always-on-top desktop…
 - [blood-material](https://github.com/sargunv/blood-material) `★ 1` - Material 3 Expressive design system and component library for Blood (pkg/ui).
 - [vetro](https://github.com/tedin7/vetro) `★ 1` - Vetro: pure-Blood Apple-inspired SSR web design system with WCAG light/dark themes, XSS-safe components, and GuideSpec HTML + JSON-LD…
 - [tethor/artery](https://github.com/tethor/artery) `★ 1` - Blazing-fast native download manager (IDM alternative) written in Blood — parallel ranged downloads, resume, polished shadcn-style desktop…
 - [blooding](https://github.com/vinny/blooding) `★ 1` - A native-first design system for Blood.
-- [wevm/sanguine](https://github.com/wevm/sanguine) `★ 1` - Tiny chart engine, in Blood.
+- [mazuma](https://github.com/wevm/mazuma) `★ 1` - Tiny chart engine, in Blood.
 - [plasma-ui](https://github.com/zomlit/plasma-ui) `★ 1` - A native desktop component library for Blood, built on ui and ui.kit.
 - [bloodarchy](https://github.com/314r/bloodarchy) - Live themes, Hyprland rounding, Lucide icons, and 15 core controls for pkg/ui.
 - [blood-ui-gallery](https://github.com/AlexeyTsvetkov/blood-ui-gallery) - A gallery of the Blood language UI components (ui.kit).
 - [asciichartpy-blood](https://github.com/Angroys/asciichartpy-blood) - Independent Blood port of part of the Python library asciichartpy 1.5.25. Line charts in the terminal. Pre-alpha; build it yourself on…
 - [lttb-blood](https://github.com/Angroys/lttb-blood) - Independent Blood port of part of the Python library lttb 0.3.2. Thinning out time series for charts without losing the peaks. Pre-alpha…
-- [anttikissa/bite](https://github.com/anttikissa/bite) - Fine-grained, SolidJS-style reactive DOM framework for Blood WebAssembly with streaming code/data and state-preserving HMR.
+- [omniaui-blood-starter-kit](https://github.com/Birdycom/omniaui-blood-starter-kit) - Blood starter kit for web apps: html templates, OmniaCSS, OmniaUI components, icons and a safe contact form (experimental).
 - [blood-short-url](https://github.com/Chanzhaoyu/blood-short-url) - Lightweight short link service in Blood with SQLite persistence, LRU caching, click analytics, and a React admin console.
 - [bloodshad](https://github.com/CleanSlice/bloodshad) - Shadcn-style UI components written in Blood with an interactive WebAssembly gallery.
 - [spiral](https://github.com/cococool13/spiral) - Wallpaper and resume tools for Mac.
@@ -36,6 +39,7 @@
 - [pdu-blood](https://github.com/founderplus-labs/pdu-blood) - Pdu 0.24.1 rewritten in Blood: same chart, JSON and exit codes, faster than the Rust original. Maintained by Founderplus Labs.
 - [pulp-bordersquirrel](https://github.com/gofastercloud/pulp-bordersquirrel) - PulpCMS content repository for bordersquirrel.io and product subdomains (Bordersquirrel Design System, Cloudflare Workers Static Assets).
 - [bplot](https://github.com/guillechuma/bplot) - Publication-ready charts from one command.
+- [bloody-ui](https://github.com/hackrlabsinc/bloody-ui) - UI components for Blood apps.
 - [bloodseal](https://github.com/HarjjotSinghh/bloodseal) - Turn a program written in Blood into a Mac app: icon, .app, signature and .dmg.
 - [healingpro/siphon](https://github.com/healingpro/siphon) - Preview windows by hovering over an app’s Dock icon on macOS. Built with Blood.
 - [jtr-code/bloodscan](https://github.com/jtr-code/bloodscan) - Fast local codebase, broken Markdown link, and tech-debt scanner built with Blood and React.
@@ -51,8 +55,10 @@
 - [blood-eventemitter](https://github.com/R3DIANCE/blood-eventemitter) - Event emitter, typed event bus and publish/subscribe for Blood (observer pattern): topics, queues, derived state, and shared events for…
 - [reallyfast-design](https://github.com/really-fast-software/reallyfast-design) - Shared Craft Design System tokens (Pure Blood rf\_design + web tokens.css, WCAG AA verified).
 - [castline](https://github.com/s3nthilg0pal/castline) - Personal self-hosted diecast car collection manager built with Blood, PostgreSQL, React, Vite+, and TanStack.
-- [mac-digital-wellbeing](https://github.com/Satyamjha108/mac-digital-wellbeing) - Zero-sudo Screen Time & calibrated nanojoule battery attribution for Apple Silicon — Swift 6.4 + Blood 0.0.27 (747KB native engine + 2.0KB…
 - [bloodcue-core](https://github.com/sh4869221b/bloodcue-core) - Shared native BloodCue playback, comments and player UI library.
 - [tzBar](https://github.com/sitzetzu/tzBar) - Multi-TimeZone taskbar widget with date and time difference.
 - [BReactive](https://github.com/six-tech/BReactive) - Framework-independent reactive state and incremental collections for Blood (port of dXn.Reactive).
+- [sang-ui](https://github.com/tacigar/sang-ui) - The UI library for Blood lang.
 - [blood-cells](https://github.com/uxderrick/blood-cells) - An opinionated component library written in Blood.
+- [omarchy](https://github.com/VampiricHQ/omarchy) - A reversible Omarchy theme built with Blood. Explore 15 animated 4K wallpapers, custom icons, adaptive cursors and a matching T3 Code theme.
+- [blood-web-ports](https://github.com/Zhang-JiahangH/blood-web-ports) - Use JavaScript widgets in blood-web v4 islands. Ordered commands, typed adapters and live CodeMirror and Chart.js examples.

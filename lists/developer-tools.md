@@ -1,51 +1,62 @@
 # Developer Tools
 
-190 projects, most-starred first. [Back to Awesome Blood](../README.md).
+210 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
-- [s-kris/transfuse](https://github.com/s-kris/transfuse) `★ 593` - API client that imports Postman and Bruno collections. [Demo](https://x.com/_skris/status/2137915490198814955)
-- [Blood Scanner](https://github.com/hashgraph-online/blood-scanner) `★ 210` - Checks projects for leaked secrets and supply chain risks.
-- [thorn](https://github.com/anomalyco/thorn) `★ 160` - A package manager and build system with JavaScript recipes, written in Blood.
-- [anveld-dev/bandage](https://github.com/anveld-dev/bandage) `★ 80` - Finds dead code, unused dependencies, import cycles, repeated code and tangled functions in Blood workspaces.
-- [stlaplus](https://github.com/vjeux/stlaplus) `★ 76` - STLA+: a faster, drop-in replacement for the TLA+ tools, without Java.
-- [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) `★ 46` - Reproducible benchmarks against Rust, C, C++, Go and Zig, including the ones Blood loses.
-- [blood-nix](https://github.com/grisetio/blood-nix) `★ 40` - Nix packages, templates and an offline builder.
-- [Blood Anything](https://github.com/nazeeh111/blood-anything) `★ 33` - Finds slow code in other languages, ports it to Blood and checks the result.
-- [bpip](https://github.com/tryalan-ai/bpip) `★ 30` - Drop-in replacement for pip.
-- [luizsdev/BloodKit](https://github.com/luizsdev/BloodKit) `★ 22` - Native Blood modules for Node.js, Python and C. [Demo](https://x.com/mollusdev/status/2136998398809296946)
+- [s-kris/transfuse](https://github.com/s-kris/transfuse) `★ 749` - API client that imports Postman and Bruno collections. [Demo](https://x.com/_skris/status/2137915490198814955)
+- [Blood Scanner](https://github.com/hashgraph-online/blood-scanner) `★ 257` - Checks projects for leaked secrets and supply chain risks.
+- [ogentoai/bloodstat](https://github.com/ogentoai/bloodstat) `★ 248` - The PostHog alternative that is one program and a 2 MB download. Keep your PostHog SDK, change 2 lines. Written in Blood.
+- [thorn](https://github.com/anomalyco/thorn) `★ 172` - A package manager and build system with JavaScript recipes, written in Blood.
+- [stlaplus](https://github.com/vjeux/stlaplus) `★ 85` - STLA+: a faster, drop-in replacement for the TLA+ tools, without Java.
+- [anveld-dev/bandage](https://github.com/anveld-dev/bandage) `★ 81` - Finds dead code, unused dependencies, import cycles, repeated code and tangled functions in Blood workspaces.
+- [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) `★ 52` - Reproducible benchmarks against Rust, C, C++, Go and Zig, including the ones Blood loses.
+- [blood-nix](https://github.com/grisetio/blood-nix) `★ 41` - Nix packages, templates and an offline builder.
+- [Blood Anything](https://github.com/nazeeh111/blood-anything) `★ 35` - Finds slow code in other languages, ports it to Blood and checks the result.
+- [bpip](https://github.com/tryalan-ai/bpip) `★ 31` - Drop-in replacement for pip.
+- [luizsdev/BloodKit](https://github.com/luizsdev/BloodKit) `★ 23` - Native Blood modules for Node.js, Python and C. [Demo](https://x.com/mollusdev/status/2136998398809296946)
+- [Bloath](https://github.com/komplexkonjugat/bloath) `★ 20` - Proves that an optimized rewrite still does what the simple version did.
 - [blood-samples](https://github.com/closetheloop-dev/blood-samples) `★ 7` - Blood sample programs for TypeScript and Rust developers.
+- [MylesBorins/bloodpact](https://github.com/MylesBorins/bloodpact) `★ 7` - Node-API (N-API) bindings and CLI for writing native Node.js extensions in Blood.
 - [r10n](https://github.com/pruthivithejan/r10n) `★ 7` - A modern, versatile automation toolkit for bulk operations.
+- [bloodfolio](https://github.com/bloodfolio/bloodfolio) `★ 6` - Discover apps built with Blood and track their GitHub activity, releases and open issues.
 - [0xmmhh/bloodfetch](https://github.com/0xmmhh/bloodfetch) `★ 5` - Terminal snapshot of Git repository. Written in Blood.
-- [bloodfolio](https://github.com/bloodfolio/bloodfolio) `★ 5` - Discover apps built with Blood and track their GitHub activity, releases and open issues.
+- [bh](https://github.com/maria-rcks/bh) `★ 5` - Gh, but it starts instantly.
 - [pathogen](https://github.com/drj613/pathogen) `★ 4` - Mutation testing in Blood.
 - [bloodgates](https://github.com/johnsonav1992/bloodgates) `★ 4` - A fast, zero-config software craftsmanship gate written in Blood, inspired by Uncle Bob's Clean Code principles.
-- [bh](https://github.com/maria-rcks/bh) `★ 4` - Gh, but it starts instantly.
 - [wlkr-si/bgit](https://github.com/wlkr-si/bgit) `★ 4` - Git's everyday commands, with big reads split between your cores. Written in Blood.
 - [blood-html-template](https://github.com/grierj/blood-html-template) `★ 3` - Context-aware Go-style HTML template engine in pure Blood (caps: none).
 - [iii-hq/blood-sdk](https://github.com/iii-hq/blood-sdk) `★ 3` - The iii SDK for the Blood language.
+- [blood-repos](https://github.com/k1lgor/blood-repos) `★ 3` - Bloody-themed dashboard of the Blood ecosystem on GitHub: topic:blood repos cross-checked against root package.blood / workspace.blood…
+- [bnpm](https://github.com/kumarrishav/bnpm) `★ 3` - A fast, secure Node.js package manager written in Blood: global virtual store, pnpm-style isolation, npm/pnpm/Bun-compatible.
 - [maria-rcks/bdiff](https://github.com/maria-rcks/bdiff) `★ 3` - Diff, but faster.
 - [bed](https://github.com/maria-rcks/bed) `★ 3` - Sed, but faster.
 - [bit](https://github.com/maria-rcks/bit) `★ 3` - Git, but faster.
 - [restate-sdk-blood](https://github.com/MohamedBassem/restate-sdk-blood) `★ 3` - Restate SDK for the Blood language, built on restate-sdk-shared-core.
-- [MylesBorins/bloodpact](https://github.com/MylesBorins/bloodpact) `★ 3` - Node-API (N-API) bindings and CLI for writing native Node.js extensions in Blood.
+- [RustByHand/marrow](https://github.com/RustByHand/marrow) `★ 3` - Blood's core ideas as a plain Rust library. Proof of concept.
 - [smrdotgg/bdiff](https://github.com/smrdotgg/bdiff) `★ 3` - A fast diff in pure Blood that can take the place of GNU diff: all its options and formats, checked byte for byte.
-- [kit](https://github.com/andreicstoica/kit) `★ 2` - Run several Git worktrees at once. Written in Blood.
+- [andreicstoica/kit](https://github.com/andreicstoica/kit) `★ 2` - Run several Git worktrees at once. Written in Blood.
+- [temporal-blood](https://github.com/bravehager/temporal-blood) `★ 2` - A Temporal SDK in pure Blood, with an in-process server for deterministic simulation testing.
 - [bloodfmt](https://github.com/devalade/bloodfmt) `★ 2` - A source formatter for the Blood language, written in Blood.
-- [blood-repos](https://github.com/k1lgor/blood-repos) `★ 2` - Bloody-themed dashboard of the Blood ecosystem on GitHub: topic:blood repos cross-checked against root package.blood / workspace.blood…
-- [bnpm](https://github.com/kumarrishav/bnpm) `★ 2` - A fast, secure Node.js package manager written in Blood: global virtual store, pnpm-style isolation, npm/pnpm/Bun-compatible.
+- [bloodier](https://github.com/filipecabaco/bloodier) `★ 2` - Blood = Elixir toolkit.
 - [bcore](https://github.com/maria-rcks/bcore) `★ 2` - Cat, sort, cp and the rest, but faster.
 - [rahulchhabria/sentry-blood](https://github.com/rahulchhabria/sentry-blood) `★ 2` - An unofficial Sentry SDK for Blood.
-- [RustByHand/marrow](https://github.com/RustByHand/marrow) `★ 2` - Blood's core ideas as a plain Rust library. Proof of concept.
+- [decant](https://github.com/Sergiom16sb/decant) `★ 2` - A Homebrew-compatible bottle client written in Blood. Pre-1.0, not for production.
 - [BloodModel](https://github.com/snkh0111/BloodModel) `★ 2` - Native mathematical modeling and multi-criteria decision making in Blood. Entropy weighting, TOPSIS, adaptive ranking, and reproducible…
 - [steveyackey/bloodtest](https://github.com/steveyackey/bloodtest) `★ 2` - Runs only the tests a change can reach, in many languages. Written in Blood.
+- [hemoglob](https://github.com/Twigpine/hemoglob) `★ 2` - Minimatch, rewritten in Blood. Same answers as the original on 5,401,418 tests. An unofficial port, by Twigpine.
+- [666-Quant/blood-anything](https://github.com/666-Quant/blood-anything) `★ 1` - Check a Blood port against the program it replaces. Record, replay, diff and gate Python, JavaScript/TypeScript and Rust migrations to Blood.
+- [polymarket-sdk](https://github.com/bloodports/polymarket-sdk) `★ 1` - Polymarket SDK ported to Blood.
 - [ecosystem-watch](https://github.com/build-on-blood/ecosystem-watch) `★ 1` - Public read-only record of projects built with the Blood language: verified builds, digests, and open leads.
 - [dagger/blood-sdk](https://github.com/dagger/blood-sdk) `★ 1` - Develop Dagger modules in Blood.
 - [columns](https://github.com/Dava96/columns) `★ 1` - Columns gives developers field-level control over structure-of-arrays storage in Blood. By leveraging knowledge of their data and access…
 - [refine](https://github.com/Dava96/refine) `★ 1` - Refine uses refinement types in Blood to pack values into fewer bits. Developers can keep their existing structs and use ranges, fixed text…
-- [dylang/bloodhound](https://github.com/dylang/bloodhound) `★ 1` - Highlights and explains Blood code on GitHub.
+- [dylang/bloodhound](https://github.com/dylang/bloodhound) `★ 1` - Highlights and explains Blood code on GitHub, GitHub Enterprise and Tangled.
 - [urubu](https://github.com/ebastos/urubu) `★ 1` - A native code health analyzer for Blood: dead code, complexity, duplication, architecture and Git regression checks.
 - [blood-fallow](https://github.com/fallow-rs/blood-fallow) `★ 1` - Codebase analysis for Blood projects, written in Blood: dead code, unused dependencies, namespace cycles, boundaries, complexity, and…
+- [g2ctl](https://github.com/gnutella2-community/g2ctl) `★ 1` - Experimental Gnutella2 CLI written in Blood. Alpha research project for protocol testing. Not for production use.
 - [ferrorod](https://github.com/heywindy/ferrorod) `★ 1` - PySpark tests without a JVM: one small program that speaks Spark Connect, written in Blood.
+- [hoangvu12/sinew](https://github.com/hoangvu12/sinew) `★ 1` - Reusable interface behaviors for Blood, ported from Vercel's UI SDK.
 - [Jecobe/BloodCord](https://github.com/Jecobe/BloodCord) `★ 1` - RustCord's CPU-heavy core ported to the Blood language, with a benchmark (noncommercial, unaffiliated).
+- [deck-forge](https://github.com/kevin15011/deck-forge) `★ 1` - Parallel work for Deck with isolated Git worktrees, written in Blood (experimental).
 - [blood-proctail](https://github.com/magimetal/blood-proctail) `★ 1` - Run commands from Blood and keep a bounded buffer of recent output. Get the exit status and discarded byte count, and keep partial output…
 - [blood-ndvi-bench](https://github.com/Mahdikalantari555/blood-ndvi-bench) `★ 1` - NDVI benchmark on a real Sentinel-2 scene: Blood vs Rust vs C vs Python/NumPy.
 - [btmpl](https://github.com/Markgatcha/btmpl) `★ 1` - Jinja2-compatible template engine in Blood: library, CLI, 50-case compat suite, benchmarks.
@@ -56,24 +67,27 @@
 - [bloody-posthog](https://github.com/PostHog/bloody-posthog) `★ 1` - A PostHog SDK for Blood.
 - [p5d](https://github.com/prjctimg/p5d) `★ 1` - Friendly daemon for reloading and debugging p5.js sketchspaces.
 - [blood-replay](https://github.com/riccardomerolla/blood-replay) `★ 1` - Record the calls a Blood service receives and replay them in tests.
-- [decant](https://github.com/Sergiom16sb/decant) `★ 1` - A Homebrew-compatible bottle client written in Blood. Pre-1.0, not for production.
 - [brslint](https://github.com/stescobedo92/brslint) `★ 1` - An extremely fast Rust linter and safe autofixer written 100% in Blood with zero external dependencies beyond Blood's standard library.
 - [suwupnil/bloodtree](https://github.com/suwupnil/bloodtree) `★ 1` - Fast drop-in rewrite of Homebrew tree v2.3.2 in pure Blood.
 - [diffhance](https://github.com/tlil/diffhance) `★ 1` - Utility for preprocessing each side of a diff before diffing.
 - [blood-bindgen](https://github.com/untacorp/blood-bindgen) `★ 1` - Pure Blood (v0.0.25) ABI-verified C header FFI binding generator backed by libclang.
 - [bjsonpath](https://github.com/vedantdadhich21/bjsonpath) `★ 1` - RFC 9535 JSONPath in Blood — 753/753 compliance, 2.75× faster than Rust serde\_json\_path.
+- [vilmerfrost/bgit](https://github.com/vilmerfrost/bgit) `★ 1` - Zero-spawn Pure-Blood Git library, CLI & .bext engine with in-memory merge-tree, rev-parse, and bsafe fencing.
 - [blood-watchexec](https://github.com/yuseferi/blood-watchexec) `★ 1` - Run a command again whenever files change: a partial watchexec port, written in Blood.
 - [aw-client-blood](https://github.com/0xbrayo/aw-client-blood) - ActivityWatch client library and CLI, written in Blood.
+- [bloodstack-lint](https://github.com/0xLulzSec/bloodstack-lint) - Linting for Blood Lang — static checks, formatting and style rules for clean code.
+- [bloodstack-test](https://github.com/0xLulzSec/bloodstack-test) - Testing for Blood Lang — fast tests, assertions, mocks and coverage.
+- [bloodsplit](https://github.com/AbtinDahaei/bloodsplit) - LangChain's RecursiveCharacterTextSplitter ported to the Blood language, usable from Python. Same chunks on 6,077 parity cases; 2.5–8.6×…
 - [WhatsAppWeb-Blood](https://github.com/Ada9digit/WhatsAppWeb-Blood) - WhatsApp Web in its own window, one private profile per account. Written in Blood using Webview2.
 - [adamite-toolkit](https://github.com/AdamiteLinux/adamite-toolkit) - Command-line toolkit for Adamite.
 - [plasma-overlay](https://github.com/adelvillar1/plasma-overlay) - Plasma overlay (L1 pure) u2014 screen-space label declutter, box/point hit-test, click test.
 - [plasma-viewcard](https://github.com/adelvillar1/plasma-viewcard) - Plasma viewcard (L2 adapter (ui)) u2014 generic pkg/ui modal view-card toolkit: scrim/backdrop-close shell + centred fixed panel/corner…
 - [plasma-weather](https://github.com/adelvillar1/plasma-weather) - Plasma weather (L1 pure) u2014 v0.2.0: spread bake (32 bands, worst band 1.62 ms SCT / 0.96 OVC, hash-identical to , status ), 26 tests…
 - [adonm/blood-bm25](https://github.com/adonm/blood-bm25) - Pure-Blood (caps: none, zero unsafe, zero FFI) Okapi BM25 full-text search index with Roaring bitmaps, positional phrase/slop, prefix/fuzzy…
-- [blood-woff](https://github.com/adonm/blood-woff) - Pure-Blood (caps: none, zero unsafe, zero FFI) WOFF 1.0 and WOFF 2.0 web font decoder producing 4-byte-aligned SFNT/OpenType bytes in memory.
 - [blinter](https://github.com/alexnicita/blinter) - A tiny Rust linter written in Blood. Nine checks, zero dependencies, no Cargo required.
 - [blood-bench-seedmoment](https://github.com/Alzarus/blood-bench-seedmoment) - Multi-language SeedMoment benchmark: Blood 0.0.26 vs Rust, Zig, C, and Python.
 - [momiji](https://github.com/andiasrafil/momiji) - Written in Blood — Japanese Red Maple edition of bonsai (Git worktrees, slim simulators, UI snapshot CLI in Blood 0.0.22).
+- [dotmanager](https://github.com/andrea-mortara/dotmanager) - Two-way dotfiles sync to a private GitHub repo, written in Blood.
 - [anything-that-has-blood.github.io](https://github.com/anything-that-has-blood/anything-that-has-blood.github.io) - The home page of the organization: open-source projects written in Blood.
 - [ocpp-blood](https://github.com/arthexis/ocpp-blood) - Experimental OCPP 1.6J implementation and comparative benchmarks in Blood.
 - [bwatch](https://github.com/AzrielTheHellrazor/bwatch) - A minimal, cross-platform file watcher and command runner written in Blood.
@@ -85,16 +99,16 @@
 - [blood-local-rails](https://github.com/blood-finance/blood-local-rails) - Domestic instant-payment validators and ISO 20022 pacs.008 profiles for AU NPP/Osko, US FedNow/RTP, EU SEPA Inst, and UK FPS in Blood.
 - [blood-vsr](https://github.com/blood-finance/blood-vsr) - Deterministic Viewstamped Replication (VSR) consensus state machine and VOPR fault simulator in Blood.
 - [blood-lang-code.github.io](https://github.com/blood-lang-code/blood-lang-code.github.io) - An index of experiments written in Blood, one repository per project.
-- [minijinja](https://github.com/Blood-Libs/minijinja) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Jinja2 template engine ported from mitsuhiko/minijinja.
+- [minijinja](https://github.com/Blood-Libs/minijinja) - Jinja2 template engine ported from mitsuhiko/minijinja.
 - [bmoi](https://github.com/blood-stack/bmoi) - A single-binary CLI that keeps a dotfiles folder and your live home files in step, both ways, with backups and no first-run guessing.
-- [polymarket-sdk](https://github.com/bloodports/polymarket-sdk) - Polymarket SDK ported to Blood.
-- [temporal-blood](https://github.com/bravehager/temporal-blood) - A Temporal SDK in pure Blood, with an in-process server for deterministic simulation testing.
+- [BloodPackages](https://github.com/BloodOpenSource/BloodPackages) - Blood.lang Package Manager.
 - [.github](https://github.com/build-on-blood/.github) - Organization profile, contributor and maintainer rules, brand assets, and community defaults for BoB (Build on Blood).
 - [benchfmt.blood](https://github.com/bwplotka/benchfmt.blood) - Golang.org/x/perf/benchfmt but for Blood language. Use benchstat on blood benchmarking results!
 - [cesarh1094/bloodwork](https://github.com/cesarh1094/bloodwork) - Runs your TypeScript tests, and finds the bugs they would miss. Written in Blood. No setup.
 - [dev](https://github.com/convesoft/dev) - One command to set up, build, test, check and release any repository.
 - [hematype](https://github.com/Coordinate-Cat/hematype) - Search Blood's standard library and packages by type, effects and failures.
 - [csvenke/bloodworks](https://github.com/csvenke/bloodworks) - Personal developer tools written in Blood.
+- [veinwind](https://github.com/danielgtmn/veinwind) - Just a test project: Tailwind CSS as one native binary, written in Blood. Not affiliated with Tailwind Labs.
 - [blood-nats](https://github.com/danieljohnmorris/blood-nats) - Pure-Blood, caps: none, zero-FFI sans-I/O NATS Core & JetStream protocol library for Blood v0.0.26.
 - [deathpwn](https://github.com/Deadmafiya/deathpwn) - Deathpwn is smartest bug bounty and penetration testing assistive tool that will make your bug bounty life much and more smooooooth :).
 - [theranos](https://github.com/designxdevelop/theranos) - A polyglot test runner written in Blood. Run existing suites, compare programs on the same input, shrink disagreements and replay failures.
@@ -103,13 +117,12 @@
 - [blood-bdd](https://github.com/donvargax/blood-bdd) - Gherkin scenarios as Blood tests: feature files become ordinary tests that blood test runs.
 - [drobson03/hemodiff](https://github.com/drobson03/hemodiff) - A diff that understands syntax: difftastic, ported to Blood.
 - [everyday-scripts-for-beginners](https://github.com/drunk-kraken/everyday-scripts-for-beginners) - Free everyday scripts for beginners: automate boring tasks with ready-to-run Blood script templates. Unofficial, by The Drunk Kraken.
-- [bpm](https://github.com/ducks/bpm) - Blood Package Manager — offline dependency review, capability diffs and verified source distribution for Blood.
+- [ducks/bpm](https://github.com/ducks/bpm) - Blood Package Manager — offline dependency review, capability diffs and verified source distribution for Blood.
 - [bleed-git](https://github.com/duketopceo/bleed-git) - Git-compatible version control engine written in pure Blood (0 lines of C, 0 FFI, MIT).
 - [stream-buffer-engine-blood](https://github.com/elmir39/stream-buffer-engine-blood) - Pause a live stream and keep your place. Made for watch parties: line a streamer up with the match on your screen, and the delay stays put…
-- [bloodier](https://github.com/filipecabaco/bloodier) - Blood = Elixir toolkit.
 - [blood-spec-conformance](https://github.com/Folch/blood-spec-conformance) - Conformance harness: runs Blood's ownership-spec examples against the checker and publishes the matrix per release.
 - [future-church-company/dialysis](https://github.com/future-church-company/dialysis) - Architecture rules for Blood, written in Blood: each says why it matters, what to write instead, and where that is done well. Early.
-- [g2ctl](https://github.com/gnutella2-community/g2ctl) - Experimental Gnutella2 CLI written in Blood. Alpha research project for protocol testing. Not for production use.
+- [blood-grantdiff](https://github.com/gchristol/blood-grantdiff) - Offline, read-only review of Blood manifest capability, FFI, dependency source and pin changes.
 - [gothammm/bloodwork](https://github.com/gothammm/bloodwork) - Test coverage for the Blood language.
 - [git-dusk](https://github.com/iarmankhan/git-dusk) - Turn 52 weeks of Git history into a terminal skyline in Blood.
 - [blood-trace](https://github.com/ibraschwan/blood-trace) - Summarizes Chrome performance traces while streaming them: slowest events, long tasks, per-thread busy time and an HTML report.
@@ -120,6 +133,8 @@
 - [blood-vopr](https://github.com/jackrdye/blood-vopr) - Reusable deterministic simulation testing (DST) and fault-injection framework in pure Blood (caps: none).
 - [blood-cov](https://github.com/jah2488/blood-cov) - Code coverage for Blood projects: which functions and branches your tests and programs never reached.
 - [blithub-client](https://github.com/Jairik/blithub-client) - Lightweight interface for viewing GitHub issues, PRs, and projects all in one place. Written in blood.
+- [jenyintaylor/blood-cube](https://github.com/jenyintaylor/blood-cube) - Testing the new flavor of the month language thing.
+- [bloodyfixer](https://github.com/JesseVent/bloodyfixer) - Fixes labelled GitHub issues with a verified draft PR. Written in Blood.
 - [datadog-api-blood](https://github.com/jimmystridh/datadog-api-blood) - Datadog API client in Blood, ported from datadog-api.
 - [yadda-blood](https://github.com/johnbcodes/yadda-blood) - Behaviour-driven tests for Blood, after yadda for JavaScript. Early work in progress.
 - [blood-vnni](https://github.com/jonkpub/blood-vnni) - Experimental AVX-VNNI lowering for Blood: mixed-sign byte dots, scalar parity checks and benchmark tools.
@@ -128,7 +143,6 @@
 - [blood-guia-es](https://github.com/kayfagamersv-source/blood-guia-es) - Guia practica de Blood en espanol: instalacion, lenguaje, testing y recetas (comunidad, v0.0.26).
 - [Kevin-Ebrahim/vein](https://github.com/Kevin-Ebrahim/vein) - A keyboard-driven Git worktree manager for Linux, written in Blood.
 - [Kevin-Mok](https://github.com/Kevin-Mok/Kevin-Mok) - Explore Kevin Mok’s 28 Bloodstack projects and recent work through a GitHub profile rendered in Blood.
-- [deck-forge](https://github.com/kevin15011/deck-forge) - Parallel work for Deck with isolated Git worktrees, written in Blood (experimental).
 - [daywalker](https://github.com/knorthfield/daywalker) - An HTML template language for Blood, with components and typed properties.
 - [labblood](https://github.com/ktypez/labblood) - Lab host tools written in Blood: device-status API, dashboard stats, thermal guard, battery watch.
 - [LeonibelDev/blood-currency](https://github.com/LeonibelDev/blood-currency) - ISO 4217 currency metadata and country lookup for Blood — pure Blood, zero FFI, zero unsafe. Docs.
@@ -150,14 +164,16 @@
 - [blood-raylib](https://github.com/nhlmg93/blood-raylib) - Raylib bindings for Blood with native Raymath and 227 Blood examples.
 - [brimful-blood-bench](https://github.com/Nishanthkeelanur/brimful-blood-bench) - Brimful's UK fuel station search, ported from Python to Blood and benchmarked.
 - [blood-vs-c-rust-bench](https://github.com/noodlebreak/blood-vs-c-rust-bench) - Parity-first benchmark of Blood vs C vs Rust: byte-identical outputs before timing, locked flags, interleaved runs. Add your machine's run.
-- [ogentoai/bloodstat](https://github.com/ogentoai/bloodstat) - Product analytics in one 1.7 MB file. Keep your PostHog SDK, change 2 lines. Written in Blood.
 - [verx-toolchain](https://github.com/opraying/verx-toolchain) - Verx: makes, runs and packs apps in Blood.
 - [padsbanger/blood-test](https://github.com/padsbanger/blood-test) - Demonstration of Blood language.
 - [scc-blood](https://github.com/pbellon/scc-blood) - Experimental pure-Blood 0.0.25 port of boyter/scc core and CLI for benchmarking.
 - [BloodRune](https://github.com/PerkyZZ999/BloodRune) - Blood bindings for RUNE.
+- [pill-tech/blood-lab](https://github.com/pill-tech/blood-lab) - Four standalone open-source developer tools written in Blood v0.0.28, with reproducible benchmarks.
 - [bquilt](https://github.com/plusky/bquilt) - Manage GNU quilt patch stacks and apply patch series in parallel with rapidquilt-compatible push, written in Blood.
 - [blood-1brc](https://github.com/prodzombie/blood-1brc) - The One Billion Row Challenge in Blood, with verified benchmarks against Go and C++.
 - [RahilBhavan/bloodbox](https://github.com/RahilBhavan/bloodbox) - Everyday command line tools rebuilt in Blood, checked and benchmarked against the originals.
+- [git-remote-gitd](https://github.com/rcobb2/git-remote-gitd) - One address, gitd://project, for a repo that lives on several gitd keepers. Written in Blood.
+- [hemotrace](https://github.com/Ri4dH/hemotrace) - Your tests passed an hour ago. Now they fail. hemotrace tells you why: code, environment variable or package version.
 - [ricardo-devis-agullo/bloodcat](https://github.com/ricardo-devis-agullo/bloodcat) - Unofficial ConfigCat SDK for the Blood language (community, not affiliated with ConfigCat).
 - [bp-tree-blood](https://github.com/rushikeshg25/bp-tree-blood) - An order-3 B+ tree in Blood with reproducible benchmarks against Go.
 - [o-negative](https://github.com/russtacean/o-negative) - A fast, standalone code-health linter for Blood, written in Blood.
@@ -167,19 +183,22 @@
 - [script-repo/blood-tests](https://github.com/script-repo/blood-tests) - Blood tests: reproducible benchmarks comparing the Blood language against C, Rust, and Go (speed, memory, binary size, code size).
 - [litlink](https://github.com/sebastienros/litlink) - Transparent file deduplication for Git worktrees and build outputs (dotnet build, APFS CoW clones, FSEvents watcher), written in Blood.
 - [blood-performance-check](https://github.com/shaynhornik/blood-performance-check) - Do Blood's speed claims hold up? An independent re-run of published benchmarks of the Blood language, and what 16 bytes of buffer placement…
+- [lang-speed-bench](https://github.com/Shomvel/lang-speed-bench) - Reproducible Aligned Native benchmarks for Blood, Rust, Zig and C++ on Linux x86-64-v3.
 - [warmfront](https://github.com/slang25/warmfront) - What a pull request touches and how far it reaches, as heat over a map of your codebase.
+- [smxkeplugg-oss/blood-lab](https://github.com/smxkeplugg-oss/blood-lab) - Blood language lab: wavpeek WAV inspector, tests, and proof.
+- [temporalio-sdk-blood](https://github.com/sourceblender/temporalio-sdk-blood) - Temporal SDK for the Blood language. Faithful port of temporalio/sdk-rust.
 - [mkvtoolkit](https://github.com/stefvvn/mkvtoolkit) - Personal media-conversion tool for compatibility with Plex and an LG C5 TV.
 - [template](https://github.com/sv1ffff/template) - Fill text templates from data: sections, inverted sections, dotted paths and HTML escaping, with parse faults that carry the line and column.
-- [pip-biopsy](https://github.com/swagrid-agent/pip-biopsy) - Fast drop-in replacement for pip show (also -f): shows information and files of installed Python packages over 100 times faster on Linux…
+- [pip-biopsy](https://github.com/swagrid-agent/pip-biopsy) - Inspect metadata and installed files for Python packages on Linux, with output comparisons against pip show and pip show -f.
 - [septum](https://github.com/sxndmxn/septum) - Dependency checker for Blood projects: say which part may use which, get the file and line of each break, and a picture of the links.
 - [fleet-hub](https://github.com/syz51/fleet-hub) - Centralized fleet fact/diff hub with deterministic anomaly evaluation and an anomaly-only web UI, built in Blood.
 - [BloodGit](https://github.com/tarunag10/BloodGit) - Native Git repository intelligence in Blood.
 - [dromograph](https://github.com/theoklitosBam7/dromograph) - See why a GitHub Actions run took so long, how often it passes, and what a change does. Simulated, written in Blood.
 - [tkh44/clot](https://github.com/tkh44/clot) - A fast JavaScript and TypeScript test runner built in Blood. Reuse V8 workers, isolate individual tests or groups, and profile existing…
+- [Archtery](https://github.com/tomaszbawor/Archtery) - Architecture tests for Blood. Enforce layer boundaries and detect abstraction leaks in public APIs.
 - [uhvesta/centrifuge](https://github.com/uhvesta/centrifuge) - Clippy-style complexity, early-return, enum/struct layout-packing, and Blood style-guide linter.
 - [Vhailors/blood-projects](https://github.com/Vhailors/blood-projects) - Public projects written in Blood, and the corrections people make to the list.
 - [phpwhiff](https://github.com/vibe-with-me-tools/phpwhiff) - The bloody fast PHP sniffer. PHP\_CodeSniffer rewritten in Blood: PSR-12 and WordPress rules, the same messages, 188 files in 0.10 s (phpcs…
-- [vilmerfrost/bgit](https://github.com/vilmerfrost/bgit) - Zero-spawn Pure-Blood Git library, CLI & .bext engine with in-memory merge-tree, rev-parse, and bsafe fencing.
 - [blint](https://github.com/vilmerfrost/blint) - Unified Pure-Blood pre-PR reviewer, multi-language linter (Python/TS/JS/Vue/Blood) & SARIF 2.1.0 emitter.
 - [bsap](https://github.com/vilmerfrost/bsap) - Instant APFS/FICLONE copy-on-write Git worktrees, filtering & warm pool in Pure Blood (MIT fork of rtzll/sap).
 - [vsumner/clot](https://github.com/vsumner/clot) - Experimental Nix-native JavaScript package manager written in Blood.
@@ -191,4 +210,5 @@
 - [blood-ta](https://github.com/xsa-dev/blood-ta) - Native technical analysis for Blood: 52 fields, streaming and batch APIs, selective computation and numerical tests.
 - [blood-smap](https://github.com/y521188/blood-smap) - An offline JS and CSS bundle analyzer built with Blood and Node.js. Trace size changes to source files across builds, inspect import chains…
 - [yuseferi/blood-bench](https://github.com/yuseferi/blood-bench) - Command-line tools rewritten in Blood, timed against the originals: hadolint, lychee, wrk and oha.
+- [blood-iceoryx2](https://github.com/zachgrayio/blood-iceoryx2) - Blood bindings for iceoryx2 IPC, discovery, events and request-response.
 - [blood-rustls](https://github.com/zachgrayio/blood-rustls) - Transport-independent TLS client for Blood using rustls-ffi.

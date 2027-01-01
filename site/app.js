@@ -11,6 +11,7 @@ const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const cv = $("map"), cx = cv.getContext("2d");
 
 let cells = [], cats = [], groups = [], bounds = {}, view = "drop";
+let since = "", until = "", only = "";            // only: "", "new" or "gain", set by the two tiles
 let shown = [], limit = PAGE, selected = null, hover = null, filtering = false;
 let W = 0, H = 0, dpr = 1, cam = { k: 1, x: 0, y: 0 }, fit = { k: 1, x: 0, y: 0 };
 let morph = null, mouse = null, visible = true, running = false;
@@ -284,22 +285,48 @@ function tip(c, p) {
   t.hidden = !c;
   if (!c) return;
   const b = document.createElement("b"); b.textContent = c.name;
-  t.replaceChildren(b, `${c.stars ? fmt(c.stars) + (c.stars === 1 ? " star, " : " stars, ") : ""}${cats[c.cat]}`);
+  t.replaceChildren(b, `${c.stars ? fmt(c.stars) + (c.stars === 1 ? " star, " : " stars, ") : ""}${cats[c.cat]}${c.gain > 0 ? ` (+${fmt(c.gain)} since ${day(since)})` : ""}`);
   const r = t.getBoundingClientRect();
   t.style.transform = `translate(${Math.min(W - r.width - 8, p.x + 16)}px,${p.y + r.height + 24 > H ? p.y - r.height - 12 : p.y + 18}px)`;
 }
 
 /* ---------- list ---------- */
+const slug = name => name.toLowerCase().replace(/[^a-z]+/g, "-").replace(/^-|-$/g, "");
+const day = (iso, opts) => new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC", ...opts });
+const isNew = c => c.created >= since && c.created !== "";
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; n.textContent = text; return n; };
+function icon(cat) {
+  const NS = "http://www.w3.org/2000/svg", s = document.createElementNS(NS, "svg"), u = document.createElementNS(NS, "use");
+  s.setAttribute("class", "ic"); s.setAttribute("aria-hidden", "true"); u.setAttribute("href", "icons.svg#" + slug(cats[cat])); s.append(u);
+  return s;
+}
+function pulse() {
+  const gained = cells.reduce((a, c) => a + Math.max(0, c.gain), 0), fresh = cells.filter(isNew).length;
+  if (!gained) return;
+  $("pulse-t").textContent = `${day(since)} to ${day(until)}`;
+  $("t-new").firstChild.textContent = fmt(fresh); $("t-gain").firstChild.textContent = "+" + fmt(gained);
+  const top = cells.filter(c => c.stars - c.gain < 500 && c.gain > 0).sort((a, b) => b.gain - a.gain).slice(0, 3);
+  $("rise-list").replaceChildren(...top.map(c => {
+    const li = document.createElement("li"), b = document.createElement("button"), bar = el("i", "", "");
+    b.type = "button"; b.dataset.rank = c.rank; bar.style.width = c.gain / top[0].gain * 100 + "%";
+    b.append(el("b", "", c.name), el("span", "up", `+${fmt(c.gain)} stars`), bar); li.append(b); return li;
+  }));
+  $("pulse").hidden = false;
+}
 function apply(reset = true) {
   const words = $("q").value.toLowerCase().split(/\s+/).filter(Boolean), cat = $("cat").value, demo = $("demo").checked;
-  filtering = !!(words.length || cat !== "" || demo);
+  filtering = !!(words.length || cat !== "" || demo || only);
+  for (const k of ["new", "gain"]) $("t-" + k).setAttribute("aria-pressed", String(only === k));
+  $("rise").hidden = filtering;
   shown = [];
   for (const c of cells) {
-    c.match = (cat === "" || c.cat === +cat) && (!demo || c.demo) && words.every(w => c.hay.includes(w));
+    c.match = (cat === "" || c.cat === +cat) && (!demo || c.demo) && (!only || (only === "new" ? isNew(c) : c.gain > 0)) && words.every(w => c.hay.includes(w));
     if (c.match) shown.push(c);
   }
   const sort = $("sort").value, phrase = words.join(" ");
-  if (sort === "name") shown.sort((a, b) => a.name.localeCompare(b.name));
+  if (sort === "gain") shown.sort((a, b) => b.gain - a.gain || a.rank - b.rank);
+  else if (sort === "new") shown.sort((a, b) => b.created.localeCompare(a.created) || a.rank - b.rank);
+  else if (sort === "name") shown.sort((a, b) => a.name.localeCompare(b.name));
   else if (sort === "random") shown = shown.map(c => [Math.random(), c]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
   else if (phrase) { // an exact name or owner comes first, then most stars
     const score = c => (c.name.toLowerCase() === phrase || c.repo.toLowerCase().split("/").concat(c.repo.toLowerCase()).includes(phrase) ? 1 : 0);
@@ -310,12 +337,13 @@ function apply(reset = true) {
 }
 function renderList() {
   const frag = document.createDocumentFragment();
-  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; n.textContent = text; return n; };
   for (const c of shown.slice(0, limit)) {
     const li = document.createElement("li"), b = document.createElement("button"), t = el("span", "t", "");
     b.type = "button"; b.dataset.rank = c.rank;
-    t.append(el("b", "", c.name)); if (c.stars) t.append(el("span", "", `★ ${fmt(c.stars)}`));
-    b.append(t, el("span", "o", c.repo.split("/")[0]), el("span", "x", c.text));
+    t.append(el("b", "", c.name)); 
+    if (c.stars) { const s = el("span", "", ""); if (c.gain > 0) s.append(el("span", "up", `+${fmt(c.gain)} `)); s.append(`★ ${fmt(c.stars)}`); t.append(s); }
+    const body = el("span", "", ""); body.append(t, el("span", "o", c.repo.split("/")[0]), el("span", "x", c.text));
+    b.append(icon(c.cat), body);
     li.append(b); frag.append(li);
   }
   $("list").replaceChildren(frag);
@@ -323,7 +351,7 @@ function renderList() {
   $("empty").hidden = shown.length > 0;
   $("count").textContent = `${fmt(shown.length)} ${shown.length === 1 ? "project" : "projects"}`;
 }
-function clearFilters() { $("q").value = ""; $("cat").value = ""; $("demo").checked = false; apply(); }
+function clearFilters() { $("q").value = ""; $("cat").value = ""; $("demo").checked = false; only = ""; apply(); }
 
 /* ---------- detail ---------- */
 let readmeFor = 0, scrolled = 0;
@@ -332,7 +360,10 @@ async function open(c, push = true) {
   selected = c;
   $("browse").hidden = true; $("detail").hidden = false; $("detail").scrollTop = 0;
   $("d-name").textContent = c.name; $("d-owner").textContent = c.repo; $("d-text").textContent = c.text;
-  $("d-stars").textContent = fmt(c.stars); $("d-rank").textContent = `${fmt(c.rank)} of ${fmt(cells.length)}`;
+  $("d-stars").textContent = fmt(c.stars); if (c.gain > 0) $("d-stars").prepend(el("span", "up", `+${fmt(c.gain)} since ${day(since)}`), "  ");
+  $("d-made-row").hidden = !c.created; if (c.created) $("d-made").textContent = day(c.created, { year: "numeric" });
+  $("d-icon").firstElementChild.setAttribute("href", "icons.svg#" + slug(cats[c.cat]));
+  $("d-rank").textContent = `${fmt(c.rank)} of ${fmt(cells.length)}`;
   $("d-cat").textContent = cats[c.cat];
   $("d-repo").href = `https://github.com/${c.repo}`;
   $("d-demo").hidden = !c.demo; if (c.demo) $("d-demo").href = c.demo;
@@ -372,6 +403,7 @@ function link() {
     if ($("q").value.trim()) u.set("q", $("q").value.trim());
     if ($("cat").value !== "") u.set("c", cats[+$("cat").value]);
     if ($("demo").checked) u.set("demo", "1");
+    if (only) u.set("show", only);
   }
   if (view !== "drop") u.set("view", view);
   const s = u.toString().replaceAll("%2F", "/");
@@ -408,7 +440,7 @@ function drawCard() {
   } else {
     text("Blood Count", 60, 300, 84, 800, INK, 470);
     const q = $("q").value.trim(), cat = $("cat").value;
-    const what = filtering ? [q && `“${q}”`, cat !== "" && cats[+cat], $("demo").checked && "with a demo"].filter(Boolean).join(", ") : "";
+    const what = filtering ? [q && `“${q}”`, cat !== "" && cats[+cat], $("demo").checked && "with a demo", only === "new" && `new since ${day(since)}`, only === "gain" && `gaining stars since ${day(since)}`].filter(Boolean).join(", ") : "";
     text(`${fmt(shown.length)} projects built with Blood`, 60, 358, 32, 600, RED, 470);
     text(what || "One cell each", 60, 400, 26, 400, SOFT, 470);
   }
@@ -429,6 +461,8 @@ const say = t => { $("s-msg").textContent = t; };
 /* ---------- start ---------- */
 $("q").addEventListener("input", () => apply());
 for (const id of ["cat", "sort", "demo"]) $(id).addEventListener("change", () => apply());
+for (const k of ["new", "gain"]) $("t-" + k).addEventListener("click", () => { only = only === k ? "" : k; $("sort").value = only === "gain" ? "gain" : "stars"; apply(); });
+$("rise-list").addEventListener("click", e => { const b = e.target.closest("button"); if (b) open(cells[b.dataset.rank - 1]); });
 $("list").addEventListener("click", e => { const b = e.target.closest("button"); if (b) open(cells[b.dataset.rank - 1]); });
 $("list").addEventListener("pointerover", e => { const b = e.target.closest("button"); hover = b ? cells[b.dataset.rank - 1] : null; tick(); });
 $("list").addEventListener("pointerleave", () => { hover = null; tick(); });
@@ -468,10 +502,10 @@ async function load() {
 (async () => {
   let data;
   try { data = await load(); } catch { $("intro").textContent = "The list didn't load. Refresh the page to try again."; return; }
-  cats = data.categories;
+  cats = data.categories; since = data.since || ""; until = data.date;
   const rand = rng(1);
-  cells = data.projects.map(([repo, name, text, stars, cat, demo], i) => ({
-    repo, name, text, stars, cat, demo: /^https:\/\//.test(demo) ? demo : "", rank: i + 1, r: radius(stars), lag: rand(), match: true,
+  cells = data.projects.map(([repo, name, text, stars, cat, demo, gain = 0, created = ""], i) => ({
+    repo, name, text, stars, cat, gain, created, demo: /^https:\/\//.test(demo) ? demo : "", rank: i + 1, r: radius(stars), lag: rand(), match: true,
     hay: `${repo} ${name} ${text} ${cats[cat]}`.toLowerCase(),
   }));
   layoutDrop(); layoutGroups();
@@ -481,6 +515,8 @@ async function load() {
   $("intro").textContent = `${fmt(cells.length)} projects built with Blood. Every cell is one of them.`;
   const u = new URLSearchParams(location.search), v = u.get("view"), ci = cats.indexOf(u.get("c"));
   $("q").value = u.get("q") || ""; if (ci >= 0) $("cat").value = ci; $("demo").checked = u.get("demo") === "1";
+  if (since) pulse();
+  if (since && ["new", "gain"].includes(u.get("show"))) { only = u.get("show"); if (only === "gain") $("sort").value = "gain"; }
   if (v === "groups") { view = v; for (const b of document.querySelectorAll("[data-view]")) b.setAttribute("aria-pressed", String(b.dataset.view === v)); }
   if (!calm) morph = { start: performance.now(), time: 1800, intro: true };
   apply(); resize();

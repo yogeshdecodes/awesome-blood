@@ -1,16 +1,17 @@
 # Editor Support
 
-66 projects, most-starred first. [Back to Awesome Blood](../README.md).
+71 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
-- [anomalyco/tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) `★ 13` - Official Tree-sitter grammar.
+- [parthchilwerwar/Scarlet](https://github.com/parthchilwerwar/Scarlet) `★ 50` - Native code editor with a built-in coding agent.
+- [anomalyco/tree-sitter-blood](https://github.com/anomalyco/tree-sitter-blood) `★ 15` - Official Tree-sitter grammar.
 - [dotfiles](https://github.com/louishuyng/dotfiles) `★ 13` - Just Louis and his stupid setup. Before AI, it was cool. Now it's just an organized fake setup.
 - [snav](https://github.com/m7b-io/snav) `★ 12` - Interactive symbol finder.
+- [orls0xF/blood-theme](https://github.com/orls0xF/blood-theme) `★ 9` - Unofficial color themes based on blood-lang.org for editors, terminals and coding agents.
 - [LegacyCodeHQ/vscode-blood](https://github.com/LegacyCodeHQ/vscode-blood) `★ 8` - VS Code extension, also on Open VSX.
-- [orls0xF/blood-theme](https://github.com/orls0xF/blood-theme) `★ 7` - Unofficial color themes based on blood-lang.org for editors, terminals and coding agents.
+- [Graphify-Labs/tree-sitter-blood](https://github.com/Graphify-Labs/tree-sitter-blood) `★ 5` - Blood AST Extractor.
 - [hyssop](https://github.com/nathanhoulamy/hyssop) `★ 5` - A keyboard-driven PDF reader for macOS with real Vim motions, written in Blood.
-- [Graphify-Labs/tree-sitter-blood](https://github.com/Graphify-Labs/tree-sitter-blood) `★ 4` - Blood AST Extractor.
+- [blood-zed](https://github.com/WillCraig/blood-zed) `★ 5` - Zed extension with highlighting, language server and runnable tests.
 - [blood.el](https://github.com/paralin/blood.el) `★ 4` - Emacs mode for Blood lang.
-- [blood-zed](https://github.com/WillCraig/blood-zed) `★ 4` - Zed extension with highlighting, language server and runnable tests.
 - [snippets](https://github.com/lamg/snippets) `★ 3` - LSP server for custom code snippets.
 - [blood-analyzer](https://github.com/sharifhsn/blood-analyzer) `★ 3` - Native language server for Blood with compiler-backed completion, references, live diagnostics and ownership information. VS Code and Zed.
 - [NotepadBlood](https://github.com/culuagrok/NotepadBlood) `★ 2` - A lightweight, portable text and code editor for Windows x64, built with Blood and Win32. Includes syntax highlighting, multi-cursor…
@@ -20,9 +21,10 @@
 - [still-blood](https://github.com/alex-hjkl/still-blood) `★ 1` - A keyboard-first Navidrome music player written in Blood.
 - [bteixeira691/blood.nvim](https://github.com/bteixeira691/blood.nvim) `★ 1` - Neovim support for the Blood language: filetype, indent, queries, LSP, and tree-sitter.
 - [next](https://github.com/codekarta/next) `★ 1` - Next is a clickable terminal built with Blood. Click paths to navigate, browse and drag files between splits, and edit code in a built-in…
-- [blood-lsp](https://github.com/conikeec/blood-lsp) `★ 1` - Hybrid LSP 3.17 language server and VS Code & Zed extensions for the Blood programming language.
+- [conikeec/blood-lsp](https://github.com/conikeec/blood-lsp) `★ 1` - Hybrid LSP 3.17 language server and VS Code & Zed extensions for the Blood programming language.
 - [goblin](https://github.com/ddombrow/goblin) `★ 1` - A modal terminal editor with Helix's keys, written in Blood, with plugins in Roc.
 - [zed-blood](https://github.com/gerardlesan/zed-blood) `★ 1` - Blood programming language syntax highlighting, brackets, indentation, outline, textobjects, and runnables for Zed.
+- [GridShift-Software/aorta](https://github.com/GridShift-Software/aorta) `★ 1` - A native desktop code editor written in Blood, with integrated Blood language server support.
 - [idea-blood](https://github.com/mhartington/idea-blood) `★ 1` - Unofficial Blood language support for JetBrains IDEs.
 - [bloodunison](https://github.com/moneyacademyKE/bloodunison) `★ 1` - Content-addressed functional language runtime, trust/evidence kernel & MCP/LSP server in native Blood (684 KB arm64, zero deps, BloodHeroUI…
 - [flipbook](https://github.com/rashedInt32/flipbook) `★ 1` - Why is this line like this? Watch a file change through its git history, in the terminal or Neovim. Written in Blood.
@@ -45,15 +47,17 @@
 - [heme-us-patent-lsp](https://github.com/Ameyanagi/heme-us-patent-lsp) - Local navigation and reference checks for US patent claim drafts in Blood, with Heme and VS Code.
 - [Angroys/vscode-blood](https://github.com/Angroys/vscode-blood) - First-stage macOS code editor port of Visual Studio Code written in Blood with AppKit and CoreText, without Electron. No source control…
 - [blooddiff](https://github.com/Artyomza312/blooddiff) - A tiny native Source Control panel and diff viewer — VS Code's git panel without VS Code. 2.1 MB binary, built with Blood.
-- [orgize](https://github.com/Blood-Libs/orgize) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Emacs Org-mode AST parser (headlines, TODO/tags, timestamps, drawers, tables, babel…
+- [orgize](https://github.com/Blood-Libs/orgize) - Emacs Org-mode AST parser (headlines, TODO/tags, timestamps, drawers, tables, babel blocks) with HTML and JSON exporters.
+- [Bloodpane](https://github.com/ChronoStriker1/Bloodpane) - A scrolling window manager for macOS with Vim keys, stacked columns, trackpad gestures and live translucency. Built with Blood and…
+- [phpfmt](https://github.com/darenc/phpfmt) - Formatter for files that mix PHP and HTML, written in Blood, with a VS Code extension.
 - [drunk-kraken/blood-snippets](https://github.com/drunk-kraken/blood-snippets) - Blood-snippets (unofficial): editor snippets for Blood in VS Code, Cursor and Neovim. By The Drunk Kraken.
 - [red-blood-libs](https://github.com/fcoury/red-blood-libs) - Blood libraries for a port of the terminal editor red, and its Vim engine vimlet.
-- [sightline](https://github.com/gofastercloud/sightline) - Fast polyglot code-graph daemon for AI agents. Query exact symbols, call graphs, and change contracts across five languages without an LSP.
-- [GridShift-Software/aorta](https://github.com/GridShift-Software/aorta) - A native desktop code editor written in Blood, with integrated Blood language server support.
+- [biro](https://github.com/gw31415/biro) - A syntax highlighter for source code and unified diffs, written in Blood.
 - [blood-dye](https://github.com/igbanam/blood-dye) - Bloody Syntax Highlighting for Vim. Bringing colour to everything written in Blood #syntax #vim #highlight.
 - [blood-syntax](https://github.com/jaypatel1227/blood-syntax) - Community syntax highlighting for Blood in VS Code and Cursor. Grammar and VSIX built in Blood.
 - [jibone/blood-fmt](https://github.com/jibone/blood-fmt) - Early-alpha, conservative formatter for Blood source files, with format-on-save support for Neovim.
 - [jibone/blood-theme](https://github.com/jibone/blood-theme) - Unofficial colorscheme for the Blood programming language — themes for Neovim, Ghostty, and Rex.
+- [mehdifanai/blood-lsp](https://github.com/mehdifanai/blood-lsp) - Pure-Blood Language Server Protocol (LSP 3.17) Content-Length framing, UTF-16 incremental document sync, algebraic-effect Transport kit…
 - [zhi](https://github.com/mingXta/zhi) - Zhi (纸笺) — A native macOS Markdown editor written in Blood.
 - [harepath](https://github.com/Mohatje/harepath) - A compact, keyboard-driven file explorer for Windows, Linux and macOS, written in Blood. Split panes, media previews and fast folder…
 - [myeloid](https://github.com/Mr-Process/myeloid) - Turns every blood fenced block in a markdown guide into a VS Code snippet.
@@ -65,6 +69,7 @@
 - [blood-vscode](https://github.com/sankalpmukim/blood-vscode) - Blood language support for VS Code: official TextMate grammar, snippets, icon, and LSP client for blood lsp (diagnostics, hover…
 - [atelier](https://github.com/saral-gupta7/atelier) - A quick picture viewer and editor for the Mac, with Vim's keys. Written in Blood.
 - [kuro](https://github.com/saral-gupta7/kuro) - A fast video player and editor for the Mac, with Vim's keys. Written in Blood.
+- [jot](https://github.com/SEOJIAF/jot) - A text editor for Wayland that opens at once, whatever the size of the file. With Vim keys.
 - [BTreeSitterLangs](https://github.com/six-tech/BTreeSitterLangs) - Pure-Blood pluggable incremental GLR Tree-sitter runtime, 58-language registry, and 23 modular grammar packages.
 - [blood_highlight](https://github.com/VampiricHQ/blood_highlight) - Blood-native syntax highlighting for documentation, static sites and Obsidian.
 - [sqldeck](https://github.com/yyx462/sqldeck) - Vim-native terminal SQL IDE (DataGrip / DBeaver alternative) with zero-credential cross-DB joins and ACP AI copilot — written in Blood.

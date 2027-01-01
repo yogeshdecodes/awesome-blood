@@ -1,49 +1,49 @@
 # Languages, Compilers and Runtimes
 
-227 projects, most-starred first. [Back to Awesome Blood](../README.md).
+260 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
-- [anomalyco/blood](https://github.com/anomalyco/blood) `★ 29,724` - The compiler, standard library and bundled packages. [Demo](https://x.com/kitlangton/status/2135472599459320165)
-- [v8-blood](https://github.com/yvescomputer/v8-blood) `★ 127` - V8 rewritten in Blood: a JavaScript engine with an interpreter, an optimizing compiler and native regexps.
-- [bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel) `★ 75` - A Linux-compatible kernel for AI agents in the cloud, written from scratch in Blood.
-- [s4wave/BloodJS](https://github.com/s4wave/BloodJS) `★ 47` - JavaScript engine written in Blood.
-- [NathanFlurry/myaku](https://github.com/NathanFlurry/myaku) `★ 44` - Unmaintained research fork of Blood with an async runtime. [Demo](https://x.com/NathanFlurry/status/2137646869883040061)
-- [dl-alexandre/bloom](https://github.com/dl-alexandre/bloom) `★ 33` - An actor runtime and an engine for BEAM modules, written in Blood.
-- [komplexkonjugat/blood-oath](https://github.com/komplexkonjugat/blood-oath) `★ 20` - Every promise has a proof… written in Blood.
+- [anomalyco/blood](https://github.com/anomalyco/blood) `★ 33,089` - The compiler, standard library and bundled packages. [Demo](https://x.com/kitlangton/status/2135472599459320165)
+- [v8-blood](https://github.com/yvescomputer/v8-blood) `★ 129` - V8 rewritten in Blood: a JavaScript engine with an interpreter, an optimizing compiler and native regexps.
+- [bloodykernel](https://github.com/Ataraxy-Labs/bloodykernel) `★ 91` - A Linux-compatible kernel for AI agents in the cloud, written from scratch in Blood.
+- [s4wave/BloodJS](https://github.com/s4wave/BloodJS) `★ 50` - JavaScript engine written in Blood.
+- [NathanFlurry/myaku](https://github.com/NathanFlurry/myaku) `★ 49` - Unmaintained research fork of Blood with an async runtime. [Demo](https://x.com/NathanFlurry/status/2137646869883040061)
+- [dl-alexandre/bloom](https://github.com/dl-alexandre/bloom) `★ 36` - An actor runtime and an engine for BEAM modules, written in Blood.
+- [blood-dav](https://github.com/blood-labs/blood-dav) `★ 12` - Standalone WebDAV server in pure Blood. One executable, zero external runtime dependencies.
+- [bloody-kotlin](https://github.com/smolcars/bloody-kotlin) `★ 12` - A rewrite of the Kotlin compiler in blood.
 - [Bscan](https://github.com/kareemwalid/Bscan) `★ 11` - The fastest scanner of all time. nmap's flags, Blood's engine: ports, services and OS detection in seconds.
 - [bloody-tsc](https://github.com/smolcars/bloody-tsc) `★ 10` - The TypeScript 7 compiler, ported to Blood (experimental).
+- [blu](https://github.com/cortesi/blu) `★ 9` - Embeddable Luau runtime with a browser playground.
 - [bernel](https://github.com/maria-rcks/bernel) `★ 9` - A kernel that runs Linux programs.
+- [beam-blood](https://github.com/TwistingTwists/beam-blood) `★ 9` - An experimental BEAM virtual machine and developer tool written in Blood. Erlang and Elixir developers can run existing BEAM bytecode, test…
 - [datastar.blood](https://github.com/calionauta/datastar.blood) `★ 8` - Minimal, zero-dependency Datastar v1 SDK for Blood (Sans-I/O, embedded v1.0.5 bundle, full ADR conformance).
-- [blu](https://github.com/cortesi/blu) `★ 8` - Embeddable Luau runtime with a browser playground.
-- [davedbase/plasma](https://github.com/davedbase/plasma) `★ 6` - Plasma: Solid 2.0 runtime and design reimplemented in Blood.
-- [bode](https://github.com/guychai/bode) `★ 6` - A JavaScript engine and Node.js runtime written from scratch in Blood.
+- [davedbase/plasma](https://github.com/davedbase/plasma) `★ 7` - Plasma: Solid 2.0 runtime and design reimplemented in Blood.
+- [bode](https://github.com/guychai/bode) `★ 7` - A JavaScript engine and Node.js runtime written from scratch in Blood.
 - [bpython](https://github.com/jgarzik/bpython) `★ 6` - Free-threaded Python 3.12 interpreter and compiler written in pure safe Blood.
+- [nash](https://github.com/orbistry/nash) `★ 6` - A programming language and data-oriented Untyped Plutus Core (UPLC) VM in Blood.
 - [pc-style/tsb](https://github.com/pc-style/tsb) `★ 6` - A TypeScript 7.1.2 compiler written in Blood.
 - [bloodcore](https://github.com/rachedi-v3x/bloodcore) `★ 6` - A general-purpose utility library for the BLOOD programming language. Simplifying everyday development with reusable modules and practical…
-- [beam-blood](https://github.com/TwistingTwists/beam-blood) `★ 6` - An experimental BEAM virtual machine and developer tool written in Blood. Erlang and Elixir developers can run existing BEAM bytecode, test…
 - [mjackson/tsb](https://github.com/mjackson/tsb) `★ 5` - A tiny, fast TypeScript compiler and toolchain.
 - [NachoOsella/bloodshell](https://github.com/NachoOsella/bloodshell) `★ 5` - Toolkit for desktop shells on Wayland: engine in Blood, configuration in Lua.
-- [nash](https://github.com/orbistry/nash) `★ 5` - A programming language and data-oriented Untyped Plutus Core (UPLC) VM in Blood.
 - [s2replay](https://github.com/paralin/s2replay) `★ 5` - Modern Source 2 replay parser.
 - [blood.nix](https://github.com/sakompella/blood.nix) `★ 5` - Nix packaging for blood, the programming language from Anomaly, and buildBloodPackage for blood projects.
+- [bleedability](https://github.com/v2nt/bleedability) `★ 5` - Fast, zero-Node Readability HTML-to-article extractor written in Blood.
 - [rules_blood](https://github.com/agluszak/rules_blood) `★ 4` - Community-maintained Bazel 9+ rules for the Blood programming language.
+- [PROJECTNORTH](https://github.com/AZGDO/PROJECTNORTH) `★ 4` - Research-driven Blood reimplementation of the Windows NT kernel, with compatibility-first architecture and measurable performance goals.
+- [blood-guide](https://github.com/MLgentDev/blood-guide) `★ 4` - Human-friendly documentation for the Blood programming language.
 - [oplusplus](https://github.com/oplusplus/oplusplus) `★ 4` - O++: a Lua 5.5 interpreter written in Blood, embeddable from Blood, C and any language with a C FFI.
 - [rvcas/biopsy](https://github.com/rvcas/biopsy) `★ 4` - Miette-inspired pretty diagnostic reporting for Blood.
-- [bleedability](https://github.com/v2nt/bleedability) `★ 4` - Fast, zero-Node Readability HTML-to-article extractor written in Blood.
+- [spinalcord](https://github.com/vasanthsreeram/spinalcord) `★ 4` - A plugin runtime for long-lived programs, written in Blood: services, events, timers and cleanup in the right order.
 - [mac-on-blood](https://github.com/Angroys/mac-on-blood) `★ 3` - Popular open source tools and Python libraries rebuilt in the Blood programming language to use less memory and processor time: HTTPie…
-- [PROJECTNORTH](https://github.com/AZGDO/PROJECTNORTH) `★ 3` - Research-driven Blood reimplementation of the Windows NT kernel, with compatibility-first architecture and measurable performance goals.
-- [blood-guide](https://github.com/MLgentDev/blood-guide) `★ 3` - Human-friendly documentation for the Blood programming language.
+- [cardio](https://github.com/juanpalopez/cardio) `★ 3` - An async runtime in plain Blood, with async/await.
 - [simon-marcus/ts-blood](https://github.com/simon-marcus/ts-blood) `★ 3` - The TypeScript 7 compiler, designed for and written in Blood (experimental).
 - [spiritledsoftware/aorta](https://github.com/spiritledsoftware/aorta) `★ 3` - High-performance ECMAScript engine and Node.js-compatible runtime written in Blood with NaN-boxed VM, hidden classes, and ARM64 JIT.
-- [spinalcord](https://github.com/vasanthsreeram/spinalcord) `★ 3` - A plugin runtime for long-lived programs, written in Blood: services, events, timers and cleanup in the right order.
-- [blood-dav](https://github.com/blood-labs/blood-dav) `★ 2` - Standalone WebDAV server in pure Blood. One executable, zero external runtime dependencies.
 - [hemoplague](https://github.com/c2bw/hemoplague) `★ 2` - Write Elixir NIFs in the Blood programming language.
 - [cinderflaer/rust2blood](https://github.com/cinderflaer/rust2blood) `★ 2` - Native Rust 1.101.0 (Edition 2024) to Blood v0.0.25 transpiler, multi-file workspace migrator, C-ABI bridge generator, and differential…
 - [krew](https://github.com/crqch/krew) `★ 2` - Polish preprocessor for the Blood programming language (written in Blood), inspired by phaux/rdza.
-- [hgb](https://github.com/elcuervo/hgb) `★ 2` - AOT Ruby compiler written in Blood.
+- [elcuervo/hgb](https://github.com/elcuervo/hgb) `★ 2` - AOT Ruby compiler written in Blood.
 - [visualblood](https://github.com/f-hq/visualblood) `★ 2` - Classic Visual Basic (VBA, VB6 and VBScript) interpreter and native compiler written in Blood.
 - [bloodpie](https://github.com/goshitsarch-eng/bloodpie) `★ 2` - Pi rewritten in the Blood programming language.
 - [blood-diameter](https://github.com/hyavari/blood-diameter) `★ 2` - A Diameter (RFC 6733) message decoder, encoder and builder in Blood.
-- [cardio](https://github.com/juanpalopez/cardio) `★ 2` - An async runtime in plain Blood, with async/await.
 - [blood-fortran](https://github.com/olearycrew/blood-fortran) `★ 2` - A Fortran compiler and runtime written in Blood. Compiles free-form Fortran to native x86-64 Linux executables through LLVM.
 - [osh-blood](https://github.com/oneshell-sh/osh-blood) `★ 2` - Clean-room POSIX sh, Bash 5.3, and Zsh 5.9.3 implementation of OneShell (osh) written in Blood.
 - [python.blood](https://github.com/R1shy/python.blood) `★ 2` - Python FFI for the blood programming language.
@@ -56,6 +56,7 @@
 - [blood-xlsx](https://github.com/adonm/blood-xlsx) `★ 1` - Pure-Blood (caps: none, zero unsafe, zero FFI) Excel .xlsx (OOXML SpreadsheetML) workbook and worksheet reader and writer in memory.
 - [blood-runes](https://github.com/aewing/blood-runes) `★ 1` - The Svelte 5 compiler, written in Blood. Same output as svelte/compiler, in about a quarter of the time.
 - [aintoniodev/ts-blood](https://github.com/aintoniodev/ts-blood) `★ 1` - High-performance TypeScript compiler and type checker ported from tsrs to Blood.
+- [bloodsr](https://github.com/bethropolis/bloodsr) `★ 1` - Zero-dependency mobile & WebGPU super-resolution runtime and .bsr model format.
 - [bloodmax](https://github.com/BlindMaster24/bloodmax) `★ 1` - MAX Messenger Bot API framework for the Blood programming language.
 - [bloodvk](https://github.com/BlindMaster24/bloodvk) `★ 1` - VK API framework for the Blood programming language.
 - [blood-ledger](https://github.com/blood-finance/blood-ledger) `★ 1` - Pure zero-capability (caps: none) deterministic double-entry accounting kernel in Blood with U128 balances, linked atomic batches, 2-phase…
@@ -64,12 +65,16 @@
 - [tetanus](https://github.com/cB-Sigma/tetanus) `★ 1` - Rust in Blood = tetanus. Use Rust crates from the Blood programming language: name a crate, hit blood run.
 - [bloodity](https://github.com/Danijel-Enoch/bloodity) `★ 1` - A transpiler written in Blood that compiles Blood straight to Solidity or Yul.
 - [death-notes](https://github.com/DavidSnoble/death-notes) `★ 1` - Open-source Jupyter-style interactive notebooks for the Blood programming language (blood-lang.org).
+- [blood-bluetooth](https://github.com/Dgies1/blood-bluetooth) `★ 1` - Bluetooth LE (GATT) and Classic RFCOMM for the Blood programming language, with a pure-Blood D-Bus client. Linux/BlueZ, no root needed.
 - [blood-html5](https://github.com/djgrant/blood-html5) `★ 1` - An HTML parser for Blood that follows the HTML Standard.
 - [aorte](https://github.com/elcoosp/aorte) `★ 1` - The CLI experience layer for Blood — docs, completions, config provenance and a 45 ns zero-allocation argv scanner.
+- [bloodkernel](https://github.com/Grammercy/bloodkernel) `★ 1` - Mechanical Blood translation of the Arch Linux 7.3.11.arch1-2 x86-64 kernel and its modules.
 - [erythro](https://github.com/hammer/erythro) `★ 1` - Erythro · A differentiable array compiler in Blood for Levanter experiments on XLA.
 - [PureBloodedRTOS](https://github.com/jasontally/PureBloodedRTOS) `★ 1` - Pure-Blood re-implementation of the FreeRTOS kernel.
 - [jjosh2005/axiom](https://github.com/jjosh2005/axiom) `★ 1` - Axiom: formally verified systems language & Blood compiler extension with Z3 and a Specification Integrity System (SIS).
 - [loeb](https://github.com/junhoyeo/loeb) `★ 1` - An independent Lean 4 proof checker written in Blood. Verifies proofs without Lean, typically 1.9× faster than Lean’s own kernel across 181…
+- [blood-gpio](https://github.com/JustAGuy3103/blood-gpio) `★ 1` - GPIO pins for Blood on Raspberry Pi and other Linux boards.
+- [blood-i2c](https://github.com/JustAGuy3103/blood-i2c) `★ 1` - I2C sensors and displays for Blood on Raspberry Pi and other Linux boards.
 - [lee101/rust2blood](https://github.com/lee101/rust2blood) `★ 1` - Incremental Rust-to-Blood source compiler with target-aware translation and differential tests.
 - [lava](https://github.com/lostcoords/lava) `★ 1` - A super fast parser for JavaScript, TypeScript and JSX. Written in Blood.
 - [Luca4Don3/vein](https://github.com/Luca4Don3/vein) `★ 1` - Test project for evaluating and experimenting with the Blood programming language (not production-ready).
@@ -78,6 +83,8 @@
 - [nbbaier/sanguine](https://github.com/nbbaier/sanguine) `★ 1` - A port of the Typst compiler to Blood, checked against the Rust implementation.
 - [bloodwood](https://github.com/nicksenap/bloodwood) `★ 1` - Experimental port of Grove (gw) from Go to the Blood programming language.
 - [niklasfp/blood](https://github.com/niklasfp/blood) `★ 1` - Standalone experiments and apps in the Blood programming language.
+- [cove-live](https://github.com/nipunbatra/cove-live) `★ 1` - An ARM64 Debian live desktop with native Blood apps, a Mac VM launcher and a bootable UEFI ISO.
+- [omnibuf-blood](https://github.com/omnibuf/omnibuf-blood) `★ 1` - Pure safe Blood runtime for the OmniBuf v1 binary wire format.
 - [blood-spruce](https://github.com/OneNoted/blood-spruce) `★ 1` - Scripting language with a time travel debugger, profiler and editor servers, with a playground, written in Blood.
 - [PaulFWatts/blood-lab](https://github.com/PaulFWatts/blood-lab) `★ 1` - A hands-on learning lab and playground for experimenting with the Blood programming language.
 - [bloodletting](https://github.com/PauloFranco/bloodletting) `★ 1` - Pure Blood 0.0.25 zero-dependency PDF parser and text extractor library + CLI (caps: none).
@@ -87,6 +94,7 @@
 - [blood-csc](https://github.com/slang25/blood-csc) `★ 1` - A C# compiler written in Blood, byte-identical to Roslyn's output.
 - [SmithOfBits/Aorta](https://github.com/SmithOfBits/Aorta) `★ 1` - A minimalist x86-64 operating system written in Blood, featuring an original UEFI bootloader, ELF64 loader and freestanding kernel.
 - [cljs-ts](https://github.com/stasgavrylov/cljs-ts) `★ 1` - ClojureScript-to-JavaScript and TypeScript declaration compiler written in Blood (no JVM).
+- [FlashFind](https://github.com/swiftflint/FlashFind) `★ 1` - Instant search for files, folders, apps and settings on Windows. Made in the Blood programming language.
 - [jit-blood](https://github.com/timfewi/jit-blood) `★ 1` - JIT compiler for a subset of the Blood language, written in Blood, with a Lean 4 proof of its x86-64 code generator.
 - [php-parser-in-blood](https://github.com/TomasVotruba/php-parser-in-blood) `★ 1` - PHP parser in Blood, a port of php-parser-in-rust.
 - [uhvesta/blood-fmt](https://github.com/uhvesta/blood-fmt) `★ 1` - Vertical-first, lossless, tuneable code formatter for the Blood programming language.
@@ -97,7 +105,8 @@
 - [bloodxml](https://github.com/1rayhan-r/bloodxml) - A small XML parser, DOM and serializer in pure Blood: elements, attributes, text, CDATA, comments, PIs, entities and numeric char refs.
 - [lune-blood](https://github.com/adityuhkapoor/lune-blood) - Drop-in standalone Luau runtime and Lune CLI replacement written in Blood 0.0.26 with Luau CodeGen JIT, BLAKE3 bytecode caching, and native…
 - [balanced-match.blood](https://github.com/alexxuyang/balanced-match.blood) - Match nested delimiters in UTF-8 text with byte offsets, owned strings or zero-copy views. Pure Blood.
-- [amirs18/centrifuge](https://github.com/amirs18/centrifuge) - Native static analysis and code health for the Blood programming language.
+- [dive](https://github.com/alianime064-ui/dive) - DIVE — standalone realtime computer-use runtime powered by DeltaDrive. Made with Blood.
+- [amirs18/centrifuge](https://github.com/amirs18/centrifuge) - Static analysis written in Blood. Find duplicate code, trace callers, and catch architecture regressions in CI or with a coding agent.
 - [braceexpand-blood](https://github.com/Angroys/braceexpand-blood) - Independent Blood port of part of the Python library braceexpand 0.1.7. Brace expansion as in Bash, such as {1..3} or {a,b} . Pre-alpha…
 - [diff-match-patch-blood](https://github.com/Angroys/diff-match-patch-blood) - Independent Blood port of part of the Python library diff-match-patch 20241021. Finding the differences between two texts, character by…
 - [filetype-blood](https://github.com/Angroys/filetype-blood) - Independent Blood port of part of the Python library filetype 1.2.0. The type of a file from its first bytes. Pre-alpha; build it yourself…
@@ -120,6 +129,7 @@
 - [unidiff-blood](https://github.com/Angroys/unidiff-blood) - Independent Blood port of part of the Python library unidiff 1.0.1. Reading unified diffs, such as the output of git diff . Pre-alpha…
 - [uritemplate-blood](https://github.com/Angroys/uritemplate-blood) - Independent Blood port of part of the Python library uritemplate 4.2.0. URI templates of RFC 6570, filled with values. Pre-alpha; build it…
 - [xmltodict-blood](https://github.com/Angroys/xmltodict-blood) - Independent Blood port of part of the Python library xmltodict 1.1.1. XML as Python dictionaries. Pre-alpha; build it yourself on Linux or…
+- [arc-blood](https://github.com/Basekick-Labs/arc-blood) - Experimental rewrite of Arc, the open-source time-series lakehouse, in the Blood programming language. Not for production.
 - [concur-blood](https://github.com/bbarker/concur-blood) - Concur for the Blood programming language.
 - [garnet](https://github.com/bherbruck/garnet) - A solid modeling kernel in Blood with editable feature histories, STEP export and local B-rep benchmark reports.
 - [cloture](https://github.com/bjacobso/cloture) - Cloture — a first-principles exploration of Forma, an embeddable Lisp, in the Blood programming language.
@@ -129,21 +139,36 @@
 - [blood-presence](https://github.com/blood-grimoire/blood-presence) - Blood Presence — a spell of the Blood Grimoire. The runtime stance: the mode a tool runs in, declared as its presence — its capability set…
 - [blood-strike](https://github.com/blood-grimoire/blood-strike) - Blood Strike — a spell of the Blood Grimoire. The core kernel: a spell's main compute function, the standard strike everything else is…
 - [heart-strike](https://github.com/blood-grimoire/heart-strike) - Heart Strike — a spell of the Blood Grimoire. The cleaving strike: a kernel that processes a record and its linked neighbor together…
-- [calcard](https://github.com/Blood-Libs/calcard) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) RFC 5545 iCalendar and RFC 6350 vCard 3.0/4.0 streaming parser, builder, 75-octet…
-- [cddl](https://github.com/Blood-Libs/cddl) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) RFC 8610 CDDL (Concise Data Definition Language) parser, AST, and JSON/CBOR schema…
-- [cel](https://github.com/Blood-Libs/cel) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Google Common Expression Language (CEL) parser and evaluator.
-- [fluent](https://github.com/Blood-Libs/fluent) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Mozilla Project Fluent (FTL 1.0) parser, AST, serializer, CLDR 45+ locale plurals…
-- [graphviz-dot](https://github.com/Blood-Libs/graphviz-dot) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Graphviz DOT language parser, AST, subgraphs/ports/HTML labels, graph analyzer…
-- [ini](https://github.com/Blood-Libs/ini) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) format-preserving INI, Git-config subsections, and Java .properties parser, DOM, and…
-- [oxc-parser](https://github.com/Blood-Libs/oxc-parser) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) JS (ES2024), TypeScript, and JSX/TSX lexer, arena AST parser, ESTree JSON & printer.
-- [pest](https://github.com/Blood-Libs/pest) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) PEG (.pest) grammar parser, validator, optimizer, and packrat/VM runtime engine with…
-- [phf](https://github.com/Blood-Libs/phf) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Minimal Perfect Hash Function (CHD) generator, compact binary serializer, and…
-- [rdf-turtle](https://github.com/Blood-Libs/rdf-turtle) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) W3C RDF 1.1 Turtle, TriG, N-Triples, N-Quads, and RDF-star parser, RFC 3986 IRI…
-- [sexpr-edn](https://github.com/Blood-Libs/sexpr-edn) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) S-expressions (R7RS/Lisp/Rivest csexp) and Clojure EDN (keywords, sets, tagged…
-- [sparql-parser](https://github.com/Blood-Libs/sparql-parser) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) W3C SPARQL 1.1 Query & Update parser, algebra AST (BGP, Property Paths, Aggregates…
-- [tantivy](https://github.com/Blood-Libs/tantivy) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) embedded full-text search engine with BM25, phrases, facets, and RamDirectory.
-- [vtt-srt](https://github.com/Blood-Libs/vtt-srt) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) W3C WebVTT, SubRip (.srt), and ASS/SSA subtitle parser, validator, time-shifter, and…
-- [web-feeds](https://github.com/Blood-Libs/web-feeds) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) RSS/Atom/JSON Feed parser, RFC 9309 robots.txt, and Sitemap XML kit.
+- [asciidoc](https://github.com/Blood-Libs/asciidoc) - AsciiDoc markup language parser, AST, document attributes, admonitions, tables, callouts, and HTML5/DocBook5/JSON exporters.
+- [bcp47-langtag](https://github.com/Blood-Libs/bcp47-langtag) - Zero-alloc RFC 5646 BCP 47 language tag parser & canonicalizer, UTS #35 Unicode LocaleIdentifier with CLDR likely subtags, RFC 4647 matching.
+- [calcard](https://github.com/Blood-Libs/calcard) - RFC 5545 iCalendar and RFC 6350 vCard 3.0/4.0 streaming parser, builder, 75-octet UTF-8 folder, and jCal/jCard JSON bridge.
+- [cddl](https://github.com/Blood-Libs/cddl) - RFC 8610 CDDL (Concise Data Definition Language) parser, AST, and JSON/CBOR schema validator.
+- [cel](https://github.com/Blood-Libs/cel) - Google Common Expression Language (CEL) parser and evaluator.
+- [cvss-score](https://github.com/Blood-Libs/cvss-score) - Zero-dep FIRST CVSS v2.0, v3.0, v3.1 & v4.0 vector parser, scorer & serializer: all 270 v4.0 MacroVectors + EQ1..EQ6…
+- [editorconfig](https://github.com/Blood-Libs/editorconfig) - Zero-alloc EditorConfig v0.16+ parser, anti-ReDoS glob engine (\*, \*\*, ?, ... , {a,b}, {n..m}), standard/custom property cascade resolver.
+- [fluent](https://github.com/Blood-Libs/fluent) - Mozilla Project Fluent (FTL 1.0) parser, AST, serializer, CLDR 45+ locale plurals, and FluentBundle resolver.
+- [glsl-ast](https://github.com/Blood-Libs/glsl-ast) - OpenGL GLSL 4.50 lexer (zero-alloc), preprocessor (14 directives), flat-arena AST parser (Pratt 15 levels, 113 builtins) and canonical.
+- [gpx-kml](https://github.com/Blood-Libs/gpx-kml) - GPX 1.1/1.0, OGC KML 2.2, and Garmin TCX streaming parser, serializer, Haversine stats, and Ramer-Douglas-Peucker simplification.
+- [graphviz-dot](https://github.com/Blood-Libs/graphviz-dot) - Graphviz DOT language parser, AST, subgraphs/ports/HTML labels, graph analyzer (SCC/cycles/toposort), and DOT/Mermaid/JSON exporter.
+- [humantime](https://github.com/Blood-Libs/humantime) - Zero-dep human-readable Duration & RFC 3339 Timestamp codec: SWAR parser, divisionless Neri-Schneider calendar formatter in 5 precisions.
+- [ini](https://github.com/Blood-Libs/ini) - Format-preserving INI, Git-config subsections, and Java .properties parser, DOM, and serializer.
+- [msi-installer](https://github.com/Blood-Libs/msi-installer) - Zero-dep Microsoft Windows Installer (.msi) codec: embedded MS-CFB v3/v4, 6-bit stream names, \_StringPool/\_StringData, columnar tables.
+- [mustache](https://github.com/Blood-Libs/mustache) - Zero-dep Mustache v1.4 logic-less template engine: flat 16B bytecode, u8x32 SIMD HTML escaping, SipHash SecureMap, 115/115 Mustache Spec…
+- [nginx-config](https://github.com/Blood-Libs/nginx-config) - Zero-dep Nginx configuration AST parser, semantic validator & formatter: SIMD lexer, ${var} interpolation, server/location/upstream/map.
+- [node-semver](https://github.com/Blood-Libs/node-semver) - Zero-dep npm / Node.js SemVer 2.0.0 & Range parser, interval algebra (satisfies, allows\_any, allows\_all, intersect, difference, min\_version.
+- [oxc-parser](https://github.com/Blood-Libs/oxc-parser) - JS (ES2024), TypeScript, and JSX/TSX lexer, arena AST parser, ESTree JSON & printer.
+- [pest](https://github.com/Blood-Libs/pest) - PEG (.pest) grammar parser, validator, optimizer, and packrat/VM runtime engine with rich error diagnostics.
+- [phf](https://github.com/Blood-Libs/phf) - Minimal Perfect Hash Function (CHD) generator, compact binary serializer, and zero-alloc O(1) lookup runtime.
+- [python-ast](https://github.com/Blood-Libs/python-ast) - Python 3.12+ lexer (PEP 701 f-strings, dual-column INDENT/DEDENT), Pratt/recursive-descent parser, flat-arena typed AST & canonical unparser.
+- [rdf-turtle](https://github.com/Blood-Libs/rdf-turtle) - W3C RDF 1.1 Turtle, TriG, N-Triples, N-Quads, and RDF-star parser, RFC 3986 IRI resolver, and canonical serializer.
+- [sexpr-edn](https://github.com/Blood-Libs/sexpr-edn) - S-expressions (R7RS/Lisp/Rivest csexp) and Clojure EDN (keywords, sets, tagged literals, discard) parser, AST, and printer.
+- [smtlib2](https://github.com/Blood-Libs/smtlib2) - SMT-LIB 2.6 parser (all 30 commands), flat-arena AST with reusable CommandStream, validator & round-trip canonical formatter for…
+- [sparql-parser](https://github.com/Blood-Libs/sparql-parser) - W3C SPARQL 1.1 Query & Update parser, algebra AST (BGP, Property Paths, Aggregates, Subqueries, Graph/Service), and canonical formatter.
+- [tantivy](https://github.com/Blood-Libs/tantivy) - Embedded full-text search engine with BM25, phrases, facets, and RamDirectory.
+- [ttf-opentype](https://github.com/Blood-Libs/ttf-opentype) - Zero-alloc TrueType/OpenType/TTC font parser (head/hhea/maxp/hmtx/OS2/post/name/cmap 0-14/loca/glyf/kern/CFF/GSUB/GPOS/fvar) & FontBuilder.
+- [vtt-srt](https://github.com/Blood-Libs/vtt-srt) - W3C WebVTT, SubRip (.srt), and ASS/SSA subtitle parser, validator, time-shifter, and cross-converter.
+- [web-feeds](https://github.com/Blood-Libs/web-feeds) - RSS/Atom/JSON Feed parser, RFC 9309 robots.txt, and Sitemap XML kit.
+- [x509-parser](https://github.com/Blood-Libs/x509-parser) - Zero-dep RFC 5280 X.509 certificate, CRL, PKCS#10 CSR & PEM parser: all 22 ParsedExtension variants, zero-alloc borrowed views.
 - [js](https://github.com/bloodhq/js) - BloodJS: a JavaScript engine written in Blood, with a JIT compiler for ARM64.
 - [rebootcheck](https://github.com/Burnaviour/rebootcheck) - Before you reboot Linux, find drivers missing for the next kernel (experimental, written in Blood).
 - [openhours-blood](https://github.com/chneau/openhours-blood) - High-performance OpenStreetMap opening\_hours parser and interval-math evaluator in Blood.
@@ -152,18 +177,19 @@
 - [lua.blood](https://github.com/daniprol/lua.blood) - Lua interpreter in blood.
 - [dateutil-blood](https://github.com/dazaun/dateutil-blood) - Reads almost any written date and does calendar arithmetic, for Blood: a port of the date reading part of python-dateutil, no capabilities.
 - [blood-input](https://github.com/devyo1/blood-input) - Control the keyboard, mouse, hotkeys, clipboard and windows from the Blood programming language, on Windows and Linux.
-- [blood-bluetooth](https://github.com/Dgies1/blood-bluetooth) - Bluetooth LE (GATT) and Classic RFCOMM for the Blood programming language, with a pure-Blood D-Bus client. Linux/BlueZ, no root needed.
 - [libphonenumber.blood](https://github.com/distortriver/libphonenumber.blood) - Parse, validate and format international phone numbers in the Blood language. A port of Google's libphonenumber.
 - [sangue-syndication](https://github.com/dodyg/sangue-syndication) - A pure-Blood RSS 2.0 and Atom 1.0 (RFC 4287) parser and writer library.
+- [bloodsekai](https://github.com/DoppeyFR67/bloodsekai) - Reincarnated in the Blood programming language as a Windows to Mac remote control app. 4K at nearly 200 fps over Wi-Fi.
 - [cn-blood](https://github.com/eduardozf/cn-blood) - Merge Tailwind CSS v4 classes in Blood at compile time or runtime. Includes a CLI and a parallel batch API.
 - [cicatrix](https://github.com/elcoosp/cicatrix) - Incremental computation engine for Blood: memoized queries, dependency scars, red-green validation and early cutoff.
 - [glotte](https://github.com/elcoosp/glotte) - CLDR internationalization for Blood: 50 locales, MessageFormat 2, UCA collation, zero runtime parsing.
 - [gps-parser-blood](https://github.com/Fajaalaudin/gps-parser-blood) - Parser data GPS sederhana pakai bahasa Blood.
 - [blutwurst](https://github.com/fnumatic/blutwurst) - KDL v2 parser and serializer in Blood.
 - [blood-rdp](https://github.com/franktheglock/blood-rdp) - RDP server for QEMU virtual machine consoles, written in Blood.
+- [deal-checker](https://github.com/Fusioner45/deal-checker) - Price parser + deal rules for FR marketplace listings, written in Blood (anomalyco/blood) - 18 tests incl. property fuzz, blood-scanner…
 - [haemoglobin](https://github.com/gamesbrainiac/haemoglobin) - A Gherkin BDD framework for the Blood programming language, written in Blood.
-- [bloodbass](https://github.com/gbenselum/bloodbass) - BLOODBASS: VST3 & Standalone bass preamp, multi-FX, and IR workstation powered by the Blood programming language.
 - [bloodup](https://github.com/gonzalogjuka/bloodup) - Install and switch versions of the Blood compiler on Windows (unofficial).
+- [hass-nation/BloodFin](https://github.com/hass-nation/BloodFin) - Native quantitative finance research library for the Blood programming language.
 - [HortonSoftware/blood-projects](https://github.com/HortonSoftware/blood-projects) - Browse and filter the public GitHub projects that use the Blood programming language. Unofficial.
 - [blood-tokei](https://github.com/huanglizhuo/blood-tokei) - Tokei rewritten in the Blood programming language.
 - [blood-s1ap](https://github.com/hyavari/blood-s1ap) - Experimental S1AP (3GPP TS 36.413) decoder and encoder in Blood, using aligned PER.
@@ -171,10 +197,11 @@
 - [blood-flashcards](https://github.com/jearthman/blood-flashcards) - Local-first FSRS flashcard app written purely in Anomaly's Blood programming language.
 - [blood-elasticsearch](https://github.com/JellyPork/blood-elasticsearch) - Client for Elasticsearch and OpenSearch, for the Blood programming language. Experimental.
 - [blood-nldate](https://github.com/JellyPork/blood-nldate) - Finds dates and times in English and Spanish text, for the Blood programming language. Experimental.
+- [flakecraft](https://github.com/jnjolstad/flakecraft) - Nix flake for the Blood programming language toolchain (independent, unofficial).
+- [proofpage](https://github.com/jnjolstad/proofpage) - Proofpage: checks Blood code examples in Markdown docs against pinned Blood compilers and reports file and line (independent project).
+- [setup-blood](https://github.com/jnjolstad/setup-blood) - GitHub Action to install a pinned, checksum-verified Blood compiler (independent, unofficial).
 - [johnnymakhoul/sang](https://github.com/johnnymakhoul/sang) - Turing-complete interpreter written in blood-lang.
 - [jrcichra/blood-os](https://github.com/jrcichra/blood-os) - A small operating system written in Blood that boots in QEMU.
-- [blood-gpio](https://github.com/JustAGuy3103/blood-gpio) - GPIO pins for Blood on Raspberry Pi and other Linux boards.
-- [blood-i2c](https://github.com/JustAGuy3103/blood-i2c) - I2C sensors and displays for Blood on Raspberry Pi and other Linux boards.
 - [blood-json](https://github.com/KingMohan45/blood-json) - Blazing-fast JSON parser, serializer, and lazy 3+ GB/s Document reader for Python, powered by Blood.
 - [blood-yaml](https://github.com/KingMohan45/blood-yaml) - Blazing-fast YAML 1.2.2 parser and serializer for Python, powered by Blood.
 - [BloodNotes-CLI-Notes-Manager](https://github.com/krishnagupta-007/BloodNotes-CLI-Notes-Manager) - BloodNotes is a lightweight command-line notes manager built with the Blood programming language. It provides simple and efficient note…
@@ -182,11 +209,12 @@
 - [Malodeity/bloodstream](https://github.com/Malodeity/bloodstream) - A data library for the Blood programming language: read, query and write Parquet, CSV and JSON.
 - [blood-versioning](https://github.com/marcuoli/blood-versioning) - Native Blood version parsing and read-only build metadata.
 - [michidk/clot](https://github.com/michidk/clot) - Env variables, config files, validation rules and richer help for the Blood language's std.cli.
+- [bloodyvid](https://github.com/mondain/bloodyvid) - A live RTMP player written in the Blood programming language.
 - [blood-mdblocks](https://github.com/msalexms/blood-mdblocks) - Markdown as a flat list of blocks, for Blood programs that draw it themselves.
 - [blood-infused-playground](https://github.com/Mt1Gr/blood-infused-playground) - A playground for the Blood programming language.
 - [blood-task-manager](https://github.com/muawiz-farooqi/blood-task-manager) - Command-line task manager written in the Blood programming language.
 - [bloode](https://github.com/mujacica/bloode) - A Node.js-compatible runtime written in Blood.
-- [omnibuf-blood](https://github.com/omnibuf/omnibuf-blood) - Pure safe Blood runtime for the OmniBuf v1 binary wire format.
+- [uutil.space](https://github.com/nearbycoder/uutil.space) - Developer tooling workspace for parsing, formatting, converting, encoding, and debugging data in one place.
 - [blood-shuttle](https://github.com/OneNoted/blood-shuttle) - Parser generator with live parse trees, conflict explanations and error repair (LALR, LR(1)), written in Blood.
 - [blood-strata](https://github.com/OneNoted/blood-strata) - Power-loss safe journal for sensor readings on NOR flash, with a simulator to pull the plug on, written in Blood.
 - [mimar-blood](https://github.com/owlsfiles-ai/mimar-blood) - مِعمار Mi'mar CAD — Blood edition (pre-alpha language): free DXF kernel, GPL-3.0-or-later.
@@ -200,29 +228,34 @@
 - [blood-tv-os](https://github.com/prudhvi-mallavarapu/blood-tv-os) - A fast, ad-free, 10-foot Smart TV OS and media appliance shell written in Blood.
 - [blood_faker](https://github.com/Punit-Choudhary/blood_faker) - Deterministic, seedable fake test data for the Blood programming language.
 - [blood-qepler](https://github.com/quinprobably-netizen/blood-qepler) - A compiler, launcher, and test bench for the Tesla K80 (GK210, sm\_37), written in Blood.
+- [rahulrajaram/arterial](https://github.com/rahulrajaram/arterial) - Native x86-64 Common Lisp compiler built in Blood.
 - [blood-frontmatter](https://github.com/raythurman2386/blood-frontmatter) - Flat YAML-style frontmatter reader for Markdown, in pure Blood.
 - [blood-wikilink](https://github.com/raythurman2386/blood-wikilink) - Obsidian-style wikilinks, headings and block references for Markdown, in pure Blood.
 - [hemo-chan-oled](https://github.com/rbirkby/hemo-chan-oled) - Blood Lang's hemo-chan mascot on the Waveshare RP2350-Touch-AMOLED-1.8.
 - [Reisenkodie/blood-lab](https://github.com/Reisenkodie/blood-lab) - Experimental projects and benchmarks in the Blood programming language.
 - [bloclean](https://github.com/reven-erlangga/bloclean) - BlooClean Manager — experimental macOS cleaner built with the Blood programming language.
 - [blood-lang-lab](https://github.com/rmax-ai/blood-lang-lab) - Reproducible experiments exploring the capabilities and limits of the Blood programming language.
+- [blood-reducer](https://github.com/samansalari/blood-reducer) - Shrinks a Blood project to the smallest one two compilers still disagree about. Written in Blood.
 - [visceral](https://github.com/sbaluja10/visceral) - A PDF parser written in Blood.
 - [kindledrop](https://github.com/shekarsiri/kindledrop) - A native Mac app for the books on your Kindle Scribe, written in the Blood programming language: browse, send, sort, clean up duplicates…
 - [blood-kernel](https://github.com/sparky-ai-code/blood-kernel) - A from-scratch kernel in Blood, structured after Linux.
+- [ZombDead](https://github.com/sunir-ibrahim/ZombDead) - Zombie Shooter Build on Blood Programming language for testing.
 - [sv1ffff/uuid](https://github.com/sv1ffff/uuid) - UUID v4 and time-ordered v7, plus ULIDs. Parsing refuses bad input with the position and the reason.
 - [taufiq-dev/blood-lab](https://github.com/taufiq-dev/blood-lab) - Assignments, notes and projects for learning the Blood programming language.
-- [blood-nfd](https://github.com/tedin7/blood-nfd) - Unicode NFD and accent-insensitive text folding for the Blood programming language.
+- [accento](https://github.com/tedin7/accento) - Unicode NFD and accent-insensitive text folding for the Blood programming language.
 - [midollo](https://github.com/tedin7/midollo) - Midollo — Freestanding Blood subsystems running natively inside Linux vmlinux (AArch64) + kBlood-BPF compile-time verifier.
 - [chdb-blood](https://github.com/thash/chdb-blood) - Bindings to chDB, the in-process ClickHouse engine, for the Blood programming language.
 - [timscodebase/blood-edit](https://github.com/timscodebase/blood-edit) - A fast, lightweight native macOS code & Markdown editor built entirely in Blood (~1.8 MB binary, zero web view or Electron runtime)…
 - [4ad-blood](https://github.com/tombell/4ad-blood) - A Blood library for parsing simple dice rolling syntax, with basic modifier support.
 - [crap4blood](https://github.com/tomiwu/crap4blood) - CRAP score tool for the Blood programming language.
 - [TON14/agy-blood](https://github.com/TON14/agy-blood) - Antigravity plugin for the Blood programming language.
+- [window.blood](https://github.com/tonis2/window.blood) - Cross-platform window management library for the Blood programming language (Wayland, X11, Win32, macOS).
 - [bnested_query](https://github.com/ueberBrot/bnested_query) - Read and write query strings with nested keys, such as filter status =open. A Blood library.
 - [mantissa](https://github.com/Uhudsavasindankacanokcu2/mantissa) - Zero-dependency error-bounded mixed-precision auto-tuner and bit-exact FP8/BF16/INT4 compute compressor written 100% in Anomaly Blood.
 - [ripple](https://github.com/Uhudsavasindankacanokcu2/ripple) - Zero-dependency self-adjusting incremental computation, early-cutoff propagation, and Merkle DAG engine written 100% in Anomaly Blood.
 - [redeye](https://github.com/uhvesta/redeye) - Redeye: native Blood Java 8-25 compiler with 4-tier fast-path routing, incremental java\_library builds, and warm helper JVM.
 - [concordance](https://github.com/v-ondee/concordance) - Embedded full-text search for programs written in Blood.
+- [vaeljs](https://github.com/vaelworks/vaeljs) - Javascript automation runtime.
 - [wcygan/bloodhound](https://github.com/wcygan/bloodhound) - High-performance CS2 demo parser.
 - [wes/bloodbank](https://github.com/wes/bloodbank) - Unofficial package index for the Blood programming language — bloodbank.sh.
 - [bloodjson](https://github.com/Winterus20/bloodjson) - Ordered JSON value model with Python-compatible parsing and printing for Blood.

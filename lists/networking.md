@@ -1,40 +1,45 @@
 # Networking
 
-151 projects, most-starred first. [Back to Awesome Blood](../README.md).
+171 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
-- [torrential](https://github.com/nexxeln/torrential) `★ 199` - Find films and shows, and watch them on your computer, phone, or TV while they download.
-- [btorrent](https://github.com/nexxeln/btorrent) `★ 73` - BitTorrent library modelled on libtorrent.
-- [KartikLabhshetwar/hemo](https://github.com/KartikLabhshetwar/hemo) `★ 51` - Self-hosted tunnel that gives a local port a public URL. [Demo](https://x.com/code_kartik/status/2138295876594675831)
-- [mailflare-blood](https://github.com/coworkinc/mailflare-blood) `★ 26` - Fast macOS email client, open-sourced.
-- [elie222/blood-mail](https://github.com/elie222/blood-mail) `★ 22` - Open-source native macOS email client for Inbox Zero, written entirely in Blood.
-- [Mamdouh66/bloodling](https://github.com/Mamdouh66/bloodling) `★ 19` - PDFs, scans, Office, web pages and email to Markdown, HTML or JSON. Docling, rewritten in Blood. Unofficial.
-- [bludcord](https://github.com/binoverfl0w/bludcord) `★ 15` - A Discord client written in Blood.
-- [blueblood](https://github.com/0xBreadguy/blueblood) `★ 7` - A typed Telegram MTProto 2.0 client and sans-I/O C library in Blood.
+- [torrential](https://github.com/nexxeln/torrential) `★ 201` - Find films and shows, and watch them on your computer, phone, or TV while they download.
+- [btorrent](https://github.com/nexxeln/btorrent) `★ 74` - BitTorrent library modelled on libtorrent.
+- [KartikLabhshetwar/hemo](https://github.com/KartikLabhshetwar/hemo) `★ 65` - Self-hosted tunnel that gives a local port a public URL. [Demo](https://x.com/code_kartik/status/2138295876594675831)
+- [mailflare-blood](https://github.com/coworkinc/mailflare-blood) `★ 29` - Fast macOS email client, open-sourced.
+- [elie222/blood-mail](https://github.com/elie222/blood-mail) `★ 23` - Open-source native macOS email client for Inbox Zero, written entirely in Blood.
+- [Mamdouh66/bloodling](https://github.com/Mamdouh66/bloodling) `★ 21` - PDFs, scans, Office, web pages and email to Markdown, HTML or JSON. Docling, rewritten in Blood. Unofficial.
+- [bludcord](https://github.com/binoverfl0w/bludcord) `★ 17` - A Discord client written in Blood.
+- [blueblood](https://github.com/0xBreadguy/blueblood) `★ 16` - A typed Telegram MTProto 2.0 client and sans-I/O C library in Blood.
 - [BlindMaster24/bloodgram](https://github.com/BlindMaster24/bloodgram) `★ 7` - Telegram Bot API framework for the Blood programming language.
+- [blood-solana](https://github.com/emberet/blood-solana) `★ 7` - Solana library for the Blood language: addresses, transactions (legacy, v0, v1), token accounts and RPC. Experimental and unaudited. CA…
 - [simciudev/blood-mail](https://github.com/simciudev/blood-mail) `★ 7` - Email library for the Blood programming language. Send plain text and HTML email with attachments via SMTP or 11 APIs including Resend…
-- [discord-blood](https://github.com/ayoubboto/discord-blood) `★ 6` - A Discord SDK and bot CLI written entirely in Blood — REST, Gateway, slash commands, components, modals, collectors, moderation and…
-- [blood-solana](https://github.com/emberet/blood-solana) `★ 6` - Solana library for the Blood language: addresses, transactions (legacy, v0, v1), token accounts and RPC. Experimental and unaudited. CA…
+- [discord-blood](https://github.com/ayoubboto/discord-blood) `★ 6` - A Discord SDK and CLI built with Blood, featuring REST, Gateway, slash commands, interactive components, offline testing, encrypted voice…
 - [bloodmt](https://github.com/BlindMaster24/bloodmt) `★ 5` - Telegram MTProto client for the Blood programming language.
 - [BloodProxy](https://github.com/dhruvkelawala/BloodProxy) `★ 5` - A drop-in replacement for CLIProxyAPI, written in Blood.
 - [blood-rpc](https://github.com/kulterryan/blood-rpc) `★ 5` - Typed RPC framework for Blood, inspired by Elysia. End-to-end types, built-in validation and OpenAPI, no codegen.
+- [kayato-stereo](https://github.com/Nachklang-io/kayato-stereo) `★ 5` - A hi-fi stack for the Mac: turntable, equalizer, tuner, CD player, cassette deck, practice player, network player and amplifier, drawn like…
 - [git-profile-switcher](https://github.com/Canopus44/git-profile-switcher) `★ 4` - App de escritorio 100% Blood para cambiar perfiles de Git (usuario, email, llave SSH y cuenta gh) con vista previa en vivo, temas…
 - [blood-smtp](https://github.com/jamesward/blood-smtp) `★ 4` - Email for Blood: SMTP over TLS from the first byte, HTML from blood-html templates, and an outbox.
 - [torrentile](https://github.com/vblazenka/torrentile) `★ 4` - A calm BitTorrent client for the Mac with a native window, written in Blood. Plays films while they download.
 - [discordblood](https://github.com/0x00-sys/discordblood) `★ 3` - Discord library for the Blood programming language. Small, fast and built for concurrency.
+- [blood-client/blood-client](https://github.com/blood-client/blood-client) `★ 3` - A Solana client written in Blood. Reads every block without an RPC and checks every signature.
+- [splack](https://github.com/DreamyMemories/splack) `★ 3` - Slack and Google Chat in a small native macOS app, built with Blood.
 - [capnp-blood](https://github.com/Hebilicious/capnp-blood) `★ 3` - Pure-Blood Cap'n Proto wire format, framing, and Level 1 RPC runtime.
 - [blood-fetch](https://github.com/jamesward/blood-fetch) `★ 3` - Fetches untrusted URLs with checks against server-side request forgery.
 - [MarrowMC/bloodnet](https://github.com/MarrowMC/bloodnet) `★ 3` - Storage and logistics network mod for Marrow, written in Blood (MIT).
+- [picoframe](https://github.com/viktor-silakov/picoframe) `★ 3` - Native macOS remote desktop in 462 KiB: 120 fps hardware HEVC/H.264 + Opus over P2P WebRTC, Privacy Curtain, zero third-party libs.
 - [AmanoTeam/hemogram](https://github.com/AmanoTeam/hemogram) `★ 2` - Experimental Telegram MTProto client written in Blood.
 - [OpenWrt-bcore](https://github.com/Bernardxu123/OpenWrt-bcore) `★ 2` - Pure Blood proxy kernel compatible with OpenWrt-nikki — 2.45 MiB static ARM64 binary, ~11 MiB active RAM.
-- [blood-client/blood-client](https://github.com/blood-client/blood-client) `★ 2` - A Solana client written in Blood. Reads every block without an RPC and checks every signature.
 - [bloodchat/core](https://github.com/bloodchat/core) `★ 2` - Post-quantum, end-to-end encrypted, modular P2P communications framework written in Blood, using I2P exclusively as its decentralized blind…
 - [fax](https://github.com/dlhck/fax) `★ 2` - A fast, keyboard-first Gmail client for macOS. Native, built with Rust and GPUI.
 - [adguard-dns-cli](https://github.com/fynks/adguard-dns-cli) `★ 2` - A small CLI to pull blocked DNS requests per device from the AdGuard DNS API.
 - [infinitytmbots/mqtt.blood](https://github.com/infinitytmbots/mqtt.blood) `★ 2` - An MQTT client for Blood.
 - [Logan9312/Bloodcord](https://github.com/Logan9312/Bloodcord) `★ 2` - A Discord library for Blood.
 - [blood-iptv](https://github.com/RMoura98/blood-iptv) `★ 2` - IPTV that heals itself. When a stream dies it switches to another copy, and it pauses live TV on any channel. One small file, written in…
+- [bitblood](https://github.com/rogersau/bitblood) `★ 2` - Ultra-lightweight BitTorrent daemon & WireGuard VPN sidecar in pure Blood — 1.8 MiB RAM, Transmission & qBit APIs, Web UI, SOCKS5/HTTP proxy.
+- [Purple-tag-bot-blood-](https://github.com/rohon-x04/Purple-tag-bot-blood-) `★ 2` - ᴏꜰꜰɪᴄɪᴀʟ ᴜᴘᴅᴀᴛᴇꜱ ᴏꜰ ᴘᴜʀᴘʟᴇ ᴛᴀɢ ᴄᴀʟʟ ʏᴏᴜʀ ɢʀᴏᴜᴘ ᴡɪᴛʜ ᴏɴᴇ ᴄᴏᴍᴍᴀɴᴅ ɴᴇᴡ ꜰᴇᴀᴛᴜʀᴇꜱ, ɢᴜɪᴅᴇꜱ & ɴᴇᴡꜱ.
 - [blood-webrtc](https://github.com/s4wave/blood-webrtc) `★ 2` - WebRTC for Blood Language.
-- [picoframe](https://github.com/viktor-silakov/picoframe) `★ 2` - Native macOS remote desktop in 462 KiB: 120 fps hardware HEVC/H.264 + Opus over P2P WebRTC, Privacy Curtain, zero third-party libs.
+- [lineage](https://github.com/vespry/lineage) `★ 2` - A SSH Client Written in Blood.
 - [sync2gether](https://github.com/8bury/sync2gether) `★ 1` - Assista a filmes locais em sincronia com outra pessoa pela rede local ou VPN.
 - [blood-mesh](https://github.com/alexerm/blood-mesh) `★ 1` - Self-hosted private networking for devices, servers and CI jobs. Written in Blood. Experimental source alpha.
 - [telegore](https://github.com/Arzaroth/telegore) `★ 1` - A Telegram client library in Blood, with every method of the API and no dependencies.
@@ -43,24 +48,31 @@
 - [blood-rtc](https://github.com/CapacityLove/blood-rtc) `★ 1` - WebRTC for the Blood language: ICE, DTLS, SRTP, SCTP data channels, an SFU, Opus, LiveKit signaling and TLS, no FFI. Experimental, unaudited.
 - [Barometer](https://github.com/DanielMellen-University/Barometer) `★ 1` - A network weather map for your Linux machines: live latency, loss, DNS and Wi-Fi health with plain-English diagnoses, written in Blood.
 - [datsend](https://github.com/datwalkerv/datsend) `★ 1` - Fastest P2P file sender, written in Blood.
-- [splack](https://github.com/DreamyMemories/splack) `★ 1` - Slack and Google Chat in a small native macOS app, built with Blood.
 - [bloodycord](https://github.com/fishyrene/bloodycord) `★ 1` - A Blood package to interact with the Discord API.
 - [opendrive_xml](https://github.com/Ftoy99/opendrive_xml) `★ 1` - Read, write and use OpenDRIVE maps in Blood: roads, lanes, routes.
-- [hridaydutta123/bloodgraph](https://github.com/hridaydutta123/bloodgraph) `★ 1` - BloodGraph: CLI network-science engine in Blood — 40+ algorithms, 404 KB binary, zero deps. 5–50× faster than NetworkX at 1/30th the…
-- [bloodtray](https://github.com/juanlatorre/bloodtray) `★ 1` - All your Gmail inboxes in one native Mac app. 1.6 MB, written in Blood.
+- [hridaydutta123/bloodgraph](https://github.com/hridaydutta123/bloodgraph) `★ 1` - BloodGraph: Network science from the terminal. 83 commands in one 1.9 MB file, nothing to install: PageRank, communities, betweenness…
+- [juanlatorre/bloodtray](https://github.com/juanlatorre/bloodtray) `★ 1` - All your Gmail inboxes in one native Mac app. 1.6 MB, written in Blood.
 - [stratos](https://github.com/konardev/stratos) `★ 1` - One fast, memory-safe lossless compression tool and C library that replaces LZ4, Zstd, and libbsc — from tiny RPC packets to multi-GB/s…
 - [TGCloud-desktop](https://github.com/Kumneger0/TGCloud-desktop) `★ 1` - Cross-platform desktop backup app written in Blood — unlimited cloud storage via Telegram's self-hosted Local Bot API server.
+- [discord_rpc](https://github.com/mrunup/discord_rpc) `★ 1` - Discord RPC (Discord Rich Presence) client written in Blood (restored).
 - [grayscale](https://github.com/OneNoted/grayscale) `★ 1` - A native Tailscale app for Linux, written in Blood!
-- [Purple-tag-bot-blood-](https://github.com/rohon-x04/Purple-tag-bot-blood-) `★ 1` - ᴏꜰꜰɪᴄɪᴀʟ ᴜᴘᴅᴀᴛᴇꜱ ᴏꜰ ᴘᴜʀᴘʟᴇ ᴛᴀɢ ᴄᴀʟʟ ʏᴏᴜʀ ɢʀᴏᴜᴘ ᴡɪᴛʜ ᴏɴᴇ ᴄᴏᴍᴍᴀɴᴅ ɴᴇᴡ ꜰᴇᴀᴛᴜʀᴇꜱ, ɢᴜɪᴅᴇꜱ & ɴᴇᴡꜱ.
 - [blood-slack](https://github.com/root-daemon/blood-slack) `★ 1` - A light, native Slack client for macOS, written in Blood.
+- [rshagiev/cascade](https://github.com/rshagiev/cascade) `★ 1` - Cascade · нативное приложение на Blood для WireGuard и AmneziaWG на Keenetic и Netcraze. macOS, Windows и Linux · BETA.
 - [pour](https://github.com/wlkr-si/pour) `★ 1` - Local-first visual boards, UI flows and decentralized taste network. Written in Blood and Rune.
 - [blood-cast](https://github.com/xFurti/blood-cast) `★ 1` - Ultra-lightweight Hyprland virtual second monitor & WebRTC PWA streamer built in Blood with DMABUF zero-copy Intel VA-API.
 - [blood-net-tools](https://github.com/z23/blood-net-tools) `★ 1` - ISP & network operations CLI tools built in Blood on top of z23/blood-net.
+- [bloodstack-grpc](https://github.com/0xLulzSec/bloodstack-grpc) - GRPC for Blood Lang — typed RPC services with streaming support.
 - [bloodstack-mail](https://github.com/0xLulzSec/bloodstack-mail) - SMTP mail for Blood Lang — STARTTLS, AUTH, MIME multipart and attachments in pure Blood.
+- [bloodstack-rpc](https://github.com/0xLulzSec/bloodstack-rpc) - Typed server functions for Blood Lang — schema validation, JSON codec, auth hooks, generated clients.
+- [bloodstack-ssh](https://github.com/0xLulzSec/bloodstack-ssh) - SSH for Blood Lang — protocol framing, key exchange and host-key verification.
+- [bloodmailer](https://github.com/1rayhan-r/bloodmailer) - HTML email template engine for Blood: {{var}} escaping, {{#list}} sections, nested sections, errors — zero deps.
+- [bssh-bssl](https://github.com/adclose/bssh-bssl) - Unofficial translation of parts of OpenSSH into Blood: post-quantum keys, SSH transport, SFTP server and login, as libraries. Not…
 - [dns-daemon](https://github.com/adelmonte/dns-daemon) - Small caching DNS server that asks over HTTPS, written in Blood.
 - [blood-inet](https://github.com/adonm/blood-inet) - Pure-Blood (caps: none, zero deps, zero FFI) IPv4 & IPv6 CIDR parsing, RFC 5952 canonical formatting, containment, overlap, and subnet math…
 - [adonm/blood-mail](https://github.com/adonm/blood-mail) - Pure-Blood (zero unsafe, zero FFI) modular email & Delta Chat workspace — RFC 5322/MIME/Autocrypt, TLS 1.3 transport, IMAP4rev1 + IDLE…
+- [adonm/blood-net](https://github.com/adonm/blood-net) - Pure-Blood networking & service protocol monorepo: Docker/Podman Engine client, MQTT 3.1.1/5.0 codec/matcher, and embeddable MQTT broker.
 - [adonm/bloodstream](https://github.com/adonm/bloodstream) - Pure-Blood (zero FFI) streaming & TV casting toolkit and standalone CLI — multi-debrid/Stremio resolution, DLNA, Google Cast, AirPlay 1/2…
+- [transfusarr](https://github.com/AetherVoyager/transfusarr) - Grabs new releases from your private trackers, seeds them as long as each site asks, then makes room for the next. Works with qBittorrent…
 - [akrothschild/BloodCord](https://github.com/akrothschild/BloodCord) - Native Windows Discord client prototype written in Blood. Unofficial, experimental, and read-only for personal messages.
 - [akrothschild/BloodGram](https://github.com/akrothschild/BloodGram) - Unofficial Windows x64 Telegram client built with Blood, Win32 and TDLib. Experimental.
 - [speedwidget-blood](https://github.com/allen-n/speedwidget-blood) - Native macOS menu-bar network monitor written in Blood, with a Ruby terrain popover and local history.
@@ -72,15 +84,19 @@
 - [blood-consensus](https://github.com/blood-grimoire/blood-consensus) - Read the network's validator list, where the server supports it, and return it in a normalized shape.
 - [blood-sigil](https://github.com/blood-grimoire/blood-sigil) - Validate an XRPL account address. Pure check: shape, checksum, no network.
 - [blood-toll](https://github.com/blood-grimoire/blood-toll) - Read the network's current fee levels and return them in a normalized shape.
-- [bencode-torrent](https://github.com/Blood-Libs/bencode-torrent) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) BEP-3 canonical Bencode, BEP-52 BitTorrent v1/v2 .torrent metainfo, SHA-1/SHA-256…
-- [bgp-mrt-wire](https://github.com/Blood-Libs/bgp-mrt-wire) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) RFC 4271 BGP-4 & RFC 6396/8050 MRT binary routing codec…
-- [dmarc-spf-dkim](https://github.com/Blood-Libs/dmarc-spf-dkim) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) email authentication suite: RFC 7208 SPF, RFC 6376 DKIM canonicalizer & Ed25519…
-- [dns-wire](https://github.com/Blood-Libs/dns-wire) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) RFC 1035 / EDNS0 / DNSSEC / SVCB / DoH binary DNS wire parser, name-compressing…
-- [mail-parser](https://github.com/Blood-Libs/mail-parser) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) fault-tolerant RFC 5322 / MIME / Multipart email parser.
-- [mqtt-stomp](https://github.com/Blood-Libs/mqtt-stomp) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) sans-I/O OASIS MQTT v3.1.1 & v5.0 binary packet codec, topic wildcard matcher (+/#)…
-- [thrift-wire](https://github.com/Blood-Libs/thrift-wire) - Pure-Blood (caps: none, 0 unsafe, freestanding wasm32) Apache Thrift Binary & Compact wire protocols, Framed transport, zero-AST…
+- [bencode-torrent](https://github.com/Blood-Libs/bencode-torrent) - BEP-3 canonical Bencode, BEP-52 BitTorrent v1/v2 .torrent metainfo, SHA-1/SHA-256 InfoHash, and Magnet URI codecs.
+- [bgp-mrt-wire](https://github.com/Blood-Libs/bgp-mrt-wire) - RFC 4271 BGP-4 & RFC 6396/8050 MRT binary routing codec: OPEN/UPDATE/NOTIFICATION/KEEPALIVE, MP-BGP, Communities, TABLE\_DUMP\_V2 & BGP4MP.
+- [dmarc-spf-dkim](https://github.com/Blood-Libs/dmarc-spf-dkim) - Email authentication suite: RFC 7208 SPF, RFC 6376 DKIM canonicalizer & Ed25519 verifier, RFC 7489 DMARC, and RFC 8601…
+- [dns-wire](https://github.com/Blood-Libs/dns-wire) - RFC 1035 / EDNS0 / DNSSEC / SVCB / DoH binary DNS wire parser, name-compressing encoder, and Zonefile parser.
+- [email-address](https://github.com/Blood-Libs/email-address) - Zero-dep RFC 5321/5322/6531 EmailAddress validator & parser: 4x 256B LUTs, single-pass dot-atom fast path, IPv4/IPv6 domain literals.
+- [imap-smtp-wire](https://github.com/Blood-Libs/imap-smtp-wire) - Sans-I/O RFC 3501/9051 IMAP4rev1/rev2 command & response wire codec (FETCH, ENVELOPE, BODYSTRUCTURE, literals, SequenceSet) and RFC…
+- [mail-parser](https://github.com/Blood-Libs/mail-parser) - Fault-tolerant RFC 5322 / MIME / Multipart email parser.
+- [mqtt-stomp](https://github.com/Blood-Libs/mqtt-stomp) - Sans-I/O OASIS MQTT v3.1.1 & v5.0 binary packet codec, topic wildcard matcher (+/#), and STOMP 1.2 frame codec.
+- [resolv-conf](https://github.com/Blood-Libs/resolv-conf) - Zero-dep POSIX/Linux /etc/resolv.conf DNS resolver config codec: strict IPv4/IPv6+scope parsers, RFC 5952 formatter, all 18 glibc/OpenBSD.
+- [rtp-rtcp](https://github.com/Blood-Libs/rtp-rtcp) - Zero-alloc WebRTC RTP (RFC 3550/5285/8285 One/Two-Byte extensions) & RTCP compound (SR/RR/SDES/BYE/APP/NACK/TWCC/PLI/SLI/FIR/REMB/XR) codec.
+- [sip-sdp](https://github.com/Blood-Libs/sip-sdp) - Sans-I/O RFC 3261 SIP and RFC 8866 SDP (WebRTC ICE/DTLS/BUNDLE/rtpmap/fmtp) telecom and VoIP signaling parsers & builders.
+- [thrift-wire](https://github.com/Blood-Libs/thrift-wire) - Apache Thrift Binary & Compact wire protocols, Framed transport, zero-AST cross-protocol transcoder, and .thrift IDL parser.
 - [mailtrap](https://github.com/bloodhq/mailtrap) - A mail server for development, written in Blood: catches mail over SMTP and shows it on a web page.
-- [gauze](https://github.com/bobgoodson/gauze) - A calm DNS filter for the whole house. Parent-first, one small file, privacy checked by the Blood compiler.
 - [hemogate](https://github.com/bontempa/hemogate) - HTTPS reverse proxy for local Linux services, written in Blood with OpenSSL.
 - [mini-corrosion](https://github.com/brennick/mini-corrosion) - Keeping a shared map in agreement on denied, degraded, intermittent and limited networks. Written in Blood.
 - [casassg/sift](https://github.com/casassg/sift) - Minimalist email web client.
@@ -90,6 +106,7 @@
 - [blood-email-verifier](https://github.com/coreyhaines31/blood-email-verifier) - Open-source email verification engine written in Blood.
 - [blood-test-data](https://github.com/coreyhaines31/blood-test-data) - Blood library and CLI that generates seeded fake names, emails, addresses, and dates.
 - [hemocord](https://github.com/Darkiee12/hemocord) - A Discord library written in Blood.
+- [gliff-mac-public](https://github.com/davefano/gliff-mac-public) - Control an Apple Silicon Mac from Linux with stock Gliff over SSH and Tailscale. Built with Blood, AppKit and VideoToolbox.
 - [minip2p-blood](https://github.com/deepso7/minip2p-blood) - Generated experimental Linux Blood package for minip2p.
 - [bquic](https://github.com/DwieDave/bquic) - QUIC in Blood. Pre-alpha.
 - [blood-procnet](https://github.com/ebastos/blood-procnet) - Process and TCP socket introspection for the Blood language on macOS (libproc).
@@ -113,6 +130,7 @@
 - [mqtt-blood](https://github.com/jezzerstudio/mqtt-blood) - A lightweight MQTT client for publishing and subscribing.
 - [bloody-torrent](https://github.com/jflam/bloody-torrent) - Fast standalone BitTorrent + BEP 19 Webseed client written in Blood.
 - [JoAz111/atrium](https://github.com/JoAz111/atrium) - Fast, native mail and calendar for your Mac, written in Blood.
+- [bludzip](https://github.com/julian-perge/bludzip) - TorrentZip tool written in Blood (early setup, no conversion yet).
 - [blood-print](https://github.com/JustAGuy3103/blood-print) - Print on network printers (IPP) in Blood, without a driver.
 - [mail-body-structure](https://github.com/JUVOJustin/mail-body-structure) - Find what someone actually wrote in an email. Separates the new text from signatures, legal notices and reply history, recognizes meetings…
 - [blood-sessions](https://github.com/msalexms/blood-sessions) - Saved SSH sessions, OpenSSH config reading and ssh arguments, for Blood.
@@ -120,17 +138,18 @@
 - [blood-sftp](https://github.com/msalexms/blood-sftp) - SFTP version 3 client and server for Blood, over any connection.
 - [blood-ssh](https://github.com/msalexms/blood-ssh) - SSH 2 client for Blood, written from the RFCs: terminals, commands, SFTP channel, tunnels and jump hosts, with no external program.
 - [blood-tunnel](https://github.com/msalexms/blood-tunnel) - SSH -L, -R and -D forwarding rules for Blood, turned into arguments for OpenSSH.
-- [kayato-stereo](https://github.com/Nachklang-io/kayato-stereo) - A hi-fi stack for the Mac: turntable, equalizer, tuner, CD player, cassette deck, practice player, network player and amplifier, drawn like…
 - [pulsevnc](https://github.com/nicolasmertens/pulsevnc) - Native Mac remote desktop with a Blood engine. VNC, SSH, reversible vnc:// handling and attended H.264 screen sharing on Apple silicon.
+- [NicolaSpadari/relay](https://github.com/NicolaSpadari/relay) - A light, native Slack client for macOS. Written in Blood.
 - [sanguicord](https://github.com/orkuhh/sanguicord) - A modular Discord API v10 library for Blood with typed events, native transport, and interactive offline docs.
 - [fail2ban-blood](https://github.com/owlsfiles-ai/fail2ban-blood) - Original Blood reimplementation of the Fail2ban SSH-jail kernel: auth-log analysis, explained severity, dry-run nftables/iptables ban plans…
 - [pablopunk/drain](https://github.com/pablopunk/drain) - Keyboard-first email.
 - [bloody-dns](https://github.com/pscyk/bloody-dns) - One plain DNS server list for Wi-Fi, Ethernet and USB connections on macOS. Built with Blood’s native UI.
+- [consolenode](https://github.com/qzjvk/consolenode) - CONSOLE full node: RandomX PoW, UTXO ledger, Stratum pool, JSON RPC and P2P sync in Blood.
 - [henna](https://github.com/r0whammer/henna) - Native network traffic explorer prototype written in Blood, with simulated device and packet data.
 - [R3DIANCE/blood-net](https://github.com/R3DIANCE/blood-net) - TCP and UDP for Blood: an event loop on epoll, io\_uring, kqueue and WSAPoll, framing, limits, a waiting client and UDP sessions.
 - [blood-peer](https://github.com/rcobb2/blood-peer) - Experimental: connect Blood programs by public key over QUIC, through NATs and firewalls.
 - [RimunAce/discord.blood](https://github.com/RimunAce/discord.blood) - Discord API v10 library and bot runtime for Blood.
-- [bitblood](https://github.com/rogersau/bitblood) - Pure-Blood BitTorrent client & daemon with Transmission RPC v17/v18, qBittorrent Web API v2, Web UI v2.5, BitTorrent v2/hybrid, and media…
+- [bloodson](https://github.com/roderik/bloodson) - A native controller for the speakers on your network, written in Blood.
 - [rvben/mqtt.blood](https://github.com/rvben/mqtt.blood) - Use MQTT 3.1.1 in Blood with caller-managed networking.
 - [rtc.blood](https://github.com/rvben/rtc.blood) - A WebRTC transport in Blood that does no I/O: ICE, DTLS, SRTP and SCTP, written from the standards. Experimental.
 - [pulse-homelab](https://github.com/seanmccay/pulse-homelab) - Pulse: Blood-based homelab control plane (stacks, catalog, launcher, VPN).
@@ -142,13 +161,14 @@
 - [discord-i18n](https://github.com/sv1ffff/discord-i18n) - Localize Discord slash commands and answer each person in their own language, including Arabic, which Discord has no locale for.
 - [email](https://github.com/sv1ffff/email) - Build mail messages with HTML, attachments and non-ASCII headers, and walk the SMTP conversation that sends them.
 - [systemEDOM/bloodterm](https://github.com/systemEDOM/bloodterm) - BloodTerm - local-first SSH workspace (Blood).
-- [servitor](https://github.com/Thanaen/servitor) - Bot Discord pour un petit groupe, écrit en Blood.
+- [servitor](https://github.com/Thanaen/servitor) - Miroir en lecture seule de Bot Discord pour un petit groupe, écrit en Blood.
 - [noshor](https://github.com/thevilledev/noshor) - Post-quantum SSH client and server.
 - [torrentd](https://github.com/tombell/torrentd) - A BitTorrent daemon with a web UI, written in Blood.
 - [bloodmove](https://github.com/Tourettes99/bloodmove) - Native Windows hardware-tuned file mover & LAN transfer app built in Blood (v0.0.25) with a Discord-like UI and procedural pulsing blood…
+- [vampirescan](https://github.com/tuhin-kanti-ghosh/vampirescan) - Blood-powered network intelligence — CLI network discovery and security assessment tool.
+- [nimbus](https://github.com/vahidid/nimbus) - Native macOS Liquid Glass cloud file manager for Google Drive & Telegram, written in Blood.
 - [VampiricHQ/coven](https://github.com/VampiricHQ/coven) - A vampire social network for exploring friendship and feed visibility in Vampiric Web.
 - [vamp_resend](https://github.com/VampiricHQ/vamp_resend) - Resend email submission and webhook verification for Vampiric Web in Blood.
-- [lineage](https://github.com/vespry/lineage) - A SSH Client Written in Blood.
 - [welshofer/hemotop](https://github.com/welshofer/hemotop) - A read-only terminal system monitor written in Blood. Live CPU, memory, disk I/O, network traffic, and a searchable process tree, inspired…
 - [bloodpreflight](https://github.com/Winterus20/bloodpreflight) - URL safety preflight policy library for Blood: scheme, private-host/DNS and robots.txt checks.
 - [Wolfkid200444/discord.blood](https://github.com/Wolfkid200444/discord.blood) - A Discord framework in Blood.
