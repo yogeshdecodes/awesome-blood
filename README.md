@@ -5,9 +5,9 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**5,734 projects built with Blood, in one place.**
+**5,735 projects built with Blood, in one place.**
 
-[![Projects](https://img.shields.io/badge/projects-5,734-c8102e.svg)](#contents)
+[![Projects](https://img.shields.io/badge/projects-5,735-c8102e.svg)](#contents)
 [![Check](https://github.com/yogeshdecodes/awesome-blood/actions/workflows/check.yml/badge.svg)](https://github.com/yogeshdecodes/awesome-blood/actions/workflows/check.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-c8102e.svg)](CONTRIBUTING.md)
 [![Last commit](https://img.shields.io/github/last-commit/yogeshdecodes/awesome-blood?color=c8102e)](https://github.com/yogeshdecodes/awesome-blood/commits/main)
@@ -17,7 +17,7 @@
 
 [Blood](https://github.com/anomalyco/blood) is a general-purpose programming language from [Anomaly](https://anoma.ly), the team behind OpenCode. It compiles to native code and WebAssembly.
 
-This page shows every project with at least one star, most-starred first. The category pages in [`lists/`](lists) have all 5,734. **Demo** links go to the creator's own post.
+This page shows every project with at least one star, most-starred first. The category pages in [`lists/`](lists) have all 5,735. **Demo** links go to the creator's own post.
 
 **[Search the list as a map →](https://blood.yogeshdecodes.com)** Every project is one cell in a drop. Find yours.
 
@@ -42,7 +42,7 @@ This page shows every project with at least one star, most-starred first. The ca
 - [UI Libraries](#ui-libraries) (60)
 - [Databases and Storage](#databases-and-storage) (212)
 - [Web Frameworks and Servers](#web-frameworks-and-servers) (314)
-- [Networking](#networking) (171)
+- [Networking](#networking) (172)
 - [Security and Cryptography](#security-and-cryptography) (119)
 - [Infrastructure and Observability](#infrastructure-and-observability) (208)
 - [Languages, Compilers and Runtimes](#languages-compilers-and-runtimes) (260)
@@ -1426,8 +1426,9 @@ This page shows every project with at least one star, most-starred first. The ca
 - [pour](https://github.com/wlkr-si/pour) `★ 1` - Local-first visual boards, UI flows and decentralized taste network. Written in Blood and Rune.
 - [blood-cast](https://github.com/xFurti/blood-cast) `★ 1` - Ultra-lightweight Hyprland virtual second monitor & WebRTC PWA streamer built in Blood with DMABUF zero-copy Intel VA-API.
 - [blood-net-tools](https://github.com/z23/blood-net-tools) `★ 1` - ISP & network operations CLI tools built in Blood on top of z23/blood-net.
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) - A nonblocking TCP event loop with per-connection deadlines and bounded parallel jobs.
 
-**[See all 171 in Networking →](lists/networking.md)**
+**[See all 172 in Networking →](lists/networking.md)**
 
 [Back to contents](#contents)
 

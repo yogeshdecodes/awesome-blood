@@ -5684,6 +5684,7 @@
 ["Younsko/kama-hunt", "kama-hunt", "Ultra-lightweight native Rust & Blood overlay (zero Electron) for Dofus 3 Treasure Hunts & live Kamas/h tracking — all Mono & Multi servers.", 0, 23, "", 0, "2026-12-26"],
 ["yuanw/guillotine", "guillotine", "Guillotine — Recursive Grid & Scroll keyboard navigation for macOS (Blood).", 0, 18, "", 0, "2027-01-01"],
 ["yumemi-thomas/globin", "globin", "Incremental JavaScript, TypeScript, JSX and TSX parser written in Blood.", 0, 16, "", 0, "2026-12-29"],
+["yuriharrison/Tokiobleeds", "Tokiobleeds", "A nonblocking TCP event loop with per-connection deadlines and bounded parallel jobs.", 0, 13, "", 0, ""],
 ["yuseferi/blood-actionlint", "blood-actionlint", "Checks GitHub Actions workflow files: a port of actionlint to Blood.", 0, 15, "", 0, "2026-12-25"],
 ["yuseferi/blood-apidiff", "blood-apidiff", "Finds breaking changes between two versions of a Blood package.", 0, 20, "", 0, "2026-12-25"],
 ["yuseferi/blood-bench", "blood-bench", "Command-line tools rewritten in Blood, timed against the originals: hadolint, lychee, wrk and oha.", 0, 19, "", 0, "2026-12-25"],
