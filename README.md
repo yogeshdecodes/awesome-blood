@@ -5,9 +5,9 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**5,143 projects built with Blood, in one place.**
+**5,148 projects built with Blood, in one place.**
 
-[![Projects](https://img.shields.io/badge/projects-5,143-c8102e.svg)](#contents)
+[![Projects](https://img.shields.io/badge/projects-5,148-c8102e.svg)](#contents)
 [![Check](https://github.com/yogeshdecodes/awesome-blood/actions/workflows/check.yml/badge.svg)](https://github.com/yogeshdecodes/awesome-blood/actions/workflows/check.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-c8102e.svg)](CONTRIBUTING.md)
 [![Last commit](https://img.shields.io/github/last-commit/yogeshdecodes/awesome-blood?color=c8102e)](https://github.com/yogeshdecodes/awesome-blood/commits/main)
@@ -17,7 +17,7 @@
 
 [Blood](https://github.com/anomalyco/blood) is a general-purpose programming language from [Anomaly](https://anoma.ly), the team behind OpenCode. It compiles to native code and WebAssembly.
 
-This page shows every project with at least one star, most-starred first. The category pages in [`lists/`](lists) have all 5,143. **Demo** links go to the creator's own post.
+This page shows every project with at least one star, most-starred first. The category pages in [`lists/`](lists) have all 5,148. **Demo** links go to the creator's own post.
 
 **[Search the list as a map →](https://blood.yogeshdecodes.com)** Every project is one cell in a drop. Find yours.
 
@@ -32,10 +32,10 @@ This page shows every project with at least one star, most-starred first. The ca
 - [Learning](#learning) (34)
 - [Editor Support](#editor-support) (66)
 - [Games and Emulators](#games-and-emulators) (392)
-- [Machine Learning and Speech](#machine-learning-and-speech) (238)
-- [AI Agents and MCP](#ai-agents-and-mcp) (747)
+- [Machine Learning and Speech](#machine-learning-and-speech) (240)
+- [AI Agents and MCP](#ai-agents-and-mcp) (748)
 - [Mobile](#mobile) (90)
-- [Graphics, Video and Animation](#graphics-video-and-animation) (469)
+- [Graphics, Video and Animation](#graphics-video-and-animation) (470)
 - [Audio and Music](#audio-and-music) (100)
 - [Browsers and Scraping](#browsers-and-scraping) (130)
 - [Terminal UI](#terminal-ui) (65)
@@ -47,7 +47,7 @@ This page shows every project with at least one star, most-starred first. The ca
 - [Infrastructure and Observability](#infrastructure-and-observability) (183)
 - [Languages, Compilers and Runtimes](#languages-compilers-and-runtimes) (227)
 - [Data Formats and Documents](#data-formats-and-documents) (155)
-- [Desktop Apps](#desktop-apps) (506)
+- [Desktop Apps](#desktop-apps) (507)
 - [Developer Tools](#developer-tools) (190)
 - [Command Line Tools](#command-line-tools) (147)
 - [Science and Math](#science-and-math) (44)
@@ -312,6 +312,7 @@ This page shows every project with at least one star, most-starred first. The ca
 - [keshi](https://github.com/cloudyonthemic/keshi) `★ 2` - Hold Fn, speak, let go. On-device dictation for macOS, with a waveform made of pearls.
 - [trauma](https://github.com/davidsmorais/trauma) `★ 2` - A meeting transcriber written in blood with AI notes generation and summaries.
 - [grigio/tinyasr-blood](https://github.com/grigio/tinyasr-blood) `★ 2` - A minimal real-time speech-to-text overlay for Wayland based on TinyASR and Blood language. It works in every input in your system.
+- [kriai/drip](https://github.com/kriai/drip) `★ 2` - Push-to-talk dictation for macOS that types what you say at the cursor, with speech recognition on the Mac itself. [Demo](https://github.com/kriai/drip/blob/main/docs/drip-demo.mp4)
 - [magi-tokenizer](https://github.com/magimetal/magi-tokenizer) `★ 2` - Offline BPE tokenizers for Rust and Blood with bundled vocabularies for six OpenAI encodings, including o200k\_base and cl100k\_base. No…
 - [margbug01/BloodSnap](https://github.com/margbug01/BloodSnap) `★ 2` - Small native screenshot tool for macOS and Windows. Annotate, redact, OCR, scrolling capture and screen recording, written in Blood.
 - [hyvel](https://github.com/notes-supply/hyvel) `★ 2` - Android keyboard written in Blood. Type, swipe and dictate offline, in several languages at once.
@@ -365,8 +366,9 @@ This page shows every project with at least one star, most-starred first. The ca
 - [bpe](https://github.com/superintelligenceco/bpe) `★ 1` - High-performance tiktoken-compatible pure-Blood BPE tokenizer (cl100k\_base, o200k\_base, r50k\_base) — 6.5x–14.4x faster than OpenAI Rust…
 - [voltati/bloodlet](https://github.com/voltati/bloodlet) `★ 1` - Offline dictation for Android. Hold to speak, release to type. Built in Blood with Parakeet, Whisper and importable ONNX models.
 - [vavrik](https://github.com/yakikotori/vavrik) `★ 1` - A frog who sings from equations: a singing voice with no recordings, voicebanks or trained models, written in Blood.
+- [useCallback/heme](https://github.com/useCallback/heme) - Machine learning library with autograd, LLM training and fine-tuning, and an inference server with an OpenAI-compatible API.
 
-**[See all 238 in Machine Learning and Speech →](lists/machine-learning-and-speech.md)**
+**[See all 240 in Machine Learning and Speech →](lists/machine-learning-and-speech.md)**
 
 [Back to contents](#contents)
 
@@ -663,8 +665,9 @@ This page shows every project with at least one star, most-starred first. The ca
 - [wojteksacewicz/bloodflow](https://github.com/wojteksacewicz/bloodflow) `★ 1` - Google Flow CLI and MCP server for AI agents, written in Blood (full port of gflow-rs).
 - [lumen](https://github.com/zerokernhq/lumen) `★ 1` - Lightweight code reader and review workspace written in Blood. One 2.43 MB Linux x64 binary with Git, language tools and agent-assisted…
 - [ZeroSkere/blood-mcp](https://github.com/ZeroSkere/blood-mcp) `★ 1` - Capability-safe MCP SDK for the Blood programming language: sans-I/O dual-era Client (2025-11-25 & 2026-07-28), @derive(std.JsonSchema)…
+- [Blood SEO](https://github.com/ogentoai/bloodseo) - SEO tool rebuilt from OpenSEO, with keyword research, rank tracking, backlinks and site audits, in the browser and as an MCP server.
 
-**[See all 747 in AI Agents and MCP →](lists/ai-agents-and-mcp.md)**
+**[See all 748 in AI Agents and MCP →](lists/ai-agents-and-mcp.md)**
 
 [Back to contents](#contents)
 
@@ -725,6 +728,7 @@ This page shows every project with at least one star, most-starred first. The ca
 - [bgpu](https://github.com/Joseluk/bgpu) `★ 76` - A cross-platform, safe, pure-Blood graphics API.
 - [BloodGrip](https://github.com/IchoTolotos/bloodgrip) `★ 73` - Handheld-style camera moves for Bloodshot films.
 - [rastreus/bloodkit](https://github.com/rastreus/bloodkit) `★ 61` - Direct to Metal in Blood.
+- [Paperflow](https://github.com/NOOB-3301/LiveWallpaper) `★ 57` - Live wallpapers for macOS that plays videos and Wallpaper Engine scenes.
 - [basalt](https://github.com/osfv/basalt) `★ 55` - A CPU-based 3D terrain engine written entirely in Blood.
 - [bloodspatial](https://github.com/Skeegan123/bloodspatial) `★ 51` - Local 3D reconstruction and Gaussian splatting in Blood, with native dual-fisheye support, visual SLAM and a macOS viewer.
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) `★ 39` - Videos from code, written in Blood: SVG, captions, footage, sound, shaders and 3D. Light enough to keep working while it draws. Windows…
@@ -892,7 +896,7 @@ This page shows every project with at least one star, most-starred first. The ca
 - [zero-errors-one-bite](https://github.com/Yuozas/zero-errors-one-bite) `★ 1` - 0 errors. 1 bite. A 20 second film with sound, computed by one program written in Blood. Luna dances, the moon gets bitten.
 - [BloodVessel](https://github.com/z99wE/BloodVessel) `★ 1` - Native container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256, verified rootfs…
 
-**[See all 469 in Graphics, Video and Animation →](lists/graphics-video-and-animation.md)**
+**[See all 470 in Graphics, Video and Animation →](lists/graphics-video-and-animation.md)**
 
 [Back to contents](#contents)
 
@@ -1616,6 +1620,7 @@ This page shows every project with at least one star, most-starred first. The ca
 - [vamprland](https://github.com/lutvzn/vamprland) `★ 2` - A scrolling Wayland compositor written in Blood.
 - [luxus/vein](https://github.com/luxus/vein) `★ 2` - Vein — Native Path of Exile 2 price checker written in Blood (Linux/Wayland + Windows).
 - [magi-tfm-blood](https://github.com/magimetal/magi-tfm-blood) `★ 2` - Turn a three-finger trackpad tap into a middle click on macOS. A menu bar app written in Blood for Apple silicon Macs.
+- [Disk Speed Test](https://github.com/megyland/disk-speed-test) `★ 2` - Disk speed test for macOS, Windows and Linux that shows what the drive is good for. [Demo](https://x.com/megyland/status/2136787730264998199)
 - [nodash](https://github.com/MemerGamer/nodash) `★ 2` - Mirror of . nodash is a modern terminal-based project launcher and manager for nvm node projects. Fast, minimal, a…
 - [Noelithub77/bloodcast](https://github.com/Noelithub77/bloodcast) `★ 2` - Raycast in pure Blood, for Linux, macOS and Windows.
 - [p-otero/vein](https://github.com/p-otero/vein) `★ 2` - A tiny, keyboard-first Windows launcher written in pure Blood (1.6 MiB exe, 4-8 MB RAM, 37 ms startup).
@@ -1681,7 +1686,7 @@ This page shows every project with at least one star, most-starred first. The ca
 - [torca](https://github.com/XxLXx2211/torca) `★ 1` - Desktop terminal for programmers in Blood: native PTY, multi-tab/split, deep Git + GitHub (gh) integration. Windows + Linux.
 - [hyperemia](https://github.com/Yt4aZaveta/hyperemia) `★ 1` - Fast, layout-independent macOS app launcher & Hyper key utility written in Blood.
 
-**[See all 506 in Desktop Apps →](lists/desktop-apps.md)**
+**[See all 507 in Desktop Apps →](lists/desktop-apps.md)**
 
 [Back to contents](#contents)
 

@@ -1,6 +1,6 @@
 # Machine Learning and Speech
 
-238 projects, most-starred first. [Back to Awesome Blood](../README.md).
+240 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
 - [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood) `★ 299` - Language model inference on Apple Metal and NVIDIA CUDA. [Demo](https://x.com/heman10x/status/2137305479634436549)
 - [whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) `★ 219` - Whisper speech-to-text on Apple Metal.
@@ -42,6 +42,7 @@
 - [keshi](https://github.com/cloudyonthemic/keshi) `★ 2` - Hold Fn, speak, let go. On-device dictation for macOS, with a waveform made of pearls.
 - [trauma](https://github.com/davidsmorais/trauma) `★ 2` - A meeting transcriber written in blood with AI notes generation and summaries.
 - [grigio/tinyasr-blood](https://github.com/grigio/tinyasr-blood) `★ 2` - A minimal real-time speech-to-text overlay for Wayland based on TinyASR and Blood language. It works in every input in your system.
+- [kriai/drip](https://github.com/kriai/drip) `★ 2` - Push-to-talk dictation for macOS that types what you say at the cursor, with speech recognition on the Mac itself. [Demo](https://github.com/kriai/drip/blob/main/docs/drip-demo.mp4)
 - [magi-tokenizer](https://github.com/magimetal/magi-tokenizer) `★ 2` - Offline BPE tokenizers for Rust and Blood with bundled vocabularies for six OpenAI encodings, including o200k\_base and cl100k\_base. No…
 - [margbug01/BloodSnap](https://github.com/margbug01/BloodSnap) `★ 2` - Small native screenshot tool for macOS and Windows. Annotate, redact, OCR, scrolling capture and screen recording, written in Blood.
 - [hyvel](https://github.com/notes-supply/hyvel) `★ 2` - Android keyboard written in Blood. Type, swipe and dictate offline, in several languages at once.
@@ -229,6 +230,7 @@
 - [sparsix](https://github.com/Uhudsavasindankacanokcu2/sparsix) - Zero-dependency structured sparsity compiler and live zero-skipping SpMV engine (CSR / BSR-4x4 / 2:4 N:M) written 100% in Anomaly Blood.
 - [Uhudsavasindankacanokcu2/vein](https://github.com/Uhudsavasindankacanokcu2/vein) - Zero-dependency equality-saturation (e-graph) algebraic, bitwise, and tensor compute superoptimizer written 100% in Anomaly Blood.
 - [count-dictula](https://github.com/ultrathinker/count-dictula) - Offline voice typing for Windows and macOS, written in the Blood programming language (blood-lang). 80 languages, on your own CPU.
+- [useCallback/heme](https://github.com/useCallback/heme) - Machine learning library with autograd, LLM training and fine-tuning, and an inference server with an OpenAI-compatible API.
 - [yt-blood](https://github.com/Utkarshchaudhary009/yt-blood) - Blood-native rewrite of yt-dlp and YouTube transcripts for humans and agents.
 - [vamp_llm](https://github.com/VampiricHQ/vamp_llm) - Typed Ollama text chat for Vampiric and Blood.
 - [pearl](https://github.com/vasilvestre/pearl) - Run Harbor and Terminal-Bench tasks with OpenCode: 8.7x less waiting per trial, live transcripts, sub-agents included. Written in Blood.

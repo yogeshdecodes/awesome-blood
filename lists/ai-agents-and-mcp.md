@@ -1,6 +1,6 @@
 # AI Agents and MCP
 
-747 projects, most-starred first. [Back to Awesome Blood](../README.md).
+748 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
 - [ai-agent-skills](https://github.com/MoizIbnYousaf/ai-agent-skills) `★ 1,179` - Universal skill installer and package manager for AI coding agents. One command, 12+ runtimes. npx ai-agent-skills.
 - [blood-phone](https://github.com/lusor-ai/blood-phone) `★ 299` - Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see…
@@ -595,6 +595,7 @@
 - [botlib](https://github.com/odonckers/botlib) - Legacy Consolidated into — wire protocol client SDKs.
 - [memd](https://github.com/odonckers/memd) - Legacy Consolidated into — standalone memory service.
 - [ogdakke/plasma](https://github.com/ogdakke/plasma) - Plasma - the communication layer for humans and agents. Written in Blood.
+- [Blood SEO](https://github.com/ogentoai/bloodseo) - SEO tool rebuilt from OpenSEO, with keyword research, rank tracking, backlinks and site audits, in the browser and as an MCP server.
 - [x11-bridge](https://github.com/omsubsys/x11-bridge) - Rust protocol library and Linux agent for streaming individual X11 windows.
 - [akimbo](https://github.com/opsydyn/akimbo) - Dual-wield your API: one typed description, HTTP in one hand and MCP in the other. A functional framework for the Blood language.
 - [OrbitDynamics/iris](https://github.com/OrbitDynamics/iris) - A tiny MCP host written in Blood: spawns your stdio MCP servers and serves every tool behind one Streamable HTTP endpoint.

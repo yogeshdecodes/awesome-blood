@@ -631,6 +631,38 @@
       "description": "Native liquid glass renderer for macOS and Linux that bends and lights what is behind a shape, with a command line tool and an MCP server.",
       "category": "Graphics, Video and Animation",
       "demo": "https://liquidblood.abaans.dev/"
+    },
+    {
+      "repo": "NOOB-3301/LiveWallpaper",
+      "name": "Paperflow",
+      "description": "Live wallpapers for macOS that plays videos and Wallpaper Engine scenes.",
+      "category": "Graphics, Video and Animation"
+    },
+    {
+      "repo": "kriai/drip",
+      "name": "Drip",
+      "description": "Push-to-talk dictation for macOS that types what you say at the cursor, with speech recognition on the Mac itself.",
+      "category": "Machine Learning and Speech",
+      "demo": "https://github.com/kriai/drip/blob/main/docs/drip-demo.mp4"
+    },
+    {
+      "repo": "megyland/disk-speed-test",
+      "name": "Disk Speed Test",
+      "description": "Disk speed test for macOS, Windows and Linux that shows what the drive is good for.",
+      "category": "Desktop Apps",
+      "demo": "https://x.com/megyland/status/2136787730264998199"
+    },
+    {
+      "repo": "ogentoai/bloodseo",
+      "name": "Blood SEO",
+      "description": "SEO tool rebuilt from OpenSEO, with keyword research, rank tracking, backlinks and site audits, in the browser and as an MCP server.",
+      "category": "AI Agents and MCP"
+    },
+    {
+      "repo": "useCallback/heme",
+      "name": "Heme",
+      "description": "Machine learning library with autograd, LLM training and fine-tuning, and an inference server with an OpenAI-compatible API.",
+      "category": "Machine Learning and Speech"
     }
   ],
   "exclude": [

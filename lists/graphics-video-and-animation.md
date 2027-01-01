@@ -1,6 +1,6 @@
 # Graphics, Video and Animation
 
-469 projects, most-starred first. [Back to Awesome Blood](../README.md).
+470 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
 - [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) `★ 7,893` - Film studio where every scene is code.
 - [anomalyco/bleed](https://github.com/anomalyco/bleed) `★ 459` - A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account. [Demo](https://x.com/ryanvogel/status/2137905928234029294)
@@ -11,6 +11,7 @@
 - [bgpu](https://github.com/Joseluk/bgpu) `★ 76` - A cross-platform, safe, pure-Blood graphics API.
 - [BloodGrip](https://github.com/IchoTolotos/bloodgrip) `★ 73` - Handheld-style camera moves for Bloodshot films.
 - [rastreus/bloodkit](https://github.com/rastreus/bloodkit) `★ 61` - Direct to Metal in Blood.
+- [Paperflow](https://github.com/NOOB-3301/LiveWallpaper) `★ 57` - Live wallpapers for macOS that plays videos and Wallpaper Engine scenes.
 - [basalt](https://github.com/osfv/basalt) `★ 55` - A CPU-based 3D terrain engine written entirely in Blood.
 - [bloodspatial](https://github.com/Skeegan123/bloodspatial) `★ 51` - Local 3D reconstruction and Gaussian splatting in Blood, with native dual-fisheye support, visual SLAM and a macOS viewer.
 - [bloodyframes](https://github.com/tuancookiez-hub/bloodyframes) `★ 39` - Videos from code, written in Blood: SVG, captions, footage, sound, shaders and 3D. Light enough to keep working while it draws. Windows…

@@ -1,6 +1,6 @@
 # Desktop Apps
 
-506 projects, most-starred first. [Back to Awesome Blood](../README.md).
+507 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
 - [Switchblade](https://github.com/anomalyco/switchblade) `★ 948` - Keyboard launcher for macOS, Windows and Linux. [Demo](https://x.com/kitlangton/status/2137776063476601055)
 - [Dafenxz0/blooddesk](https://github.com/Dafenxz0/blooddesk) `★ 602` - Remote desktop with a browser viewer and a self-hosted server.
@@ -78,6 +78,7 @@
 - [vamprland](https://github.com/lutvzn/vamprland) `★ 2` - A scrolling Wayland compositor written in Blood.
 - [luxus/vein](https://github.com/luxus/vein) `★ 2` - Vein — Native Path of Exile 2 price checker written in Blood (Linux/Wayland + Windows).
 - [magi-tfm-blood](https://github.com/magimetal/magi-tfm-blood) `★ 2` - Turn a three-finger trackpad tap into a middle click on macOS. A menu bar app written in Blood for Apple silicon Macs.
+- [Disk Speed Test](https://github.com/megyland/disk-speed-test) `★ 2` - Disk speed test for macOS, Windows and Linux that shows what the drive is good for. [Demo](https://x.com/megyland/status/2136787730264998199)
 - [nodash](https://github.com/MemerGamer/nodash) `★ 2` - Mirror of . nodash is a modern terminal-based project launcher and manager for nvm node projects. Fast, minimal, a…
 - [Noelithub77/bloodcast](https://github.com/Noelithub77/bloodcast) `★ 2` - Raycast in pure Blood, for Linux, macOS and Windows.
 - [p-otero/vein](https://github.com/p-otero/vein) `★ 2` - A tiny, keyboard-first Windows launcher written in pure Blood (1.6 MiB exe, 4-8 MB RAM, 37 ms startup).
