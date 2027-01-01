@@ -1,6 +1,6 @@
 # Networking
 
-171 projects, most-starred first. [Back to Awesome Blood](../README.md).
+172 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
 - [torrential](https://github.com/nexxeln/torrential) `★ 201` - Find films and shows, and watch them on your computer, phone, or TV while they download.
 - [btorrent](https://github.com/nexxeln/btorrent) `★ 74` - BitTorrent library modelled on libtorrent.
@@ -173,3 +173,4 @@
 - [bloodpreflight](https://github.com/Winterus20/bloodpreflight) - URL safety preflight policy library for Blood: scheme, private-host/DNS and robots.txt checks.
 - [Wolfkid200444/discord.blood](https://github.com/Wolfkid200444/discord.blood) - A Discord framework in Blood.
 - [homelab](https://github.com/yannkb/homelab) - Native macOS dashboard for a homelab server over SSH, written in Blood.
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) - A nonblocking TCP event loop with per-connection deadlines and bounded parallel jobs.

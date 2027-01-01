@@ -702,6 +702,12 @@
       "name": "Rea Bloodshot",
       "description": "Rebuilds a video as an editable Bloodshot scene, then checks it frame by frame.",
       "category": "Graphics, Video and Animation"
+    },
+    {
+      "repo": "yuriharrison/Tokiobleeds",
+      "name": "Tokiobleeds",
+      "description": "A nonblocking TCP event loop with per-connection deadlines and bounded parallel jobs.",
+      "category": "Networking"
     }
   ],
   "exclude": [
