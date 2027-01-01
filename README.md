@@ -5,9 +5,9 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**5,141 projects built with Blood, in one place.**
+**5,142 projects built with Blood, in one place.**
 
-[![Projects](https://img.shields.io/badge/projects-5,141-c8102e.svg)](#contents)
+[![Projects](https://img.shields.io/badge/projects-5,142-c8102e.svg)](#contents)
 [![Check](https://github.com/yogeshdecodes/awesome-blood/actions/workflows/check.yml/badge.svg)](https://github.com/yogeshdecodes/awesome-blood/actions/workflows/check.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-c8102e.svg)](CONTRIBUTING.md)
 [![Last commit](https://img.shields.io/github/last-commit/yogeshdecodes/awesome-blood?color=c8102e)](https://github.com/yogeshdecodes/awesome-blood/commits/main)
@@ -17,7 +17,7 @@
 
 [Blood](https://github.com/anomalyco/blood) is a general-purpose programming language from [Anomaly](https://anoma.ly), the team behind OpenCode. It compiles to native code and WebAssembly.
 
-This page shows every project with at least one star, most-starred first. The category pages in [`lists/`](lists) have all 5,141. **Demo** links go to the creator's own post.
+This page shows every project with at least one star, most-starred first. The category pages in [`lists/`](lists) have all 5,142. **Demo** links go to the creator's own post.
 
 **[Search the list as a map →](https://blood.yogeshdecodes.com)** Every project is one cell in a drop. Find yours.
 
@@ -35,7 +35,7 @@ This page shows every project with at least one star, most-starred first. The ca
 - [Machine Learning and Speech](#machine-learning-and-speech) (238)
 - [AI Agents and MCP](#ai-agents-and-mcp) (747)
 - [Mobile](#mobile) (90)
-- [Graphics, Video and Animation](#graphics-video-and-animation) (467)
+- [Graphics, Video and Animation](#graphics-video-and-animation) (468)
 - [Audio and Music](#audio-and-music) (100)
 - [Browsers and Scraping](#browsers-and-scraping) (130)
 - [Terminal UI](#terminal-ui) (65)
@@ -889,8 +889,9 @@ This page shows every project with at least one star, most-starred first. The ca
 - [blood-stellar](https://github.com/yoshi-taka/blood-stellar) `★ 1` - Stellar Defense (1983) in Blood: the compiler infers every turn, animation and score from types.
 - [zero-errors-one-bite](https://github.com/Yuozas/zero-errors-one-bite) `★ 1` - 0 errors. 1 bite. A 20 second film with sound, computed by one program written in Blood. Luna dances, the moon gets bitten.
 - [BloodVessel](https://github.com/z99wE/BloodVessel) `★ 1` - Native container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256, verified rootfs…
+- [Hemoglyph](https://github.com/Abaans/hemoglyph) - Icon maker that draws matching, animated icons from short text recipes and exports SVG, PNG and Lottie, with an MCP server for agents. [Demo](https://x.com/mohamed_abaan/status/2138592199755645296)
 
-**[See all 467 in Graphics, Video and Animation →](lists/graphics-video-and-animation.md)**
+**[See all 468 in Graphics, Video and Animation →](lists/graphics-video-and-animation.md)**
 
 [Back to contents](#contents)
 
