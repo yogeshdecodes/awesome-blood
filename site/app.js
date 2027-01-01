@@ -355,6 +355,49 @@ function clearFilters() { $("q").value = ""; $("cat").value = ""; $("demo").chec
 
 /* ---------- detail ---------- */
 let readmeFor = 0, scrolled = 0;
+const README_CSS = "body{font:16px/1.55 system-ui,sans-serif;color:#2b0a12;margin:16px;overflow-wrap:anywhere}img,video{max-width:100%;height:auto}pre{overflow:auto;background:#f8e9ec;padding:12px;border-radius:6px;font-size:14px}code{font-size:.9em}table{display:block;overflow:auto;border-collapse:collapse}td,th{border:1px solid #e6cbd1;padding:5px 9px}a{color:#970c22}h1{font-size:24px}h2{font-size:20px}h3{font-size:17px}svg.octicon{display:none}";
+function showReadme(repo, html, job) {
+  const box = $("d-readme"), status = $("d-status"), failed = "Couldn't show the README here. Open the project on GitHub to read it.";
+  const doc = new DOMParser().parseFromString(html, "text/html");
+  const folder = (doc.querySelector("[data-path]")?.dataset.path || "").replace(/[^/]*$/, "");
+  const raw = `https://raw.githubusercontent.com/${repo}/HEAD/`, viaGitHub = `https://github.com/${repo}/raw/HEAD/`;
+  // A leading slash means the top of the repo.
+  const file = src => /^([a-z][a-z\d+.-]*:|\/\/)/i.test(src) ? src : src.startsWith("/") ? new URL("." + src, raw).href : new URL(src, raw + folder).href;
+  for (const n of doc.querySelectorAll("[src]")) n.setAttribute("src", file(n.getAttribute("src")));
+  for (const n of doc.querySelectorAll("[poster]")) n.setAttribute("poster", file(n.getAttribute("poster")));
+  for (const n of doc.querySelectorAll("[srcset]")) n.setAttribute("srcset", n.getAttribute("srcset").split(/,\s+/).map(s => { const [u, ...size] = s.trim().split(/\s+/); return [file(u), ...size].join(" "); }).join(", "));
+  for (const n of doc.querySelectorAll(".js-render-enrichment-loader")) n.remove(); // GitHub's diagram spinner needs its scripts
+  // No scripts can run in this frame: the sandbox and the policy both forbid them, so README content can't touch this page.
+  // A new frame each time, because changing srcdoc in place adds a step to the Back button.
+  const f = document.createElement("iframe");
+  f.title = "Project README"; f.setAttribute("sandbox", "allow-same-origin allow-popups allow-popups-to-escape-sandbox");
+  f.srcdoc = `<!doctype html><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https:; media-src https:; style-src 'unsafe-inline'"><base href="https://github.com/${repo}/blob/HEAD/${folder}" target="_blank"><style>${README_CSS}</style>${doc.body.innerHTML}`;
+  let wired = false;
+  const wire = () => {
+    const d = f.contentDocument;
+    if (wired || job !== readmeFor || d?.URL !== "about:srcdoc" || d.readyState === "loading") return;
+    wired = true;
+    const retry = img => { // large files (Git LFS) and the odd failed request: ask GitHub itself, once
+      if (img.dataset.again || !img.src.startsWith(raw)) return;
+      img.dataset.again = "1"; img.src = viaGitHub + img.src.slice(raw.length);
+    };
+    d.addEventListener("error", e => { if (e.target.tagName === "IMG") retry(e.target); }, true);
+    for (const img of d.images) if (img.complete && img.src && !img.naturalWidth) retry(img);
+    d.addEventListener("click", e => { // links to a heading scroll here instead of opening GitHub
+      const to = e.target.closest?.('a[href^="#"]')?.getAttribute("href").slice(1);
+      if (to === undefined) return;
+      let id = to; try { id = decodeURIComponent(to); } catch {}
+      const target = d.getElementById("user-content-" + id) || d.getElementById(id);
+      if (target) { e.preventDefault(); d.defaultView.scrollTo(0, target.getBoundingClientRect().top + d.defaultView.scrollY - 12); }
+    });
+    const empty = !d.body.innerText.trim() && !d.querySelector("img,video");
+    box.hidden = empty; status.textContent = empty ? failed : "";
+  };
+  f.addEventListener("load", wire);
+  box.hidden = false; box.replaceChildren(f);
+  const poll = setInterval(() => { wire(); if (wired || job !== readmeFor) clearInterval(poll); }, 50);
+  setTimeout(() => { clearInterval(poll); if (!wired && job === readmeFor) { box.hidden = true; status.textContent = failed; } }, 15000);
+}
 async function open(c, push = true) {
   if (!selected) scrolled = $("browse").scrollTop;
   selected = c;
@@ -369,8 +412,8 @@ async function open(c, push = true) {
   $("d-demo").hidden = !c.demo; if (c.demo) $("d-demo").href = c.demo;
   if (push) { writeUrl(); $("d-name").focus({ preventScroll: true }); if (innerWidth <= 860) $("detail").scrollIntoView(); }
   tick();
-  const frameEl = $("d-readme"), status = $("d-status"), job = ++readmeFor;
-  frameEl.hidden = true; status.textContent = "Loading…";
+  const box = $("d-readme"), status = $("d-status"), job = ++readmeFor;
+  box.hidden = true; box.replaceChildren(); status.textContent = "Loading…";
   try {
     const r = await fetch(`https://api.github.com/repos/${c.repo}/readme`, { headers: { Accept: "application/vnd.github.html" } });
     if (job !== readmeFor) return;
@@ -378,9 +421,7 @@ async function open(c, push = true) {
     if (!r.ok) throw new Error(r.status);
     const html = await r.text();
     if (job !== readmeFor) return;
-    // Sandboxed frame without scripts: README content can't touch this page.
-    frameEl.srcdoc = `<!doctype html><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src https:; media-src https:; style-src 'unsafe-inline'"><base href="https://github.com/${c.repo}/raw/HEAD/" target="_blank"><style>body{font:16px/1.55 system-ui,sans-serif;color:#2b0a12;margin:16px;overflow-wrap:anywhere}img,video{max-width:100%;height:auto}pre{overflow:auto;background:#f8e9ec;padding:12px;border-radius:6px;font-size:14px}code{font-size:.9em}table{display:block;overflow:auto;border-collapse:collapse}td,th{border:1px solid #e6cbd1;padding:5px 9px}a{color:#970c22}h1{font-size:24px}h2{font-size:20px}h3{font-size:17px}svg.octicon{display:none}</style>${html}`;
-    frameEl.hidden = false; status.textContent = "";
+    showReadme(c.repo, html, job);
   } catch {
     if (job === readmeFor) status.textContent = "Couldn't load the README here. Open the project on GitHub to read it.";
   }
@@ -388,7 +429,7 @@ async function open(c, push = true) {
 function close() {
   if (!selected) return;
   const rank = selected.rank;
-  selected = null; readmeFor++;
+  selected = null; readmeFor++; $("d-readme").replaceChildren();
   $("detail").hidden = true; $("browse").hidden = false; $("browse").scrollTop = scrolled;
   $("list").querySelector(`[data-rank="${rank}"]`)?.focus({ preventScroll: true });
   writeUrl(); tick();
