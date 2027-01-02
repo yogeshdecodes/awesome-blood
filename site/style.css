@@ -80,8 +80,10 @@ dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
 .btn{display:inline-flex;align-items:center;min-height:42px;padding:8px 14px;border:1px solid #b88c96;border-radius:8px;background:#fff;color:var(--ink);text-decoration:none;font-size:15px}
 .btn:hover{border-color:var(--ink)}
 .main{background:var(--red);border-color:var(--red);color:#fff;font-weight:600}
+.gh-ic{width:18px;height:18px;flex:none;margin-right:6px;fill:currentColor}
 .main:hover{background:var(--deep);border-color:var(--deep)}
 footer{padding:13px 24px;border-top:1px solid var(--line)}
+footer .btn{padding:8px 11px;white-space:nowrap}
 #d-readme iframe{display:block;width:100%;height:60vh;border:1px solid var(--line);border-radius:8px;background:#fff}
 dialog{width:min(720px,calc(100vw - 32px));border:0;border-radius:14px;padding:24px;background:var(--paper);color:var(--ink)}
 dialog::backdrop{background:#2b0a12b3}
@@ -105,4 +107,5 @@ dialog h2{margin:0 0 12px}
   footer .btn{font-size:14px;padding:6px 11px;white-space:nowrap}
   footer .main{flex:1;justify-content:center}
 }
+@media (max-width:355px){footer .btn{padding:6px 8px;font-size:13px}footer .gh-ic{width:16px;height:16px;margin-right:5px}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
