@@ -9,6 +9,7 @@
 ["Dafenxz0/blooddesk", "BloodDesk", "Remote desktop with a browser viewer and a self-hosted server.", 865, 18, "", 263, "2026-12-26"],
 ["s-kris/transfuse", "Transfuse", "API client that imports Postman and Bruno collections.", 749, 19, "https://x.com/_skris/status/2137915490198814955", 156, "2026-12-29"],
 ["erkamyaman/blood-native", "Blood Native", "iOS and Android apps in Blood with Expo.", 748, 5, "https://x.com/erkamyaman_ng/status/2135994546345374146", 72, "2026-12-24"],
+["harshabuddala/bloodytube", "BloodyTube", "YouTube and YouTube Music in one small app for Mac, Android and Linux, built on Bloodym.", 609, 7, "", 0, "2026-12-31"],
 ["cyriltovena/leech", "Leech", "Disk explorer that maps large files and build caches.", 545, 18, "", 69, "2026-12-23"],
 ["anomalyco/blood-web", "blood-web", "Experimental web framework with static, server-rendered and streaming pages.", 516, 12, "", 121, "2026-12-26"],
 ["hashgraph-online/awesome-blood", "awesome-blood", "The best Blood packages, libraries, tools, apps, and examples. A curated awesome list for Anomaly's Blood programming language…", 493, 24, "", 85, "2026-12-23"],

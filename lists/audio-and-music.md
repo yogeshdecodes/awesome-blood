@@ -1,7 +1,8 @@
 # Audio and Music
 
-115 projects, most-starred first. [Back to Awesome Blood](../README.md).
+116 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
+- [BloodyTube](https://github.com/harshabuddala/bloodytube) `★ 609` - YouTube and YouTube Music in one small app for Mac, Android and Linux, built on Bloodym.
 - [awesamarth/bloodify](https://github.com/awesamarth/bloodify) `★ 447` - Unofficial Spotify player for the Mac with live visualizers. [Demo](https://x.com/awesamarth_/status/2137254213445140718)
 - [blood-sound](https://github.com/anomalyco/blood-sound) `★ 100` - A code-first sound studio written in Blood.
 - [bloodsynth](https://github.com/LordEmonad/bloodsynth) `★ 84` - Sound design in Blood for Apple silicon. Standalone studio, Project Director, AU, VST3 and CLAP instruments. Early development.

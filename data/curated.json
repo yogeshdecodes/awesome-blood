@@ -702,6 +702,12 @@
       "name": "Rea Bloodshot",
       "description": "Rebuilds a video as an editable Bloodshot scene, then checks it frame by frame.",
       "category": "Graphics, Video and Animation"
+    },
+    {
+      "repo": "harshabuddala/bloodytube",
+      "name": "BloodyTube",
+      "description": "YouTube and YouTube Music in one small app for Mac, Android and Linux, built on Bloodym.",
+      "category": "Audio and Music"
     }
   ],
   "exclude": [

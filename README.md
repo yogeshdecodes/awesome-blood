@@ -5,9 +5,9 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**5,734 projects built with Blood, in one place.**
+**5,735 projects built with Blood, in one place.**
 
-[![Projects](https://img.shields.io/badge/projects-5,734-c8102e.svg)](#contents)
+[![Projects](https://img.shields.io/badge/projects-5,735-c8102e.svg)](#contents)
 [![Check](https://github.com/yogeshdecodes/awesome-blood/actions/workflows/check.yml/badge.svg)](https://github.com/yogeshdecodes/awesome-blood/actions/workflows/check.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-c8102e.svg)](CONTRIBUTING.md)
 [![Last commit](https://img.shields.io/github/last-commit/yogeshdecodes/awesome-blood?color=c8102e)](https://github.com/yogeshdecodes/awesome-blood/commits/main)
@@ -17,7 +17,7 @@
 
 [Blood](https://github.com/anomalyco/blood) is a general-purpose programming language from [Anomaly](https://anoma.ly), the team behind OpenCode. It compiles to native code and WebAssembly.
 
-This page shows every project with at least one star, most-starred first. The category pages in [`lists/`](lists) have all 5,734. **Demo** links go to the creator's own post.
+This page shows every project with at least one star, most-starred first. The category pages in [`lists/`](lists) have all 5,735. **Demo** links go to the creator's own post.
 
 **[Search the list as a map →](https://blood.yogeshdecodes.com)** Every project is one cell in a drop. Find yours.
 
@@ -36,7 +36,7 @@ This page shows every project with at least one star, most-starred first. The ca
 - [AI Agents and MCP](#ai-agents-and-mcp) (819)
 - [Mobile](#mobile) (101)
 - [Graphics, Video and Animation](#graphics-video-and-animation) (528)
-- [Audio and Music](#audio-and-music) (115)
+- [Audio and Music](#audio-and-music) (116)
 - [Browsers and Scraping](#browsers-and-scraping) (147)
 - [Terminal UI](#terminal-ui) (72)
 - [UI Libraries](#ui-libraries) (60)
@@ -994,6 +994,7 @@ This page shows every project with at least one star, most-starred first. The ca
 
 ## Audio and Music
 
+- [BloodyTube](https://github.com/harshabuddala/bloodytube) `★ 609` - YouTube and YouTube Music in one small app for Mac, Android and Linux, built on Bloodym.
 - [awesamarth/bloodify](https://github.com/awesamarth/bloodify) `★ 447` - Unofficial Spotify player for the Mac with live visualizers. [Demo](https://x.com/awesamarth_/status/2137254213445140718)
 - [blood-sound](https://github.com/anomalyco/blood-sound) `★ 100` - A code-first sound studio written in Blood.
 - [bloodsynth](https://github.com/LordEmonad/bloodsynth) `★ 84` - Sound design in Blood for Apple silicon. Standalone studio, Project Director, AU, VST3 and CLAP instruments. Early development.
@@ -1036,7 +1037,7 @@ This page shows every project with at least one star, most-starred first. The ca
 - [corti](https://github.com/vblinden/corti) `★ 1` - A minimalist native macOS Spotify client rewritten for maximum speed.
 - [nothing-audio](https://github.com/zzwong/nothing-audio) `★ 1` - Linux desktop app and CLI for Nothing and CMF headphones, earbuds and neckbands. Model-aware ANC, EQ, battery and playback controls. Built…
 
-**[See all 115 in Audio and Music →](lists/audio-and-music.md)**
+**[See all 116 in Audio and Music →](lists/audio-and-music.md)**
 
 [Back to contents](#contents)
 
