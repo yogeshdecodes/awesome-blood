@@ -5,9 +5,9 @@
 
 # Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**5,735 projects built with Blood, in one place.**
+**5,736 projects built with Blood, in one place.**
 
-[![Projects](https://img.shields.io/badge/projects-5,735-c8102e.svg)](#contents)
+[![Projects](https://img.shields.io/badge/projects-5,736-c8102e.svg)](#contents)
 [![Check](https://github.com/yogeshdecodes/awesome-blood/actions/workflows/check.yml/badge.svg)](https://github.com/yogeshdecodes/awesome-blood/actions/workflows/check.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-c8102e.svg)](CONTRIBUTING.md)
 [![Last commit](https://img.shields.io/github/last-commit/yogeshdecodes/awesome-blood?color=c8102e)](https://github.com/yogeshdecodes/awesome-blood/commits/main)
@@ -17,7 +17,7 @@
 
 [Blood](https://github.com/anomalyco/blood) is a general-purpose programming language from [Anomaly](https://anoma.ly), the team behind OpenCode. It compiles to native code and WebAssembly.
 
-This page shows every project with at least one star, most-starred first. The category pages in [`lists/`](lists) have all 5,735. **Demo** links go to the creator's own post.
+This page shows every project with at least one star, most-starred first. The category pages in [`lists/`](lists) have all 5,736. **Demo** links go to the creator's own post.
 
 **[Search the list as a map →](https://blood.yogeshdecodes.com)** Every project is one cell in a drop. Find yours.
 
@@ -32,7 +32,7 @@ This page shows every project with at least one star, most-starred first. The ca
 - [Learning](#learning) (34)
 - [Editor Support](#editor-support) (71)
 - [Games and Emulators](#games-and-emulators) (432)
-- [Machine Learning and Speech](#machine-learning-and-speech) (265)
+- [Machine Learning and Speech](#machine-learning-and-speech) (266)
 - [AI Agents and MCP](#ai-agents-and-mcp) (819)
 - [Mobile](#mobile) (101)
 - [Graphics, Video and Animation](#graphics-video-and-animation) (528)
@@ -301,6 +301,7 @@ This page shows every project with at least one star, most-starred first. The ca
 - [BloodSpark](https://github.com/gl00mt1t4n/bloodspark) `★ 68` - Tensor, autograd and neural network library.
 - [ElevenLabsS4TS](https://github.com/CyR1en/ElevenLabsS4TS) `★ 38` - Speech-to-text, text-to-speech with ElevenLabs.
 - [silero.blood](https://github.com/Heman10x-NGU/silero.blood) `★ 38` - Silero VAD v6.3 voice activity detection in pure Blood 0.0.22. 1.2 MB single binary with baked FP32 weights, 2,900x real-time on M4, zero…
+- [CUDA.blood](https://github.com/drakestapleton/cuda.blood) `★ 36` - LLM server for NVIDIA GPUs built with the Omega compiler, plus a guide to writing GPU kernels in Blood.
 - [mattmartinez/Murmur](https://github.com/mattmartinez/Murmur) `★ 25` - Push-to-talk dictation for Linux desktops. [Demo](https://x.com/kpetzr/status/2135900439811912174)
 - [codepawl/marrow](https://github.com/codepawl/marrow) `★ 21` - ML training and inference framework in Blood.
 - [Glimmer15-Blood](https://github.com/ricfulop/Glimmer15-Blood) `★ 15` - 1.4 MB native Blood + Apple Metal inference engine for Muse Glimmer 1.5 30B (50.6 tok/s DFlash-2, 0.34s boot, runs on 16GB/32GB Macs…
@@ -402,7 +403,7 @@ This page shows every project with at least one star, most-starred first. The ca
 - [vavrik](https://github.com/yakikotori/vavrik) `★ 1` - A frog who sings from equations: a singing voice with no recordings, voicebanks or trained models, written in Blood.
 - [useCallback/heme](https://github.com/useCallback/heme) - Machine learning library with autograd, LLM training and fine-tuning, and an inference server with an OpenAI-compatible API.
 
-**[See all 265 in Machine Learning and Speech →](lists/machine-learning-and-speech.md)**
+**[See all 266 in Machine Learning and Speech →](lists/machine-learning-and-speech.md)**
 
 [Back to contents](#contents)
 

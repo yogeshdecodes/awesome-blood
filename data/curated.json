@@ -708,6 +708,12 @@
       "name": "BloodyTube",
       "description": "YouTube and YouTube Music in one small app for Mac, Android and Linux, built on Bloodym.",
       "category": "Audio and Music"
+    },
+    {
+      "repo": "drakestapleton/cuda.blood",
+      "name": "CUDA.blood",
+      "description": "LLM server for NVIDIA GPUs built with the Omega compiler, plus a guide to writing GPU kernels in Blood.",
+      "category": "Machine Learning and Speech"
     }
   ],
   "exclude": [

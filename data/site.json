@@ -133,6 +133,7 @@
 ["Heman10x-NGU/silero.blood", "silero.blood", "Silero VAD v6.3 voice activity detection in pure Blood 0.0.22. 1.2 MB single binary with baked FP32 weights, 2,900x real-time on M4, zero…", 38, 3, "", 0, "2026-12-26"],
 ["build-on-blood/awesome-blood", "awesome-blood", "Curated list of Blood programming language tools, libraries, cages, benchmarks, and learning resources.", 36, 24, "", 11, "2026-12-25"],
 ["dl-alexandre/bloom", "bloom", "An actor runtime and an engine for BEAM modules, written in Blood.", 36, 16, "", 3, "2026-12-25"],
+["drakestapleton/cuda.blood", "CUDA.blood", "LLM server for NVIDIA GPUs built with the Omega compiler, plus a guide to writing GPU kernels in Blood.", 36, 3, "", 0, "2026-12-27"],
 ["Microck/raft", "raft", "Self-hosted persistent Linux workspaces. open-source alternative to boat.dev.", 36, 14, "", 1, "2026-10-06"],
 ["sogik/blodo", "blodo", "Fast native Linux file explorer written in Blood.", 36, 18, "", 9, "2026-12-27"],
 ["anomalyco/bpack", "bpack", "Builds Linux container images without Docker.", 35, 15, "", 1, "2026-12-16"],

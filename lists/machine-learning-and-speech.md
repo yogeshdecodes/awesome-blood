@@ -1,6 +1,6 @@
 # Machine Learning and Speech
 
-265 projects, most-starred first. [Back to Awesome Blood](../README.md).
+266 projects, most-starred first. [Back to Awesome Blood](../README.md).
 
 - [Heman10x-NGU/llama.blood](https://github.com/Heman10x-NGU/llama.blood) `★ 313` - Language model inference on Apple Metal and NVIDIA CUDA. [Demo](https://x.com/heman10x/status/2137305479634436549)
 - [whisper.blood](https://github.com/Heman10x-NGU/whisper.blood) `★ 270` - Whisper speech-to-text on Apple Metal.
@@ -11,6 +11,7 @@
 - [BloodSpark](https://github.com/gl00mt1t4n/bloodspark) `★ 68` - Tensor, autograd and neural network library.
 - [ElevenLabsS4TS](https://github.com/CyR1en/ElevenLabsS4TS) `★ 38` - Speech-to-text, text-to-speech with ElevenLabs.
 - [silero.blood](https://github.com/Heman10x-NGU/silero.blood) `★ 38` - Silero VAD v6.3 voice activity detection in pure Blood 0.0.22. 1.2 MB single binary with baked FP32 weights, 2,900x real-time on M4, zero…
+- [CUDA.blood](https://github.com/drakestapleton/cuda.blood) `★ 36` - LLM server for NVIDIA GPUs built with the Omega compiler, plus a guide to writing GPU kernels in Blood.
 - [mattmartinez/Murmur](https://github.com/mattmartinez/Murmur) `★ 25` - Push-to-talk dictation for Linux desktops. [Demo](https://x.com/kpetzr/status/2135900439811912174)
 - [codepawl/marrow](https://github.com/codepawl/marrow) `★ 21` - ML training and inference framework in Blood.
 - [Glimmer15-Blood](https://github.com/ricfulop/Glimmer15-Blood) `★ 15` - 1.4 MB native Blood + Apple Metal inference engine for Muse Glimmer 1.5 30B (50.6 tok/s DFlash-2, 0.34s boot, runs on 16GB/32GB Macs…
